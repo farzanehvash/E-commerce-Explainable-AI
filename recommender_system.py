@@ -4,7 +4,7 @@ import torch.optim as optim
 import matplotlib.pyplot://matplotlib.pyplot as plt
 import numpy as np
 
-# 1. ساخت یک دیتاست فرضی برای نمایش خروجی واقعی
+# 1. ساخت یک دیتاست برای نمایش خروجی 
 def create_dummy_data(num_users=100, num_items=50, num_interactions=500):
     user_indices = np.random.randint(0, num_users, num_interactions)
     item_indices = np.random.randint(0, num_items, num_interactions)
@@ -50,7 +50,7 @@ def train_model():
     criterion = nn.MSELoss()
     optimizer = optim.Adam(model.parameters(), lr=0.01)
 
-    # ایجاد داده‌های فرضی
+    # ایجاد داده‌
     users, items, ratings = create_dummy_data(num_users, num_items)
 
     epochs = 50
@@ -73,7 +73,7 @@ def train_model():
 
     print("\nTraining Complete!")
     
-    # 4. رسم نمودار خروجی (بسیار مهم برای استاد)
+    # 4. رسم نمودار خروجی 
     plt.figure(figsize=(10, 5))
     plt.plot(loss_history, label='Training Loss', color='red')
     plt.title('Model Convergence (Loss Curve)')
@@ -81,7 +81,7 @@ def train_model():
     plt.ylabel('Loss')
     plt.legend()
     plt.grid(True)
-    plt.show() # این خط باعث می‌شود نمودار نمایش داده شود
+    plt.show() # نمایش نمودار 
 
 if __name__ == "__main__":
     train_model()
