@@ -17,4 +17,5 @@ The implementation follows a 4-stage pipeline:
 2. Run the main script:
 ```bash
    python recommender_system.py
-   
+   ## 👤 Author
+**Name:** [Sanaz Farzanehvash]
