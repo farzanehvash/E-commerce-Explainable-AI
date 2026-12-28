@@ -1,0 +1,1683 @@
+item_id,title,category,brand_id,price,avg_rating,promo_flag,warehouse_code,shipping_weight,color_code,listing_dow
+i1,Toy Story (1995),Children & Animation,2,33.03,3.88,False,4,0.9291263114062858,5,6
+i2,GoldenEye (1995),Horror & Thriller,18,50.04,3.22,False,0,1.0086005307765333,4,6
+i3,Four Rooms (1995),Horror & Thriller,15,34.27,3.01,False,2,1.726471017672758,9,4
+i4,Get Shorty (1995),Action & Adventure,10,32.21,3.51,False,4,0.5849838822429108,0,2
+i5,Copycat (1995),Horror & Thriller,10,51.52,3.34,False,2,0.9819642473239707,3,3
+i6,Shanghai Triad (Yao a yao yao dao waipo qiao) (1995),Drama & Romance,20,36.06,3.65,False,4,0.4742676092340084,8,4
+i7,Twelve Monkeys (1995),Sci-Fi & Fantasy,2,49.82,3.8,False,4,0.7749988490619589,3,3
+i8,Babe (1995),Children & Animation,16,50.55,3.99,True,0,1.3259660780596065,9,2
+i9,Dead Man Walking (1995),Drama & Romance,4,24.94,3.91,False,3,0.5116932156408618,3,2
+i10,Richard III (1995),Action & Adventure,2,34.66,3.75,False,1,1.1220269613250649,4,4
+i11,Seven (Se7en) (1995),Horror & Thriller,12,90.48,3.91,True,2,0.8750515353520107,9,0
+i12,"Usual Suspects, The (1995)",Horror & Thriller,23,24.66,4.37,False,2,0.3273693166067095,2,6
+i13,Mighty Aphrodite (1995),Comedy & Musical,17,15.3,3.47,False,4,1.649612862217667,10,0
+i14,"Postino, Il (1994)",Drama & Romance,18,17.38,4.01,False,5,0.8704047104393295,0,6
+i15,Mr. Holland's Opus (1995),Drama & Romance,17,44.74,3.79,False,2,1.4258898036267493,2,0
+i16,French Twist (Gazon maudit) (1995),Comedy & Musical,18,44.78,3.24,False,3,0.8744702330977004,6,3
+i17,From Dusk Till Dawn (1996),Horror & Thriller,12,41.57,3.17,False,3,1.656040482368177,6,2
+i18,"White Balloon, The (1995)",Drama & Romance,3,80.91,2.88,True,3,0.6857055016433462,10,4
+i19,Antonia's Line (1995),Drama & Romance,20,11.59,3.96,True,3,0.8683459745315453,10,3
+i20,Angels and Insects (1995),Drama & Romance,10,53.75,3.3,False,4,1.3882963603889296,7,6
+i21,Muppet Treasure Island (1996),Horror & Thriller,12,96.26,2.69,False,5,0.7655009729212854,7,0
+i22,Braveheart (1995),Action & Adventure,8,25.09,4.17,True,4,0.796535607002769,3,6
+i23,Taxi Driver (1976),Horror & Thriller,4,36.47,4.15,False,0,1.742234760121335,8,4
+i24,Rumble in the Bronx (1995),Action & Adventure,22,30.26,3.43,False,2,1.083421788535528,7,5
+i25,"Birdcage, The (1996)",Comedy & Musical,18,28.19,3.45,False,2,1.2840706805052222,0,0
+i26,"Brothers McMullen, The (1995)",Comedy & Musical,15,37.46,3.45,False,3,1.2151933512304147,9,0
+i27,Bad Boys (1995),Action & Adventure,9,90.02,3.08,False,3,1.4918862207348584,3,2
+i28,Apollo 13 (1995),Horror & Thriller,19,110.5,3.92,False,4,1.5427376491626146,5,2
+i29,Batman Forever (1995),Action & Adventure,13,37.28,2.68,False,2,1.0948841987054645,5,5
+i30,Belle de jour (1967),Drama & Romance,10,114.3,3.85,True,1,0.691834112449599,9,6
+i31,Crimson Tide (1995),Horror & Thriller,10,44.88,3.56,False,2,0.2842003713624542,2,2
+i32,Crumb (1994),Documentary,5,105.97,3.84,True,5,1.1716048765964802,4,5
+i33,Desperado (1995),Horror & Thriller,2,42.08,3.52,False,1,1.4882032498984294,0,0
+i34,"Doom Generation, The (1995)",Comedy & Musical,13,47.08,3.0,True,0,0.9258097082674892,3,5
+i35,Free Willy 2: The Adventure Home (1995),Children & Animation,21,52.93,1.88,True,5,0.49705921073629644,0,0
+i36,Mad Love (1995),Drama & Romance,1,216.1,2.1,True,1,0.6821231094034614,6,4
+i37,Nadja (1994),Drama & Romance,20,67.49,2.29,False,3,1.0149833942677968,9,2
+i38,"Net, The (1995)",Sci-Fi & Fantasy,19,30.96,3.06,False,4,1.5050218284664998,5,2
+i39,Strange Days (1995),Sci-Fi & Fantasy,6,71.58,3.23,True,1,0.5076297191026309,10,1
+i40,"To Wong Foo, Thanks for Everything! Julie Newmar (1995)",Comedy & Musical,15,36.8,2.96,False,2,1.1682248135642712,10,2
+i41,Billy Madison (1995),Comedy & Musical,3,34.52,3.16,False,1,1.380052920925818,0,6
+i42,Clerks (1994),Comedy & Musical,18,69.45,3.77,False,0,1.6540712805022348,5,5
+i43,Disclosure (1994),Horror & Thriller,16,44.78,2.97,False,0,0.4250555375182891,5,2
+i44,Dolores Claiborne (1994),Horror & Thriller,8,50.68,3.27,False,1,1.639587451246836,4,2
+i45,Eat Drink Man Woman (1994),Comedy & Musical,1,44.4,4.02,True,2,1.1522013027617193,9,3
+i46,Exotica (1994),Drama & Romance,23,52.17,3.5,False,3,1.400052381148429,4,4
+i47,Ed Wood (1994),Comedy & Musical,10,54.53,3.57,False,0,0.3306620643528332,0,1
+i48,Hoop Dreams (1994),Documentary,21,16.74,4.21,True,5,1.0092222334608927,6,5
+i49,I.Q. (1994),Comedy & Musical,16,61.53,3.33,False,4,1.1839445111211906,2,6
+i50,Star Wars (1977),Sci-Fi & Fantasy,18,26.99,4.36,False,0,0.7102507598092602,3,5
+i51,Legends of the Fall (1994),Action & Adventure,18,21.44,3.43,False,5,0.897475312151879,5,3
+i52,"Madness of King George, The (1994)",Drama & Romance,4,42.82,3.82,False,0,1.081447202919397,7,2
+i53,Natural Born Killers (1994),Horror & Thriller,8,45.98,2.93,False,3,1.0788219096594698,3,2
+i54,Outbreak (1995),Horror & Thriller,11,31.17,3.27,False,2,0.3127922881102571,4,5
+i55,"Professional, The (1994)",Horror & Thriller,11,66.81,3.71,False,3,0.9092226498683386,0,3
+i56,Pulp Fiction (1994),Drama & Romance,1,22.54,4.09,True,5,0.5707272321883463,4,0
+i57,Priest (1994),Drama & Romance,13,35.97,3.9,True,5,1.6250426171280248,6,4
+i58,Quiz Show (1994),Drama & Romance,3,32.91,3.68,False,1,1.7148699851850011,6,0
+i59,Three Colors: Red (1994),Drama & Romance,17,43.08,4.03,True,3,0.6994703445281036,3,6
+i60,Three Colors: Blue (1993),Drama & Romance,16,50.69,4.0,False,5,0.5127780958765882,0,2
+i61,Three Colors: White (1994),Drama & Romance,22,26.64,3.8,False,4,0.5792562264225146,6,2
+i62,Stargate (1994),Sci-Fi & Fantasy,17,63.33,3.16,False,5,0.9666283830294307,7,0
+i63,"Santa Clause, The (1994)",Children & Animation,8,45.5,3.07,False,2,1.5617583986697676,0,1
+i64,"Shawshank Redemption, The (1994)",Drama & Romance,23,17.12,4.48,False,1,1.0000543224064593,5,6
+i65,What's Eating Gilbert Grape (1993),Comedy & Musical,9,16.56,3.49,False,3,0.33308809257294647,1,3
+i66,While You Were Sleeping (1995),Comedy & Musical,7,43.82,3.64,False,4,0.309828404069716,4,6
+i67,Ace Ventura: Pet Detective (1994),Comedy & Musical,21,39.48,3.11,False,5,0.5910864184342728,7,6
+i68,"Crow, The (1994)",Horror & Thriller,8,41.87,3.44,True,4,1.5141569164141433,7,0
+i69,Forrest Gump (1994),Action & Adventure,1,43.48,3.88,False,4,1.182220836302716,7,2
+i70,Four Weddings and a Funeral (1994),Comedy & Musical,11,49.36,3.66,False,3,1.0944367806794373,8,5
+i71,"Lion King, The (1994)",Children & Animation,19,70.82,3.82,False,1,0.7284543888739632,2,3
+i72,"Mask, The (1994)",Sci-Fi & Fantasy,4,25.3,3.2,False,2,1.644138107569281,9,3
+i73,Maverick (1994),Action & Adventure,11,24.54,3.5,False,2,0.7467673674431987,3,3
+i74,Faster Pussycat! Kill! Kill! (1965),Action & Adventure,3,25.52,3.5,True,4,1.5024166189794201,4,4
+i75,Brother Minister: The Assassination of Malcolm X (1994),Documentary,16,50.95,3.0,False,3,1.5938552769638261,8,6
+i76,Carlito's Way (1993),Drama & Romance,11,82.17,3.45,False,4,0.975002519824205,3,6
+i77,"Firm, The (1993)",Horror & Thriller,7,35.54,3.34,False,0,1.5914339042211139,0,4
+i78,Free Willy (1993),Children & Animation,5,12.62,2.31,False,4,0.6652049310865706,7,4
+i79,"Fugitive, The (1993)",Horror & Thriller,13,18.81,4.08,False,3,1.2376501392749137,7,2
+i80,Hot Shots! Part Deux (1993),Action & Adventure,16,29.07,2.77,False,5,0.3819456227865794,6,0
+i81,"Hudsucker Proxy, The (1994)",Comedy & Musical,22,33.36,3.47,True,2,0.9609013211385908,1,4
+i82,Jurassic Park (1993),Sci-Fi & Fantasy,10,35.95,3.77,True,2,0.5759977032375219,6,0
+i83,Much Ado About Nothing (1993),Comedy & Musical,3,44.95,4.08,False,0,0.3441449168959043,2,4
+i84,Robert A. Heinlein's The Puppet Masters (1994),Sci-Fi & Fantasy,19,37.73,3.07,False,4,0.2555882621164311,6,3
+i85,"Ref, The (1994)",Comedy & Musical,15,74.51,3.04,False,4,0.7371281746612126,5,5
+i86,"Remains of the Day, The (1993)",Drama & Romance,16,31.45,3.85,False,5,1.1342958918051442,8,6
+i87,Searching for Bobby Fischer (1993),Drama & Romance,2,28.65,3.88,False,0,0.9328455214767359,10,3
+i88,Sleepless in Seattle (1993),Comedy & Musical,7,56.02,3.61,False,1,0.7026539477792442,2,4
+i89,Blade Runner (1982),Sci-Fi & Fantasy,18,20.46,4.12,True,5,1.7368000461643767,1,3
+i90,So I Married an Axe Murderer (1993),Horror & Thriller,19,53.58,3.11,False,0,1.6592875599695167,6,2
+i91,"Nightmare Before Christmas, The (1993)",Children & Animation,10,46.41,3.5,True,3,0.4384799602562453,10,0
+i92,True Romance (1993),Action & Adventure,19,40.96,3.62,False,2,0.8726611400027422,1,0
+i93,Welcome to the Dollhouse (1995),Comedy & Musical,20,97.56,3.8,False,5,1.2232704009904163,5,5
+i94,Home Alone (1990),Children & Animation,9,32.3,3.06,False,5,1.350236196294905,4,6
+i95,Aladdin (1992),Children & Animation,21,123.52,3.84,False,5,0.7995582323642356,3,0
+i96,Terminator 2: Judgment Day (1991),Sci-Fi & Fantasy,6,39.39,4.03,False,1,1.3694227191030215,7,2
+i97,Dances with Wolves (1990),Action & Adventure,5,23.28,3.78,False,3,0.43622501936601743,3,4
+i98,"Silence of the Lambs, The (1991)",Horror & Thriller,16,45.66,4.33,False,4,0.7477189378865571,5,4
+i99,Snow White and the Seven Dwarfs (1937),Children & Animation,15,25.74,3.68,False,5,1.3246497636338574,9,5
+i100,Fargo (1996),Horror & Thriller,3,30.28,4.15,False,0,1.1885241853905626,4,4
+i101,Heavy Metal (1981),Children & Animation,19,53.78,3.34,False,5,1.5058153222924824,0,0
+i102,"Aristocats, The (1970)",Children & Animation,4,58.21,3.14,False,2,0.3202855340007326,9,1
+i103,All Dogs Go to Heaven 2 (1996),Children & Animation,19,32.3,1.83,False,0,0.5115875767345728,3,3
+i104,Theodore Rex (1995),Comedy & Musical,0,72.24,1.4,False,3,0.3227418734079497,8,0
+i105,Sgt. Bilko (1996),Comedy & Musical,19,78.65,2.6,False,4,0.538171336373817,8,2
+i106,Diabolique (1996),Horror & Thriller,18,90.42,2.87,False,0,0.2564242159494025,5,2
+i107,Moll Flanders (1996),Drama & Romance,18,57.45,3.42,False,0,1.0063154525182993,0,6
+i108,Kids in the Hall: Brain Candy (1996),Comedy & Musical,15,87.18,3.07,False,5,1.0424715933523832,10,2
+i109,Mystery Science Theater 3000: The Movie (1996),Sci-Fi & Fantasy,11,17.22,3.52,False,5,1.2368376721089922,7,6
+i110,Operation Dumbo Drop (1995),Action & Adventure,16,37.61,2.52,True,0,0.8273686708015652,4,4
+i111,"Truth About Cats & Dogs, The (1996)",Comedy & Musical,6,28.58,3.5,True,5,0.254811536027776,9,4
+i112,Flipper (1996),Children & Animation,18,46.8,2.13,False,5,1.2608367316114557,8,5
+i113,"Horseman on the Roof, The (Hussard sur le toit, Le) (1995)",Drama & Romance,13,33.13,4.5,False,5,0.33143663162186887,8,5
+i114,Wallace & Gromit: The Best of Aardman Animation (1996),Children & Animation,11,40.58,4.4,False,1,1.5492556462266158,1,1
+i115,"Haunted World of Edward D. Wood Jr., The (1995)",Documentary,12,113.0,3.69,True,3,0.28398098156190604,6,2
+i116,Cold Comfort Farm (1995),Comedy & Musical,13,40.51,3.8,False,5,1.0457126848849487,3,3
+i117,"Rock, The (1996)",Horror & Thriller,0,54.23,3.7,False,5,1.5923768235782811,0,6
+i118,Twister (1996),Horror & Thriller,3,39.26,3.22,False,3,1.1087343636831701,3,0
+i119,Maya Lin: A Strong Clear Vision (1994),Documentary,5,45.79,5.0,True,1,1.162625119815895,1,3
+i120,Striptease (1996),Comedy & Musical,2,44.23,2.39,False,0,1.2724162725061086,1,1
+i121,Independence Day (ID4) (1996),Sci-Fi & Fantasy,10,55.17,3.44,False,1,0.4336132715957005,7,1
+i122,"Cable Guy, The (1996)",Comedy & Musical,16,78.96,2.46,False,0,1.2623906512158394,5,5
+i123,"Frighteners, The (1996)",Horror & Thriller,15,100.48,3.27,False,1,1.5705323230192227,4,1
+i124,Lone Star (1996),Drama & Romance,11,51.48,4.0,False,0,1.7113312492529746,2,5
+i125,Phenomenon (1996),Drama & Romance,20,59.21,3.6,False,4,0.9145779990375206,8,6
+i126,"Spitfire Grill, The (1996)",Drama & Romance,13,24.8,3.85,False,3,0.7667572775163203,6,5
+i127,"Godfather, The (1972)",Action & Adventure,1,42.2,4.3,False,3,1.3799644233944757,6,1
+i128,Supercop (1992),Horror & Thriller,18,70.56,3.55,False,4,1.0643114321429719,2,0
+i129,Bound (1996),Horror & Thriller,13,67.98,3.81,False,2,0.6359569816825457,1,3
+i130,Kansas City (1996),Drama & Romance,15,49.01,2.11,False,2,0.5082368274545545,1,3
+i131,Breakfast at Tiffany's (1961),Drama & Romance,13,68.68,3.63,False,1,0.5053454508891155,0,5
+i132,"Wizard of Oz, The (1939)",Children & Animation,13,56.36,4.04,False,2,0.9387655549092281,10,2
+i133,Gone with the Wind (1939),Action & Adventure,2,80.35,3.81,False,1,0.5051866084234752,4,1
+i134,Citizen Kane (1941),Drama & Romance,13,50.96,4.31,True,3,0.27957841601722866,7,6
+i135,2001: A Space Odyssey (1968),Sci-Fi & Fantasy,19,36.91,3.95,False,5,0.328133162454535,10,6
+i136,Mr. Smith Goes to Washington (1939),Drama & Romance,7,52.15,4.03,False,3,1.6448268159294486,10,4
+i137,Big Night (1996),Drama & Romance,14,10.19,3.88,False,1,0.3594420117402036,3,4
+i138,D3: The Mighty Ducks (1996),Children & Animation,0,53.4,2.5,True,4,0.3597710358714393,5,6
+i139,"Love Bug, The (1969)",Children & Animation,8,7.11,2.82,False,4,0.9267826683002987,5,3
+i140,Homeward Bound: The Incredible Journey (1993),Children & Animation,10,18.63,3.12,False,2,0.6176504235025488,0,1
+i141,"20,000 Leagues Under the Sea (1954)",Children & Animation,23,55.27,3.44,False,1,1.6940407782587465,8,4
+i142,Bedknobs and Broomsticks (1971),Children & Animation,5,55.98,3.02,False,4,1.6164787592467063,6,3
+i143,"Sound of Music, The (1965)",Comedy & Musical,6,24.66,3.72,False,1,0.8571148730069007,4,5
+i144,Die Hard (1988),Horror & Thriller,9,30.88,3.88,False,5,0.9230972791243888,6,5
+i145,"Lawnmower Man, The (1992)",Sci-Fi & Fantasy,23,87.49,2.48,False,1,0.8126704796133553,8,3
+i146,Unhook the Stars (1996),Drama & Romance,20,34.61,2.44,False,2,0.30679917496469233,0,2
+i147,"Long Kiss Goodnight, The (1996)",Horror & Thriller,0,135.34,3.47,True,4,0.689270258882063,7,2
+i148,"Ghost and the Darkness, The (1996)",Action & Adventure,5,44.05,3.17,False,0,0.43401020441797616,9,4
+i149,Jude (1996),Drama & Romance,19,54.07,2.79,True,1,0.4035554950226841,7,4
+i150,Swingers (1996),Comedy & Musical,1,98.96,3.85,False,0,1.0912923594045818,6,3
+i151,Willy Wonka and the Chocolate Factory (1971),Children & Animation,20,47.08,3.62,False,2,0.3981472865703434,0,3
+i152,Sleeper (1973),Sci-Fi & Fantasy,6,26.71,3.67,False,3,0.4043969856928954,8,6
+i153,"Fish Called Wanda, A (1988)",Comedy & Musical,22,41.74,3.82,False,1,0.9707705722290229,8,1
+i154,Monty Python's Life of Brian (1979),Comedy & Musical,7,43.31,3.82,False,2,0.9134235476839581,5,1
+i155,Dirty Dancing (1987),Comedy & Musical,10,22.29,3.04,False,4,0.45645217769855406,6,5
+i156,Reservoir Dogs (1992),Horror & Thriller,15,38.8,3.96,False,5,0.2566735372132945,6,6
+i157,Platoon (1986),Action & Adventure,3,30.42,3.78,False,0,0.5394616626517658,1,4
+i158,Weekend at Bernie's (1989),Comedy & Musical,13,70.0,2.61,False,3,0.6038383812730611,2,2
+i159,Basic Instinct (1992),Horror & Thriller,12,44.86,3.3,True,0,1.4503726654133013,8,2
+i160,Glengarry Glen Ross (1992),Drama & Romance,18,38.28,3.51,True,3,1.6231575257908224,10,3
+i161,Top Gun (1986),Action & Adventure,23,41.81,3.53,False,5,0.8589165962319546,2,0
+i162,On Golden Pond (1981),Drama & Romance,15,49.3,3.52,False,4,0.8575400897514667,4,3
+i163,"Return of the Pink Panther, The (1974)",Comedy & Musical,9,60.02,3.59,True,1,1.3187219256398002,10,1
+i164,"Abyss, The (1989)",Sci-Fi & Fantasy,9,26.75,3.59,True,1,1.1903830235570334,1,1
+i165,Jean de Florette (1986),Drama & Romance,10,26.19,4.11,True,4,0.5262102800401137,2,3
+i166,Manon of the Spring (Manon des sources) (1986),Drama & Romance,19,76.6,4.17,False,4,0.41153368344379204,0,6
+i167,Private Benjamin (1980),Comedy & Musical,7,35.88,2.95,True,1,0.9064178359825762,2,1
+i168,Monty Python and the Holy Grail (1974),Comedy & Musical,4,21.71,4.06,False,0,1.0972425447441445,6,6
+i169,"Wrong Trousers, The (1993)",Children & Animation,8,55.05,4.52,False,2,0.4580614047382139,3,3
+i170,Cinema Paradiso (1988),Comedy & Musical,0,55.59,4.15,True,3,0.6899102401126669,10,6
+i171,Delicatessen (1991),Sci-Fi & Fantasy,2,20.51,3.87,False,2,0.7089144946458623,9,2
+i172,"Empire Strikes Back, The (1980)",Sci-Fi & Fantasy,2,49.45,4.23,False,5,0.641947301536246,9,6
+i173,"Princess Bride, The (1987)",Action & Adventure,18,63.69,4.23,False,4,0.9411418994376866,7,4
+i174,Raiders of the Lost Ark (1981),Action & Adventure,17,53.17,4.28,False,4,1.2295953764796077,7,4
+i175,Brazil (1985),Sci-Fi & Fantasy,16,60.48,3.8,False,0,1.0140848254239885,5,3
+i176,Aliens (1986),Sci-Fi & Fantasy,11,21.85,3.98,True,5,0.5521848433710164,10,3
+i177,"Good, The Bad and The Ugly, The (1966)",Action & Adventure,17,52.03,3.86,False,4,0.40440857057109963,1,3
+i178,12 Angry Men (1957),Drama & Romance,3,37.9,4.29,False,2,1.4828056943480505,7,5
+i179,"Clockwork Orange, A (1971)",Sci-Fi & Fantasy,21,34.64,3.89,True,3,0.9689570240766785,1,5
+i180,Apocalypse Now (1979),Action & Adventure,12,68.14,4.07,False,4,0.3432087762008158,3,0
+i181,Return of the Jedi (1983),Sci-Fi & Fantasy,22,92.38,4.0,False,5,0.637182249474337,2,4
+i182,GoodFellas (1990),Drama & Romance,3,108.15,4.02,True,3,1.4560506675762321,6,5
+i183,Alien (1979),Sci-Fi & Fantasy,11,85.09,4.06,False,0,1.377589487160325,8,5
+i184,Army of Darkness (1993),Sci-Fi & Fantasy,16,41.74,3.49,False,3,1.5637249493460668,0,3
+i185,Psycho (1960),Horror & Thriller,11,52.6,4.08,False,4,1.1531317390025382,6,2
+i186,"Blues Brothers, The (1980)",Action & Adventure,10,64.7,3.87,False,0,0.8843589015370825,2,4
+i187,"Godfather: Part II, The (1974)",Action & Adventure,3,46.85,4.24,False,4,0.8899524963316761,0,4
+i188,Full Metal Jacket (1987),Action & Adventure,9,47.07,3.7,True,1,0.5410000667394156,4,2
+i189,"Grand Day Out, A (1992)",Children & Animation,5,66.56,4.09,False,5,1.2261984422768228,6,2
+i190,Henry V (1989),Action & Adventure,7,42.8,4.13,False,3,1.1276031341392811,2,2
+i191,Amadeus (1984),Drama & Romance,16,30.62,4.16,False,1,0.48229661714325384,4,0
+i192,Raging Bull (1980),Drama & Romance,15,35.84,4.14,True,0,1.5784943800680622,10,0
+i193,"Right Stuff, The (1983)",Drama & Romance,14,60.54,3.89,False,0,0.8027023049658956,3,0
+i194,"Sting, The (1973)",Comedy & Musical,8,44.16,4.05,True,4,0.3246081482816027,10,2
+i195,"Terminator, The (1984)",Sci-Fi & Fantasy,23,52.27,3.96,False,2,0.7418213811696757,9,3
+i196,Dead Poets Society (1989),Drama & Romance,2,61.64,3.93,False,5,1.5547850720673637,4,2
+i197,"Graduate, The (1967)",Drama & Romance,8,36.56,4.12,False,1,1.6254348787926767,6,6
+i198,Nikita (La Femme Nikita) (1990),Horror & Thriller,2,64.36,4.04,True,5,0.9855976258894503,7,1
+i199,"Bridge on the River Kwai, The (1957)",Action & Adventure,8,53.29,4.16,True,5,1.6845099101101269,5,2
+i200,"Shining, The (1980)",Horror & Thriller,23,23.78,3.79,False,0,1.562862713817964,4,1
+i201,Evil Dead II (1987),Horror & Thriller,8,90.69,3.51,True,3,1.487846075648838,3,2
+i202,Groundhog Day (1993),Comedy & Musical,21,34.33,3.83,True,5,1.539565097023309,1,4
+i203,Unforgiven (1992),Action & Adventure,11,19.27,3.84,False,1,0.8228131182532352,0,2
+i204,Back to the Future (1985),Sci-Fi & Fantasy,16,26.15,3.86,False,0,1.3847034111333154,3,2
+i205,Patton (1970),Action & Adventure,10,26.46,3.92,True,5,1.1160085046142239,8,4
+i206,Akira (1988),Children & Animation,6,45.26,3.37,False,2,1.32952600261046,2,5
+i207,Cyrano de Bergerac (1990),Action & Adventure,18,38.45,3.88,False,0,0.5166791613711619,1,1
+i208,Young Frankenstein (1974),Horror & Thriller,23,37.26,4.01,False,5,1.347090867662413,3,0
+i209,This Is Spinal Tap (1984),Comedy & Musical,6,60.11,3.94,False,4,1.6863886512912576,6,1
+i210,Indiana Jones and the Last Crusade (1989),Action & Adventure,18,52.26,3.99,False,0,0.7039949835721444,2,4
+i211,M*A*S*H (1970),Action & Adventure,6,51.64,3.93,False,1,1.7292419859334407,2,6
+i212,"Unbearable Lightness of Being, The (1988)",Drama & Romance,17,54.12,3.4,False,0,0.8175640222080567,1,1
+i213,"Room with a View, A (1986)",Drama & Romance,18,60.0,3.93,False,5,0.5495852455315493,3,0
+i214,Pink Floyd - The Wall (1982),Action & Adventure,10,15.37,3.44,True,0,0.4184293447003576,2,3
+i215,Field of Dreams (1989),Drama & Romance,17,36.75,3.69,False,4,1.4274428699322668,9,6
+i216,When Harry Met Sally... (1989),Comedy & Musical,6,14.82,3.94,True,3,1.0822381005648525,9,3
+i217,Bram Stoker's Dracula (1992),Horror & Thriller,1,44.89,3.19,False,3,0.7106969404930432,4,6
+i218,Cape Fear (1991),Horror & Thriller,2,43.99,3.51,False,4,1.1626755546906369,0,4
+i219,"Nightmare on Elm Street, A (1984)",Horror & Thriller,10,74.37,3.24,False,5,0.7481517817615071,0,0
+i220,"Mirror Has Two Faces, The (1996)",Comedy & Musical,21,79.85,3.29,False,0,0.9225366359926881,3,2
+i221,Breaking the Waves (1996),Drama & Romance,3,48.8,3.71,False,0,1.5439961886296367,5,5
+i222,Star Trek: First Contact (1996),Sci-Fi & Fantasy,10,34.33,3.64,True,0,1.252249715288747,5,3
+i223,Sling Blade (1996),Horror & Thriller,16,56.2,4.2,False,4,1.3936027595570746,3,1
+i224,Ridicule (1996),Drama & Romance,4,33.86,3.71,False,3,1.1252403272043643,3,1
+i225,101 Dalmatians (1996),Children & Animation,17,44.06,2.9,True,0,1.7370970733284314,3,4
+i226,Die Hard 2 (1990),Horror & Thriller,7,72.19,3.35,False,1,0.612115099436339,5,3
+i227,Star Trek VI: The Undiscovered Country (1991),Sci-Fi & Fantasy,19,33.36,3.27,False,3,0.6434367410782221,7,4
+i228,Star Trek: The Wrath of Khan (1982),Sci-Fi & Fantasy,13,65.97,3.85,False,4,0.3888384081074993,0,2
+i229,Star Trek III: The Search for Spock (1984),Sci-Fi & Fantasy,13,61.87,3.05,False,2,1.0810292531060657,5,2
+i230,Star Trek IV: The Voyage Home (1986),Sci-Fi & Fantasy,4,27.35,3.42,False,5,1.1700388546125517,7,4
+i231,Batman Returns (1992),Action & Adventure,11,71.75,2.75,True,5,1.3389423593482297,7,0
+i232,Young Guns (1988),Action & Adventure,20,62.53,3.25,True,4,0.7531688889238916,6,3
+i233,Under Siege (1992),Action & Adventure,0,46.4,3.31,True,2,0.2683852027975408,5,2
+i234,Jaws (1975),Horror & Thriller,18,30.12,3.75,False,5,1.1983443056324798,7,5
+i235,Mars Attacks! (1996),Sci-Fi & Fantasy,11,28.69,2.92,False,4,1.748043238780574,4,5
+i236,Citizen Ruth (1996),Comedy & Musical,17,33.7,3.54,True,3,0.6918240306849888,6,2
+i237,Jerry Maguire (1996),Drama & Romance,15,57.83,3.74,False,2,0.5259016787035296,3,1
+i238,Raising Arizona (1987),Comedy & Musical,10,27.34,3.9,False,4,0.6726504367395298,4,1
+i239,Sneakers (1992),Sci-Fi & Fantasy,7,54.87,3.51,False,3,0.8881232121655709,1,1
+i240,Beavis and Butt-head Do America (1996),Children & Animation,15,23.7,2.77,False,1,0.626369393428847,3,1
+i241,"Last of the Mohicans, The (1992)",Action & Adventure,3,39.82,3.56,False,5,0.7704400380512948,1,5
+i242,Kolya (1996),Comedy & Musical,14,46.58,3.96,False,0,1.207310107869044,2,0
+i243,Jungle2Jungle (1997),Children & Animation,2,149.73,2.36,True,4,0.7675419802639221,4,0
+i244,Smilla's Sense of Snow (1997),Horror & Thriller,15,22.15,3.17,False,3,0.844088417175482,5,3
+i245,"Devil's Own, The (1997)",Horror & Thriller,15,92.05,3.07,False,3,0.3100468941988959,10,1
+i246,Chasing Amy (1997),Drama & Romance,2,47.52,4.0,False,0,1.6269137524343047,0,5
+i247,Turbo: A Power Rangers Movie (1997),Children & Animation,18,54.16,1.0,False,2,0.8603289398722804,9,5
+i248,Grosse Pointe Blank (1997),Comedy & Musical,9,46.78,3.73,False,5,0.7422152740521915,3,5
+i249,Austin Powers: International Man of Mystery (1997),Comedy & Musical,18,55.07,3.41,False,1,0.37972629436807676,7,3
+i250,"Fifth Element, The (1997)",Sci-Fi & Fantasy,0,40.83,3.48,False,4,1.2012748230927754,7,3
+i251,Shall We Dance? (1996),Comedy & Musical,4,91.22,4.17,False,5,1.5457374253956324,10,2
+i252,"Lost World: Jurassic Park, The (1997)",Sci-Fi & Fantasy,11,35.1,2.92,False,5,0.31172980007860046,1,1
+i253,"Pillow Book, The (1995)",Drama & Romance,4,77.67,3.7,False,3,0.46790870104905324,10,3
+i254,Batman & Robin (1997),Action & Adventure,7,31.95,2.45,True,1,0.469584743329311,0,6
+i255,My Best Friend's Wedding (1997),Comedy & Musical,15,42.78,3.4,False,4,1.1534122830216893,9,1
+i256,When the Cats Away (Chacun cherche son chat) (1996),Comedy & Musical,3,25.8,3.58,True,2,1.6318457540775533,7,0
+i257,Men in Black (1997),Sci-Fi & Fantasy,16,55.36,3.78,True,3,0.9066525505982643,5,3
+i258,Contact (1997),Sci-Fi & Fantasy,2,90.82,3.82,False,4,0.7657096722907759,4,2
+i259,George of the Jungle (1997),Children & Animation,4,42.42,2.7,False,4,1.398761028395037,1,5
+i260,Event Horizon (1997),Sci-Fi & Fantasy,14,39.96,2.54,True,1,1.3638535926334772,8,5
+i261,Air Bud (1997),Children & Animation,19,25.25,2.37,True,4,0.6201342089158144,8,6
+i262,In the Company of Men (1997),Drama & Romance,4,39.32,3.6,True,3,0.4912395434618291,10,2
+i263,Steel (1997),Action & Adventure,7,19.88,2.17,False,5,0.7867150486230345,8,6
+i264,Mimic (1997),Sci-Fi & Fantasy,22,27.93,2.6,False,3,1.413405088339947,10,0
+i265,"Hunt for Red October, The (1990)",Horror & Thriller,23,49.39,3.87,True,5,1.2925950848724674,9,2
+i266,Kull the Conqueror (1997),Action & Adventure,13,85.27,2.75,True,5,1.2487805595343078,4,1
+i267,unknown,Other,10,179.63,3.44,False,5,1.4941428402448058,7,6
+i268,Chasing Amy (1997),Drama & Romance,8,32.88,3.79,False,4,0.6656954685120906,2,4
+i269,"Full Monty, The (1997)",Comedy & Musical,14,90.37,4.06,False,3,0.7595255882042651,8,2
+i270,Gattaca (1997),Sci-Fi & Fantasy,14,49.81,3.59,False,0,0.313509175913764,6,1
+i271,Starship Troopers (1997),Sci-Fi & Fantasy,7,40.88,3.25,False,2,1.5531186637053,4,5
+i272,Good Will Hunting (1997),Drama & Romance,0,54.74,4.27,False,2,1.1236446023832671,6,4
+i273,Heat (1995),Horror & Thriller,3,45.48,3.61,False,4,0.6971834378255399,3,5
+i274,Sabrina (1995),Comedy & Musical,23,46.59,3.53,True,3,0.3541247971740483,6,3
+i275,Sense and Sensibility (1995),Drama & Romance,10,35.95,4.0,False,2,1.3351142547436896,5,1
+i276,Leaving Las Vegas (1995),Drama & Romance,11,21.92,3.7,False,0,1.3731062793235917,3,2
+i277,Restoration (1995),Drama & Romance,11,20.38,3.4,False,4,1.2492679781725338,10,4
+i278,Bed of Roses (1996),Drama & Romance,18,61.12,3.16,False,2,0.5556714564200943,0,1
+i279,Once Upon a Time... When We Were Colored (1995),Drama & Romance,1,38.4,3.28,True,0,1.6198240877629073,8,0
+i280,Up Close and Personal (1996),Drama & Romance,1,32.73,3.22,False,1,1.3797370285313144,2,5
+i281,"River Wild, The (1994)",Horror & Thriller,6,44.28,3.18,False,5,1.2366344853759554,2,3
+i282,"Time to Kill, A (1996)",Drama & Romance,11,65.61,3.66,True,0,1.2264158851326812,1,2
+i283,Emma (1996),Drama & Romance,16,48.25,3.71,False,2,1.6065365501374618,1,3
+i284,Tin Cup (1996),Comedy & Musical,11,31.76,3.15,False,3,1.6424606996456856,1,5
+i285,Secrets & Lies (1996),Drama & Romance,10,81.41,4.22,False,0,1.14345612701536,9,0
+i286,"English Patient, The (1996)",Action & Adventure,22,97.11,3.69,False,0,0.8750041164438226,10,3
+i287,Marvin's Room (1996),Drama & Romance,3,56.46,3.6,False,5,0.7956009693391244,6,1
+i288,Scream (1996),Horror & Thriller,13,71.75,3.43,False,3,1.4786182616210837,0,0
+i289,Evita (1996),Comedy & Musical,13,82.05,3.0,False,1,1.2169080097515004,9,0
+i290,Fierce Creatures (1997),Comedy & Musical,11,77.58,3.15,False,1,0.36589904538048046,6,3
+i291,Absolute Power (1997),Horror & Thriller,19,59.94,3.37,True,2,0.4632790195225408,5,3
+i292,Rosewood (1997),Drama & Romance,6,59.47,3.63,False,4,1.6002788426572696,10,3
+i293,Donnie Brasco (1997),Drama & Romance,22,57.18,3.8,False,4,1.5767472221567513,4,5
+i294,Liar Liar (1997),Comedy & Musical,7,25.47,3.15,False,1,1.6777486730462032,3,3
+i295,Breakdown (1997),Horror & Thriller,13,62.59,3.45,True,4,0.8917764509924856,8,4
+i296,"Promesse, La (1996)",Drama & Romance,12,22.38,3.4,True,5,1.4260913614610606,5,5
+i297,Ulee's Gold (1997),Drama & Romance,20,29.64,3.89,False,1,1.4923375409714823,7,4
+i298,Face/Off (1997),Sci-Fi & Fantasy,10,84.61,3.81,True,0,0.7235453587572896,7,6
+i299,Hoodlum (1997),Drama & Romance,6,67.11,2.96,True,5,0.46800656684071335,9,1
+i300,Air Force One (1997),Horror & Thriller,0,92.76,3.64,False,3,1.7455395424587594,3,5
+i301,In & Out (1997),Comedy & Musical,8,38.49,3.37,False,4,0.29532880562702485,0,4
+i302,L.A. Confidential (1997),Horror & Thriller,19,24.78,4.14,False,1,1.1460038780671644,5,4
+i303,Ulee's Gold (1997),Drama & Romance,0,39.1,3.67,False,1,1.2253184112725632,7,0
+i304,Fly Away Home (1996),Children & Animation,21,46.4,3.48,False,1,1.2726840129544725,8,3
+i305,"Ice Storm, The (1997)",Drama & Romance,13,45.87,3.85,False,1,0.6334416159536346,2,6
+i306,"Mrs. Brown (Her Majesty, Mrs. Brown) (1997)",Drama & Romance,3,77.72,3.85,False,2,1.3323688664482762,8,4
+i307,"Devil's Advocate, The (1997)",Horror & Thriller,7,36.81,3.52,False,0,0.5745993449218982,9,0
+i308,FairyTale: A True Story (1997),Children & Animation,13,52.58,2.81,False,5,1.4935573836275235,8,2
+i309,Deceiver (1997),Drama & Romance,7,26.9,2.76,False,3,0.5786750111269519,8,3
+i310,"Rainmaker, The (1997)",Drama & Romance,2,55.23,3.66,False,5,1.2950590436141163,10,5
+i311,"Wings of the Dove, The (1997)",Horror & Thriller,15,44.16,3.64,False,3,1.4251202287509637,7,3
+i312,Midnight in the Garden of Good and Evil (1997),Comedy & Musical,16,30.31,3.25,False,1,0.5334186256932831,4,5
+i313,Titanic (1997),Action & Adventure,2,39.19,4.39,False,3,0.6069797314489042,4,5
+i314,3 Ninjas: High Noon At Mega Mountain (1998),Children & Animation,6,40.21,1.0,False,0,1.4186556081015502,8,1
+i315,Apt Pupil (1998),Horror & Thriller,5,38.52,4.06,True,4,0.37899845745242927,2,1
+i316,As Good As It Gets (1997),Comedy & Musical,15,106.91,4.16,False,4,0.5361414286999961,6,6
+i317,In the Name of the Father (1993),Drama & Romance,17,41.97,3.93,True,0,0.9332963592848729,6,4
+i318,Schindler's List (1993),Action & Adventure,17,39.03,4.44,False,3,1.6452728931171559,7,5
+i319,Everyone Says I Love You (1996),Comedy & Musical,22,15.45,3.28,False,3,1.0928167523395156,4,6
+i320,Paradise Lost: The Child Murders at Robin Hood Hills (1996),Documentary,18,28.2,3.94,False,1,0.8315167723123382,8,2
+i321,Mother (1996),Comedy & Musical,7,38.66,3.22,True,0,1.7175553333337148,0,0
+i322,Murder at 1600 (1997),Horror & Thriller,2,31.29,3.11,False,4,0.9455669593319328,8,6
+i323,Dante's Peak (1997),Horror & Thriller,14,87.98,2.95,False,1,0.9006024605312231,8,4
+i324,Lost Highway (1997),Drama & Romance,21,40.6,3.15,True,3,0.8674664753315853,9,0
+i325,Crash (1996),Horror & Thriller,23,83.97,2.56,True,1,0.7182701089101944,10,3
+i326,G.I. Jane (1997),Action & Adventure,5,45.47,3.34,True,3,0.7385422146063765,3,0
+i327,Cop Land (1997),Drama & Romance,5,44.92,3.38,True,0,1.2817555898942472,0,2
+i328,Conspiracy Theory (1997),Horror & Thriller,0,42.18,3.41,False,2,0.3112533960128217,7,2
+i329,Desperate Measures (1998),Horror & Thriller,3,44.18,3.43,False,3,1.2727250884694783,0,3
+i330,187 (1997),Drama & Romance,13,104.14,2.93,False,2,0.5518067471888093,3,3
+i331,"Edge, The (1997)",Horror & Thriller,13,13.83,3.51,True,3,0.8263120048067394,7,5
+i332,Kiss the Girls (1997),Horror & Thriller,8,16.21,3.4,True,1,0.469808458840498,6,2
+i333,"Game, The (1997)",Horror & Thriller,7,33.61,3.54,True,2,1.0791265661087046,6,5
+i334,U Turn (1997),Action & Adventure,19,44.41,3.23,False,4,1.3440256674282094,8,6
+i335,How to Be a Player (1997),Comedy & Musical,11,62.26,2.78,False,2,0.781983364084547,1,5
+i336,Playing God (1997),Horror & Thriller,19,55.86,2.5,False,0,0.49512486631039443,8,1
+i337,"House of Yes, The (1997)",Horror & Thriller,23,36.39,2.94,True,5,0.5897583728967632,6,4
+i338,Bean (1997),Comedy & Musical,7,73.39,2.61,True,4,1.4771693777883588,4,1
+i339,Mad City (1997),Action & Adventure,4,73.8,3.25,False,4,0.6514731025897786,5,3
+i340,Boogie Nights (1997),Drama & Romance,22,48.34,3.54,True,4,1.4120538895168406,5,4
+i341,Critical Care (1997),Comedy & Musical,15,71.35,3.12,True,4,0.7467991102093166,6,2
+i342,"Man Who Knew Too Little, The (1997)",Comedy & Musical,6,50.53,3.0,True,4,0.5330988315144438,3,0
+i343,Alien: Resurrection (1997),Sci-Fi & Fantasy,14,33.3,2.95,False,3,1.3409628394411466,2,5
+i344,"Apostle, The (1997)",Drama & Romance,12,62.5,3.63,False,0,0.9528175442128101,1,5
+i345,Deconstructing Harry (1997),Comedy & Musical,21,46.6,3.68,False,3,0.2969158769122096,3,0
+i346,Jackie Brown (1997),Drama & Romance,6,44.12,3.61,False,1,1.689913629016598,2,2
+i347,Wag the Dog (1997),Comedy & Musical,23,92.09,3.55,True,4,0.4716301676081611,5,1
+i348,Desperate Measures (1998),Horror & Thriller,22,12.95,3.36,False,2,0.7801104646796371,10,6
+i349,Hard Rain (1998),Horror & Thriller,4,21.7,2.94,True,5,0.8271919524935609,1,6
+i350,Fallen (1998),Horror & Thriller,3,24.36,3.04,False,3,0.9841448488876199,3,4
+i351,"Prophecy II, The (1998)",Horror & Thriller,12,36.77,2.44,False,3,1.428166033501256,0,3
+i352,Spice World (1997),Comedy & Musical,1,38.82,2.39,False,5,0.25913541951269015,10,0
+i353,Deep Rising (1998),Sci-Fi & Fantasy,7,20.75,2.33,False,2,1.648708077004112,7,1
+i354,"Wedding Singer, The (1998)",Comedy & Musical,10,26.94,3.48,True,2,1.2189841903045169,2,0
+i355,Sphere (1998),Sci-Fi & Fantasy,23,28.67,3.0,False,2,1.6759733187234034,4,5
+i356,"Client, The (1994)",Horror & Thriller,23,150.66,3.37,False,5,1.4760843061247286,7,0
+i357,One Flew Over the Cuckoo's Nest (1975),Drama & Romance,3,108.55,4.26,False,4,1.6417573271248254,10,4
+i358,Spawn (1997),Sci-Fi & Fantasy,21,35.89,2.6,False,0,1.1515008264035171,6,6
+i359,"Assignment, The (1997)",Horror & Thriller,2,36.76,3.15,True,2,0.7859634743157622,2,2
+i360,Wonderland (1997),Documentary,17,24.82,2.57,False,2,0.9143710946704056,7,4
+i361,Incognito (1997),Horror & Thriller,20,16.98,2.83,False,3,1.2370484655761693,7,6
+i362,Blues Brothers 2000 (1998),Action & Adventure,21,41.59,2.78,False,0,0.8903977896495044,7,2
+i363,Sudden Death (1995),Action & Adventure,5,26.77,2.73,True,4,1.347509175201684,0,3
+i364,Ace Ventura: When Nature Calls (1995),Comedy & Musical,21,42.26,2.62,False,4,0.38777202412004436,7,1
+i365,Powder (1995),Drama & Romance,2,19.81,3.12,False,1,1.494979973477333,0,2
+i366,Dangerous Minds (1995),Drama & Romance,12,30.12,3.32,False,0,0.5562829594630063,9,6
+i367,Clueless (1995),Comedy & Musical,11,47.49,3.38,True,3,1.6659214142870837,9,4
+i368,Bio-Dome (1996),Comedy & Musical,7,52.95,1.89,True,1,0.48331869990590187,6,1
+i369,Black Sheep (1996),Comedy & Musical,0,54.33,2.62,False,5,0.44374629415359673,7,3
+i370,Mary Reilly (1996),Horror & Thriller,18,22.78,2.57,True,4,1.4678141658810893,0,4
+i371,"Bridges of Madison County, The (1995)",Drama & Romance,8,67.6,3.12,False,5,1.4780527415545215,9,0
+i372,Jeffrey (1995),Comedy & Musical,15,29.55,3.58,False,3,1.358139129821871,2,5
+i373,Judge Dredd (1995),Sci-Fi & Fantasy,9,60.5,2.91,True,5,1.690795695857057,2,1
+i374,Mighty Morphin Power Rangers: The Movie (1995),Children & Animation,8,43.86,2.25,True,0,0.655809443028124,7,2
+i375,Showgirls (1995),Drama & Romance,21,22.16,1.95,False,1,1.4899731084854313,10,2
+i376,Houseguest (1994),Comedy & Musical,2,37.64,2.76,True,0,0.7780607950651313,5,3
+i377,Heavyweights (1994),Children & Animation,17,52.93,2.08,False,4,1.056097938354011,5,6
+i378,Miracle on 34th Street (1994),Drama & Romance,17,59.91,3.67,False,3,0.9184000445519931,6,1
+i379,Tales From the Crypt Presents: Demon Knight (1995),Horror & Thriller,9,41.09,2.87,False,1,0.25877503401041085,3,1
+i380,Star Trek: Generations (1994),Sci-Fi & Fantasy,6,94.84,3.36,False,1,1.1116932903087366,6,2
+i381,Muriel's Wedding (1994),Comedy & Musical,0,72.97,3.55,False,3,1.3712588316459295,10,6
+i382,"Adventures of Priscilla, Queen of the Desert, The (1994)",Comedy & Musical,22,38.78,3.6,False,1,0.5118285753629068,4,6
+i383,"Flintstones, The (1994)",Children & Animation,22,64.16,2.12,True,3,1.647483792839556,8,3
+i384,Naked Gun 33 1/3: The Final Insult (1994),Comedy & Musical,5,115.95,2.76,False,3,1.0455993091277558,8,4
+i385,True Lies (1994),Action & Adventure,0,117.51,3.53,False,1,0.5173690047266403,9,6
+i386,Addams Family Values (1993),Comedy & Musical,2,23.86,2.77,False,1,1.2189213563753278,7,5
+i387,"Age of Innocence, The (1993)",Drama & Romance,1,27.74,3.35,False,2,0.5378840627730159,10,4
+i388,Beverly Hills Cop III (1994),Action & Adventure,19,92.64,2.4,False,3,0.3453000224430046,7,3
+i389,Black Beauty (1994),Children & Animation,21,25.98,3.35,True,1,1.2779728636288634,10,6
+i390,Fear of a Black Hat (1993),Comedy & Musical,3,22.76,3.25,True,2,0.4160423249582417,7,1
+i391,Last Action Hero (1993),Action & Adventure,17,34.58,2.73,True,3,0.409326172564653,9,2
+i392,"Man Without a Face, The (1993)",Drama & Romance,4,54.4,3.57,False,1,1.35991534477272,9,4
+i393,Mrs. Doubtfire (1993),Comedy & Musical,8,41.89,3.41,True,3,0.33280334981210674,10,0
+i394,Radioland Murders (1994),Comedy & Musical,14,31.85,3.1,False,0,1.464653768571932,6,3
+i395,Robin Hood: Men in Tights (1993),Comedy & Musical,17,31.47,2.51,True,0,1.4442231379717414,7,5
+i396,Serial Mom (1994),Horror & Thriller,20,30.88,2.81,False,1,0.462090142116649,10,1
+i397,Striking Distance (1993),Action & Adventure,1,28.4,2.45,False,1,1.0275709709154532,4,5
+i398,Super Mario Bros. (1993),Children & Animation,4,137.98,1.91,False,0,0.3949382364534135,1,2
+i399,"Three Musketeers, The (1993)",Action & Adventure,6,51.16,3.24,False,5,1.1988568296789808,9,6
+i400,"Little Rascals, The (1994)",Children & Animation,7,68.69,2.69,False,1,0.34439501945581985,6,4
+i401,"Brady Bunch Movie, The (1995)",Comedy & Musical,23,34.53,2.74,False,4,1.6667212844841208,4,1
+i402,Ghost (1990),Horror & Thriller,18,40.18,3.39,True,5,0.5615961030543725,7,5
+i403,Batman (1989),Action & Adventure,7,30.86,3.48,False,4,1.2743419839229677,0,0
+i404,Pinocchio (1940),Children & Animation,23,11.71,3.69,True,4,0.4424371365656651,5,1
+i405,Mission: Impossible (1996),Action & Adventure,11,22.14,3.31,False,0,0.5643946724901647,2,6
+i406,Thinner (1996),Horror & Thriller,12,17.83,2.4,False,2,0.926424473325056,3,6
+i407,Spy Hard (1996),Comedy & Musical,10,14.32,2.55,False,4,1.1096442120122743,10,0
+i408,"Close Shave, A (1995)",Children & Animation,3,24.25,4.54,True,3,1.7482948605875244,6,2
+i409,Jack (1996),Comedy & Musical,22,85.52,3.12,True,0,0.2888893421364162,1,0
+i410,Kingpin (1996),Comedy & Musical,0,43.12,3.14,True,3,0.25047162946613044,4,1
+i411,"Nutty Professor, The (1996)",Sci-Fi & Fantasy,4,84.06,3.01,False,4,0.775550642072422,2,6
+i412,"Very Brady Sequel, A (1996)",Comedy & Musical,5,54.15,2.39,False,4,0.7992345517036299,10,1
+i413,Tales from the Crypt Presents: Bordello of Blood (1996),Horror & Thriller,6,65.21,2.77,False,2,1.5757558541479475,3,4
+i414,My Favorite Year (1982),Comedy & Musical,3,28.1,3.54,True,1,1.6188738215459528,3,5
+i415,"Apple Dumpling Gang, The (1975)",Children & Animation,0,57.3,2.78,False,1,1.570787464538978,3,6
+i416,Old Yeller (1957),Children & Animation,16,63.48,3.4,False,1,0.46476812572907167,1,2
+i417,"Parent Trap, The (1961)",Children & Animation,23,33.05,3.16,False,2,0.8681572527716102,8,4
+i418,Cinderella (1950),Children & Animation,2,58.33,3.61,False,1,1.3688277434425349,6,3
+i419,Mary Poppins (1964),Children & Animation,7,58.52,3.7,False,2,0.7189166016763622,4,0
+i420,Alice in Wonderland (1951),Children & Animation,12,33.5,3.69,False,0,1.244857042765827,4,1
+i421,William Shakespeare's Romeo and Juliet (1996),Drama & Romance,22,25.15,3.64,True,1,0.6057142947866381,7,5
+i422,Aladdin and the King of Thieves (1996),Children & Animation,16,24.39,2.8,False,1,0.735128886941212,1,4
+i423,E.T. the Extra-Terrestrial (1982),Children & Animation,18,46.04,3.8,False,0,1.5406444740227259,10,3
+i424,Children of the Corn: The Gathering (1996),Horror & Thriller,13,51.92,1.24,True,5,0.6257635541334927,6,5
+i425,Bob Roberts (1992),Comedy & Musical,10,29.67,3.71,False,4,1.6964861303272945,2,4
+i426,"Transformers: The Movie, The (1986)",Children & Animation,4,44.68,2.83,False,5,0.7093893414052703,5,2
+i427,To Kill a Mockingbird (1962),Drama & Romance,20,58.65,4.25,False,3,0.28529216473491603,9,2
+i428,Harold and Maude (1971),Comedy & Musical,19,60.06,3.7,False,0,0.6323513557038557,1,6
+i429,"Day the Earth Stood Still, The (1951)",Sci-Fi & Fantasy,0,95.8,3.93,False,5,0.5068074133651386,5,6
+i430,Duck Soup (1933),Action & Adventure,17,83.49,4.0,False,2,1.0102404493263246,6,0
+i431,Highlander (1986),Action & Adventure,2,26.73,3.53,False,4,0.41907409949179003,8,5
+i432,Fantasia (1940),Children & Animation,17,102.32,3.74,False,2,1.1890733158681146,6,0
+i433,Heathers (1989),Comedy & Musical,19,33.81,3.75,False,2,1.562348605834742,8,6
+i434,Forbidden Planet (1956),Sci-Fi & Fantasy,3,74.35,3.76,True,2,0.7937783227056036,8,4
+i435,Butch Cassidy and the Sundance Kid (1969),Action & Adventure,10,45.62,3.95,False,1,0.5027390789581067,9,4
+i436,"American Werewolf in London, An (1981)",Horror & Thriller,2,35.88,3.49,True,3,0.8500374936766195,3,4
+i437,Amityville 1992: It's About Time (1992),Horror & Thriller,13,17.86,1.0,True,4,1.4289502321759406,7,4
+i438,Amityville 3-D (1983),Horror & Thriller,22,40.47,1.0,True,0,1.1372315111193934,2,1
+i439,Amityville: A New Generation (1993),Horror & Thriller,1,20.22,1.0,False,0,0.4017148199914047,9,5
+i440,Amityville II: The Possession (1982),Horror & Thriller,9,71.52,1.67,True,5,1.05578073149055,10,3
+i441,"Amityville Horror, The (1979)",Horror & Thriller,23,94.13,2.57,False,3,0.9521280721833898,3,3
+i442,"Amityville Curse, The (1990)",Horror & Thriller,7,29.6,1.0,False,5,0.7406683840317422,6,2
+i443,"Birds, The (1963)",Horror & Thriller,3,51.28,3.75,False,3,0.41524089407998493,9,0
+i444,"Blob, The (1958)",Sci-Fi & Fantasy,11,30.68,2.71,False,3,1.7216679034304123,0,3
+i445,"Body Snatcher, The (1945)",Horror & Thriller,12,32.2,3.67,False,5,0.5140649798398834,7,2
+i446,Burnt Offerings (1976),Horror & Thriller,15,64.95,2.5,False,3,0.5391143361861181,9,4
+i447,Carrie (1976),Horror & Thriller,7,43.25,3.52,False,1,0.46837403815335377,9,2
+i448,"Omen, The (1976)",Horror & Thriller,22,105.23,3.42,False,3,1.1052895580484072,2,6
+i449,Star Trek: The Motion Picture (1979),Sci-Fi & Fantasy,12,34.65,2.95,True,1,0.9155043617240506,8,4
+i450,Star Trek V: The Final Frontier (1989),Sci-Fi & Fantasy,6,72.67,2.31,False,2,0.624335773039834,8,3
+i451,Grease (1978),Comedy & Musical,23,46.29,3.33,True,4,0.8941350745322922,0,4
+i452,Jaws 2 (1978),Horror & Thriller,22,65.64,2.6,False,0,1.2602827765925768,7,4
+i453,Jaws 3-D (1983),Horror & Thriller,11,35.26,1.94,False,4,0.6725507972479452,6,4
+i454,Bastard Out of Carolina (1996),Drama & Romance,0,43.01,2.93,True,3,1.6228686640455705,10,4
+i455,Jackie Chan's First Strike (1996),Action & Adventure,14,41.62,3.25,False,1,0.7095193557665587,0,6
+i456,Beverly Hills Ninja (1997),Action & Adventure,13,29.03,2.4,True,0,0.5472685462342799,10,2
+i457,Free Willy 3: The Rescue (1997),Children & Animation,3,61.4,1.62,False,4,1.6818517703092217,6,3
+i458,Nixon (1995),Drama & Romance,15,61.03,3.13,False,4,1.465840915177269,3,1
+i459,"Cry, the Beloved Country (1995)",Drama & Romance,20,59.33,3.71,True,4,0.7647064372651984,4,3
+i460,"Crossing Guard, The (1995)",Drama & Romance,2,95.09,3.0,True,2,1.512147776715814,8,6
+i461,Smoke (1995),Drama & Romance,17,91.01,3.61,False,3,1.0282213737307,10,4
+i462,Like Water For Chocolate (Como agua para chocolate) (1992),Drama & Romance,3,36.56,3.79,False,2,0.7701287473915942,3,1
+i463,"Secret of Roan Inish, The (1994)",Action & Adventure,17,53.13,3.82,False,2,1.5094173843088214,10,6
+i464,Vanya on 42nd Street (1994),Drama & Romance,10,32.28,3.43,False,1,1.3782476002966606,6,5
+i465,"Jungle Book, The (1994)",Children & Animation,0,44.61,3.43,False,1,0.6968122639646588,2,3
+i466,Red Rock West (1992),Horror & Thriller,23,32.67,3.57,False,5,1.1600177728869607,6,1
+i467,"Bronx Tale, A (1993)",Drama & Romance,3,99.12,3.84,False,3,0.8040853352796958,8,2
+i468,Rudy (1993),Drama & Romance,14,52.89,3.13,False,1,0.2515779588405822,0,5
+i469,Short Cuts (1993),Drama & Romance,4,39.54,3.75,True,5,1.692723612100419,0,4
+i470,Tombstone (1993),Action & Adventure,22,80.09,3.67,False,0,1.074443614109255,0,1
+i471,Courage Under Fire (1996),Action & Adventure,17,14.89,3.59,True,3,1.1476489024986747,6,1
+i472,Dragonheart (1996),Sci-Fi & Fantasy,19,16.11,3.11,False,0,1.1498371385159425,0,6
+i473,James and the Giant Peach (1996),Children & Animation,10,65.64,3.09,False,2,1.0759621912291042,10,3
+i474,Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (1963),Sci-Fi & Fantasy,11,45.45,4.27,False,3,0.6850717671603902,1,4
+i475,Trainspotting (1996),Drama & Romance,15,49.97,3.87,False,5,1.7073641873620844,0,2
+i476,"First Wives Club, The (1996)",Comedy & Musical,18,22.72,3.02,False,5,1.1825026187729275,2,0
+i477,Matilda (1996),Children & Animation,20,43.58,3.29,True,5,1.256382040830942,8,2
+i478,"Philadelphia Story, The (1940)",Comedy & Musical,0,120.07,4.11,False,1,0.9321891359755747,9,4
+i479,Vertigo (1958),Horror & Thriller,15,66.58,4.22,False,0,0.6817921007361738,2,2
+i480,North by Northwest (1959),Horror & Thriller,2,48.0,4.24,False,5,0.346523473262394,5,4
+i481,"Apartment, The (1960)",Comedy & Musical,6,35.4,3.78,False,5,0.7753452948518293,8,3
+i482,Some Like It Hot (1959),Comedy & Musical,19,36.2,4.05,False,1,0.5141461439025882,8,2
+i483,Casablanca (1942),Action & Adventure,6,15.21,4.48,True,0,1.2431324023855177,1,1
+i484,"Maltese Falcon, The (1941)",Drama & Romance,19,50.15,4.13,False,3,1.568505827204079,9,1
+i485,My Fair Lady (1964),Comedy & Musical,11,67.29,3.77,True,0,0.7041322873684784,9,1
+i486,Sabrina (1954),Comedy & Musical,5,20.06,3.72,False,0,0.7493239381210699,8,5
+i487,Roman Holiday (1953),Comedy & Musical,8,31.68,4.14,False,5,1.2555467557435176,5,2
+i488,Sunset Blvd. (1950),Drama & Romance,12,24.72,4.16,False,2,0.4739071513618545,4,5
+i489,Notorious (1946),Horror & Thriller,18,27.21,4.17,True,0,1.6441561400165488,9,2
+i490,To Catch a Thief (1955),Horror & Thriller,14,45.29,3.97,True,3,0.7957701715382246,9,2
+i491,"Adventures of Robin Hood, The (1938)",Action & Adventure,22,15.55,3.66,False,2,0.401799168890162,5,6
+i492,East of Eden (1955),Drama & Romance,20,59.95,3.87,False,3,0.5120260073809623,8,6
+i493,"Thin Man, The (1934)",Drama & Romance,18,64.28,4.24,False,5,1.6491191140111872,4,2
+i494,His Girl Friday (1940),Comedy & Musical,14,38.89,3.98,False,1,0.62067893255353,8,1
+i495,Around the World in 80 Days (1956),Action & Adventure,6,12.76,3.66,False,3,1.2434032057469295,0,5
+i496,It's a Wonderful Life (1946),Drama & Romance,9,26.79,4.11,False,4,0.4842478353073977,9,0
+i497,Bringing Up Baby (1938),Comedy & Musical,2,81.67,3.89,False,2,0.5411525385231666,5,3
+i498,"African Queen, The (1951)",Action & Adventure,8,10.99,4.14,False,5,1.5688573283499663,6,4
+i499,Cat on a Hot Tin Roof (1958),Drama & Romance,22,37.06,4.02,False,2,0.4720498301538427,2,4
+i500,Fly Away Home (1996),Children & Animation,10,24.44,3.83,False,2,0.27812588010441874,5,0
+i501,Dumbo (1941),Children & Animation,2,65.93,3.46,True,5,1.0018497842894143,0,0
+i502,Bananas (1971),Action & Adventure,15,31.46,3.71,False,3,1.544090219894402,9,1
+i503,"Candidate, The (1972)",Drama & Romance,23,53.96,3.61,True,5,0.7389865681234371,8,0
+i504,Bonnie and Clyde (1967),Drama & Romance,20,58.5,3.83,False,4,0.44224340596856576,4,3
+i505,Dial M for Murder (1954),Horror & Thriller,6,110.43,4.04,False,4,1.7233462443484566,9,6
+i506,Rebel Without a Cause (1955),Drama & Romance,10,39.84,3.72,False,1,1.26510794423412,8,2
+i507,"Streetcar Named Desire, A (1951)",Drama & Romance,12,53.21,3.78,False,2,1.5260359479222347,1,3
+i508,"People vs. Larry Flynt, The (1996)",Drama & Romance,5,20.98,3.65,False,5,1.3782074084933855,0,1
+i509,My Left Foot (1989),Drama & Romance,6,79.96,3.81,True,3,1.2973634109837853,2,0
+i510,"Magnificent Seven, The (1954)",Action & Adventure,5,30.15,3.93,True,1,0.8268461006963804,0,4
+i511,Lawrence of Arabia (1962),Action & Adventure,23,33.31,4.21,False,1,0.736509989805459,6,1
+i512,Wings of Desire (1987),Comedy & Musical,17,43.6,3.97,False,4,1.325437893841711,5,3
+i513,"Third Man, The (1949)",Horror & Thriller,20,20.18,4.23,False,1,1.3250695122658454,5,4
+i514,Annie Hall (1977),Comedy & Musical,19,49.44,3.95,True,0,1.67588257607364,0,5
+i515,"Boot, Das (1981)",Action & Adventure,23,71.52,4.14,False,4,1.1029897267724835,10,1
+i516,Local Hero (1983),Comedy & Musical,2,51.05,3.95,False,1,0.6919316586815103,10,4
+i517,Manhattan (1979),Comedy & Musical,21,19.92,3.83,False,4,0.9842931989957162,6,6
+i518,Miller's Crossing (1990),Drama & Romance,1,41.45,3.64,False,3,1.1705707250888788,0,3
+i519,"Treasure of the Sierra Madre, The (1948)",Action & Adventure,11,63.9,4.05,True,5,0.8900946993653687,4,0
+i520,"Great Escape, The (1963)",Action & Adventure,14,17.24,4.07,False,3,1.4366996850393223,7,1
+i521,"Deer Hunter, The (1978)",Action & Adventure,8,25.76,3.84,False,5,1.1269198183237565,8,5
+i522,Down by Law (1986),Comedy & Musical,3,68.34,3.68,True,5,0.2641535914414758,2,5
+i523,Cool Hand Luke (1967),Comedy & Musical,4,50.47,4.02,False,1,1.1047598323480128,9,2
+i524,"Great Dictator, The (1940)",Comedy & Musical,19,54.18,3.95,False,5,1.2004056789127915,10,1
+i525,"Big Sleep, The (1946)",Drama & Romance,7,111.73,3.9,False,4,1.622891877316106,5,2
+i526,Ben-Hur (1959),Action & Adventure,7,55.73,3.77,False,0,0.8705825104962828,4,1
+i527,Gandhi (1982),Drama & Romance,22,61.27,4.01,False,0,1.1117014889070376,5,5
+i528,"Killing Fields, The (1984)",Action & Adventure,3,171.0,4.09,False,1,0.9624961760715609,0,5
+i529,My Life as a Dog (Mitt liv som hund) (1985),Drama & Romance,21,39.62,3.96,False,0,1.0474846427033282,5,0
+i530,"Man Who Would Be King, The (1975)",Action & Adventure,22,29.59,4.03,False,2,0.3509561060034947,0,5
+i531,Shine (1996),Drama & Romance,14,54.61,3.9,False,5,1.5959255012996523,0,5
+i532,Kama Sutra: A Tale of Love (1996),Drama & Romance,3,54.92,3.39,True,2,1.6156185097474385,6,4
+i533,"Daytrippers, The (1996)",Drama & Romance,3,33.88,3.75,True,0,1.072089414763949,5,6
+i534,Traveller (1997),Drama & Romance,6,26.31,3.3,False,2,1.0848332735814183,10,0
+i535,Addicted to Love (1997),Comedy & Musical,13,139.94,3.21,False,1,0.3363340539159318,5,4
+i536,Ponette (1996),Drama & Romance,3,51.92,3.44,False,5,1.146925769679635,10,0
+i537,My Own Private Idaho (1991),Drama & Romance,10,30.57,3.62,False,0,0.8937276848187437,8,6
+i538,Anastasia (1997),Children & Animation,2,69.7,3.46,True,4,1.3135654453516559,3,3
+i539,Mouse Hunt (1997),Children & Animation,12,41.75,2.35,False,2,0.3206873748933586,10,0
+i540,Money Train (1995),Action & Adventure,0,38.86,2.49,False,0,1.3163315240942346,5,5
+i541,Mortal Kombat (1995),Action & Adventure,17,58.41,2.86,False,4,0.6803407357484708,6,5
+i542,Pocahontas (1995),Children & Animation,1,23.11,2.42,False,2,1.2275579956796618,1,3
+i543,"Misérables, Les (1995)",Comedy & Musical,4,52.59,3.46,False,4,1.1906889629681845,2,2
+i544,Things to Do in Denver when You're Dead (1995),Drama & Romance,4,114.75,3.15,False,3,0.5902622269483488,5,0
+i545,Vampire in Brooklyn (1995),Comedy & Musical,19,55.67,1.82,False,4,0.9106785178244001,2,6
+i546,Broken Arrow (1996),Horror & Thriller,1,36.53,3.04,False,2,1.5034498885799867,6,1
+i547,"Young Poisoner's Handbook, The (1995)",Drama & Romance,10,34.22,3.38,True,0,1.1583874653921609,0,5
+i548,"NeverEnding Story III, The (1994)",Children & Animation,14,35.91,1.67,True,0,0.3531074529676172,2,4
+i549,Rob Roy (1995),Action & Adventure,12,38.83,3.53,False,2,0.9143632469812446,7,4
+i550,Die Hard: With a Vengeance (1995),Horror & Thriller,16,36.5,3.3,False,2,0.7176571881668755,6,4
+i551,Lord of Illusions (1995),Horror & Thriller,19,69.72,2.35,True,4,1.212468518367449,10,6
+i552,Species (1995),Sci-Fi & Fantasy,9,18.54,2.81,False,2,1.1718459119428912,9,0
+i553,"Walk in the Clouds, A (1995)",Drama & Romance,19,67.85,3.29,True,5,0.2655971522652108,8,6
+i554,Waterworld (1995),Action & Adventure,7,36.47,2.77,False,1,1.1615432641276944,0,0
+i555,White Man's Burden (1995),Drama & Romance,23,53.24,1.88,False,2,1.352274480977405,6,6
+i556,Wild Bill (1995),Action & Adventure,12,25.1,2.4,False,4,1.4030950486023632,2,1
+i557,Farinelli: il castrato (1994),Comedy & Musical,17,85.68,3.2,False,0,0.33846365558494174,2,5
+i558,Heavenly Creatures (1994),Sci-Fi & Fantasy,21,82.2,3.68,False,1,0.7054876256648035,2,0
+i559,Interview with the Vampire (1994),Horror & Thriller,19,71.24,3.13,False,4,0.8819103408272858,5,3
+i560,"Kid in King Arthur's Court, A (1995)",Children & Animation,20,20.67,2.59,True,3,0.5196575616923678,1,3
+i561,Mary Shelley's Frankenstein (1994),Horror & Thriller,12,66.74,3.1,False,4,0.8811008067475148,5,6
+i562,"Quick and the Dead, The (1995)",Action & Adventure,1,53.99,3.18,False,3,0.3566943037383885,1,0
+i563,Stephen King's The Langoliers (1995),Horror & Thriller,11,19.76,2.31,False,5,0.4198259245105774,5,0
+i564,Tales from the Hood (1995),Horror & Thriller,4,43.56,1.91,False,5,1.2530421442651292,6,4
+i565,Village of the Damned (1995),Horror & Thriller,21,52.91,2.59,False,5,0.6438586917402325,1,0
+i566,Clear and Present Danger (1994),Horror & Thriller,5,58.23,3.59,False,0,1.3171087712193588,1,5
+i567,Wes Craven's New Nightmare (1994),Horror & Thriller,5,48.18,2.88,False,3,0.322162792025002,8,0
+i568,Speed (1994),Horror & Thriller,5,51.0,3.67,True,0,1.0940545795652543,8,6
+i569,Wolf (1994),Horror & Thriller,15,92.12,2.7,False,1,0.8371729953802605,2,3
+i570,Wyatt Earp (1994),Action & Adventure,13,81.39,3.02,False,1,1.4454570878731978,9,6
+i571,Another Stakeout (1993),Horror & Thriller,22,10.51,2.45,False,3,1.4259273703083428,2,0
+i572,Blown Away (1994),Horror & Thriller,9,37.62,2.78,True,2,0.8133394636862623,10,1
+i573,Body Snatchers (1993),Sci-Fi & Fantasy,6,40.61,2.84,False,5,1.1840710211315715,1,3
+i574,Boxing Helena (1993),Horror & Thriller,1,18.36,2.0,False,1,0.5913233032292322,7,0
+i575,City Slickers II: The Legend of Curly's Gold (1994),Action & Adventure,0,46.22,2.61,False,3,1.1206102542706304,0,0
+i576,Cliffhanger (1993),Action & Adventure,8,82.32,2.93,True,4,0.3718970409212837,2,2
+i577,Coneheads (1993),Sci-Fi & Fantasy,22,25.61,2.03,True,5,0.901906426177915,4,5
+i578,Demolition Man (1993),Sci-Fi & Fantasy,12,52.17,3.04,False,1,0.5240915223071637,0,4
+i579,Fatal Instinct (1993),Comedy & Musical,21,27.89,2.5,True,4,1.575071773137284,5,0
+i580,"Englishman Who Went Up a Hill, But Came Down a Mountain, The (1995)",Comedy & Musical,2,31.51,3.46,False,0,0.9173512269502477,2,0
+i581,Kalifornia (1993),Horror & Thriller,2,92.3,3.17,False,3,1.1361606229563024,1,4
+i582,"Piano, The (1993)",Drama & Romance,20,33.62,3.59,False,2,0.7905727904950156,10,2
+i583,Romeo Is Bleeding (1993),Horror & Thriller,2,55.56,3.03,False,5,0.6831115528597043,10,5
+i584,"Secret Garden, The (1993)",Children & Animation,1,17.3,3.55,True,4,0.5543796745923004,10,2
+i585,Son in Law (1993),Comedy & Musical,9,111.88,2.41,True,5,1.6178073740005294,1,2
+i586,Terminal Velocity (1994),Action & Adventure,22,59.6,2.64,False,5,1.449198673640429,4,1
+i587,"Hour of the Pig, The (1993)",Drama & Romance,16,40.25,3.44,False,2,0.4498917166465463,3,1
+i588,Beauty and the Beast (1991),Children & Animation,2,58.8,3.76,False,4,1.3700873144376975,3,4
+i589,"Wild Bunch, The (1969)",Action & Adventure,20,21.79,3.94,True,0,0.8777961655549797,4,3
+i590,Hellraiser: Bloodline (1996),Sci-Fi & Fantasy,20,79.64,2.07,False,3,0.2730949824408548,5,4
+i591,Primal Fear (1996),Horror & Thriller,19,37.5,3.59,False,0,1.0425509805643332,5,0
+i592,True Crime (1995),Horror & Thriller,21,39.82,3.14,False,4,0.44506966012729915,3,3
+i593,Stalingrad (1993),Action & Adventure,5,34.48,2.8,True,5,0.564901469640392,10,3
+i594,Heavy (1995),Drama & Romance,23,32.98,2.67,False,4,1.2940614421361394,10,6
+i595,"Fan, The (1996)",Horror & Thriller,7,62.4,3.17,True,5,0.6357130557117942,3,2
+i596,"Hunchback of Notre Dame, The (1996)",Children & Animation,19,50.11,3.34,False,1,1.5878323027627248,2,0
+i597,Eraser (1996),Horror & Thriller,13,61.08,3.16,False,5,1.235754637636255,5,4
+i598,"Big Squeeze, The (1996)",Comedy & Musical,18,43.9,2.0,False,3,1.4984252273662135,4,1
+i599,Police Story 4: Project S (Chao ji ji hua) (1993),Action & Adventure,15,56.99,3.52,False,4,1.1727843074952762,10,6
+i600,Daniel Defoe's Robinson Crusoe (1996),Children & Animation,15,35.76,3.52,False,4,1.5532743865330239,4,2
+i601,For Whom the Bell Tolls (1943),Action & Adventure,14,134.45,4.07,True,3,0.7925270125332253,0,5
+i602,"American in Paris, An (1951)",Comedy & Musical,18,20.13,3.66,True,1,1.0737108653283696,1,4
+i603,Rear Window (1954),Horror & Thriller,17,82.83,4.37,False,3,1.0238356006665004,0,3
+i604,It Happened One Night (1934),Comedy & Musical,3,87.38,3.98,False,3,1.6056860621169557,4,4
+i605,Meet Me in St. Louis (1944),Comedy & Musical,19,28.8,3.35,True,5,0.4973731129129203,3,1
+i606,All About Eve (1950),Drama & Romance,12,134.41,3.96,True,2,1.1170911447800387,9,0
+i607,Rebecca (1940),Horror & Thriller,7,72.53,3.91,False,3,1.3816467913404704,9,5
+i608,Spellbound (1945),Horror & Thriller,12,71.66,3.95,True,3,0.8050746408004905,1,6
+i609,Father of the Bride (1950),Comedy & Musical,23,44.71,3.6,True,0,1.5513722869239646,10,6
+i610,Gigi (1958),Comedy & Musical,20,39.55,3.5,False,0,0.809522150616601,6,2
+i611,Laura (1944),Drama & Romance,20,39.71,4.06,False,0,0.5099631398438742,3,2
+i612,Lost Horizon (1937),Drama & Romance,11,53.6,3.79,False,3,1.1260725331075476,4,2
+i613,My Man Godfrey (1936),Comedy & Musical,18,88.84,4.05,False,2,0.8808520150559687,4,4
+i614,Giant (1956),Drama & Romance,9,48.28,3.74,True,5,0.2727851570230068,1,4
+i615,"39 Steps, The (1935)",Horror & Thriller,16,27.95,3.96,False,4,0.3547578887402548,9,5
+i616,Night of the Living Dead (1968),Sci-Fi & Fantasy,15,66.59,3.21,False,0,0.542915770309885,0,6
+i617,"Blue Angel, The (Blaue Engel, Der) (1930)",Drama & Romance,5,69.89,3.69,False,0,1.4039949392772284,0,2
+i618,Picnic (1955),Drama & Romance,6,61.17,3.64,True,2,1.5880592740506225,3,4
+i619,Extreme Measures (1996),Horror & Thriller,1,64.01,3.18,True,5,1.0684613110213337,1,3
+i620,"Chamber, The (1996)",Drama & Romance,3,38.51,3.11,True,0,0.4083481937711852,0,6
+i621,"Davy Crockett, King of the Wild Frontier (1955)",Action & Adventure,10,27.71,2.89,False,1,1.051628428362769,4,2
+i622,Swiss Family Robinson (1960),Children & Animation,11,28.57,3.39,False,0,1.5334081908954174,4,1
+i623,Angels in the Outfield (1994),Children & Animation,3,19.46,2.97,False,2,1.3742164436838844,1,2
+i624,"Three Caballeros, The (1945)",Children & Animation,10,49.64,3.24,False,5,0.6866472455460624,8,4
+i625,"Sword in the Stone, The (1963)",Children & Animation,14,42.29,3.27,False,4,0.43583591393253673,9,6
+i626,So Dear to My Heart (1949),Children & Animation,5,35.39,1.0,False,2,1.6010225496433645,7,5
+i627,Robin Hood: Prince of Thieves (1991),Drama & Romance,8,10.06,3.25,True,0,1.5311331199483165,5,0
+i628,Sleepers (1996),Drama & Romance,8,23.63,3.55,False,2,0.3305730477178387,10,3
+i629,Victor/Victoria (1982),Comedy & Musical,12,77.22,3.36,False,3,1.4855117347368463,3,1
+i630,"Great Race, The (1965)",Comedy & Musical,8,31.63,3.05,True,1,0.39581895667740924,4,2
+i631,"Crying Game, The (1992)",Action & Adventure,17,52.8,3.56,False,4,0.34492545010305553,0,6
+i632,Sophie's Choice (1982),Drama & Romance,7,22.0,3.88,False,5,1.3879013457193892,7,6
+i633,"Christmas Carol, A (1938)",Drama & Romance,10,90.53,3.95,False,1,1.054465932887437,1,1
+i634,Microcosmos: Le peuple de l'herbe (1996),Documentary,9,41.03,4.13,False,1,0.8718220361354783,7,0
+i635,"Fog, The (1980)",Horror & Thriller,4,50.97,2.72,True,0,1.605793293964033,8,4
+i636,Escape from New York (1981),Sci-Fi & Fantasy,16,141.06,3.18,True,4,1.5089553581016306,2,2
+i637,"Howling, The (1981)",Horror & Thriller,5,94.11,3.03,True,2,0.3364352073205849,6,3
+i638,"Return of Martin Guerre, The (Retour de Martin Guerre, Le) (1982)",Drama & Romance,7,37.83,3.66,False,1,1.1741308629117586,3,6
+i639,"Tin Drum, The (Blechtrommel, Die) (1979)",Drama & Romance,19,32.78,3.48,False,1,1.4084011048111873,4,6
+i640,"Cook the Thief His Wife & Her Lover, The (1989)",Drama & Romance,22,37.47,2.98,True,0,1.0757358696624282,5,6
+i641,Paths of Glory (1957),Action & Adventure,16,56.9,4.15,False,2,1.7245082486142824,2,5
+i642,"Grifters, The (1990)",Drama & Romance,21,41.83,3.45,True,4,1.2790712569713225,8,6
+i643,The Innocent (1994),Drama & Romance,20,36.19,2.5,True,1,0.40621451904553796,4,5
+i644,"Thin Blue Line, The (1988)",Documentary,11,91.83,3.58,False,0,0.5474470179999302,5,6
+i645,Paris Is Burning (1990),Documentary,18,41.65,3.81,False,2,1.489368431799193,8,3
+i646,Once Upon a Time in the West (1969),Action & Adventure,7,139.22,3.84,False,4,1.7451350097164502,2,0
+i647,Ran (1985),Action & Adventure,11,46.14,4.02,False,2,0.39750890030858455,4,5
+i648,"Quiet Man, The (1952)",Comedy & Musical,12,107.66,4.04,False,1,0.4004939767675726,10,6
+i649,Once Upon a Time in America (1984),Horror & Thriller,23,52.72,3.3,True,0,1.3950805812149252,4,2
+i650,"Seventh Seal, The (Sjunde inseglet, Det) (1957)",Drama & Romance,20,71.36,3.43,True,4,0.34653142257480934,1,2
+i651,Glory (1989),Action & Adventure,11,30.69,4.06,False,5,0.3528401740972712,3,4
+i652,Rosencrantz and Guildenstern Are Dead (1990),Comedy & Musical,15,28.77,3.88,False,4,1.5832247245144937,10,4
+i653,Touch of Evil (1958),Horror & Thriller,4,55.49,3.92,False,3,1.4506747184776763,8,4
+i654,Chinatown (1974),Horror & Thriller,19,72.28,4.1,False,4,1.5723447997965734,8,2
+i655,Stand by Me (1986),Action & Adventure,13,44.99,3.9,False,2,1.2257701031991304,2,5
+i656,M (1931),Horror & Thriller,12,23.18,3.9,False,0,0.7338046329082877,9,5
+i657,"Manchurian Candidate, The (1962)",Horror & Thriller,18,22.34,4.29,False,2,1.6094697854991866,4,6
+i658,Pump Up the Volume (1990),Drama & Romance,15,21.6,3.41,True,4,0.6980852874616477,8,4
+i659,Arsenic and Old Lace (1944),Horror & Thriller,1,18.22,4.11,True,3,0.663266259182274,9,0
+i660,Fried Green Tomatoes (1991),Drama & Romance,6,46.57,3.83,True,5,1.5796006287891569,2,5
+i661,High Noon (1952),Action & Adventure,4,77.39,4.05,True,5,1.2712338887398118,10,0
+i662,Somewhere in Time (1980),Drama & Romance,17,43.8,3.4,False,1,1.5935081270638642,6,1
+i663,Being There (1979),Comedy & Musical,0,14.24,3.89,False,0,0.4838519338809586,8,1
+i664,"Paris, Texas (1984)",Drama & Romance,4,40.08,3.42,False,1,1.678445196648447,8,1
+i665,Alien 3 (1992),Sci-Fi & Fantasy,14,40.65,2.83,False,5,1.1691132350504905,1,5
+i666,Blood For Dracula (Andy Warhol's Dracula) (1974),Horror & Thriller,16,125.75,1.5,True,4,1.2520525661401414,8,3
+i667,Audrey Rose (1977),Horror & Thriller,12,21.28,1.9,False,0,1.6210908704896774,2,1
+i668,Blood Beach (1981),Horror & Thriller,20,36.27,1.8,False,0,0.8211294620419429,2,0
+i669,Body Parts (1991),Horror & Thriller,22,103.46,1.67,True,3,1.3293624920437932,1,1
+i670,Body Snatchers (1993),Sci-Fi & Fantasy,3,55.22,3.0,False,3,1.210510931686726,1,4
+i671,Bride of Frankenstein (1935),Horror & Thriller,22,58.44,3.59,False,5,1.4316290782989403,10,5
+i672,Candyman (1992),Horror & Thriller,14,46.69,2.78,False,4,1.5954141877499608,3,2
+i673,Cape Fear (1962),Horror & Thriller,15,52.0,3.48,False,1,1.2700912831451419,4,0
+i674,Cat People (1982),Horror & Thriller,2,65.05,2.86,False,0,0.35145933175459654,5,3
+i675,"Nosferatu (Nosferatu, eine Symphonie des Grauens) (1922)",Horror & Thriller,14,29.42,3.53,False,3,0.5247105187746703,7,5
+i676,"Crucible, The (1996)",Drama & Romance,17,68.4,3.32,True,3,1.680967273400626,6,0
+i677,Fire on the Mountain (1996),Documentary,13,22.19,3.52,False,5,1.7029757100658394,5,5
+i678,Volcano (1997),Horror & Thriller,2,51.96,2.78,False,3,1.7011199705475437,9,1
+i679,Conan the Barbarian (1981),Action & Adventure,12,48.21,3.07,True,3,0.30519910060017696,5,1
+i680,Kull the Conqueror (1997),Action & Adventure,22,32.4,2.5,False,1,0.8236722519241274,8,4
+i681,Wishmaster (1997),Horror & Thriller,17,43.6,2.35,False,0,1.389509055981994,10,0
+i682,I Know What You Did Last Summer (1997),Horror & Thriller,3,32.3,3.1,False,5,1.3793287054867462,7,2
+i683,Rocket Man (1997),Comedy & Musical,23,25.8,2.27,True,4,0.37886335742493776,0,0
+i684,In the Line of Fire (1993),Horror & Thriller,23,36.95,3.73,False,0,1.1642333306342785,2,1
+i685,Executive Decision (1996),Horror & Thriller,4,25.39,3.35,True,4,0.46430442781128617,6,5
+i686,"Perfect World, A (1993)",Action & Adventure,19,51.82,3.7,True,2,0.98981399930169,5,1
+i687,McHale's Navy (1997),Action & Adventure,9,24.81,2.12,True,2,0.6095285512616823,3,0
+i688,Leave It to Beaver (1997),Comedy & Musical,14,62.95,1.89,False,5,0.3297417576020915,3,1
+i689,"Jackal, The (1997)",Horror & Thriller,10,24.42,3.07,False,5,0.37002913828991435,0,0
+i690,Seven Years in Tibet (1997),Action & Adventure,18,33.22,3.41,False,1,1.6163394245948624,2,4
+i691,Dark City (1998),Sci-Fi & Fantasy,23,32.27,3.2,False,1,1.3669689463023011,8,6
+i692,"American President, The (1995)",Comedy & Musical,19,85.53,3.63,False,4,1.6477359726594256,0,1
+i693,Casino (1995),Drama & Romance,22,52.01,3.66,False,5,0.9549848985003291,9,5
+i694,Persuasion (1995),Drama & Romance,22,39.66,4.03,False,0,0.8699387484292065,3,2
+i695,Kicking and Screaming (1995),Comedy & Musical,2,56.58,2.92,False,5,0.7876109387531434,8,0
+i696,City Hall (1996),Horror & Thriller,6,15.37,3.17,True,2,1.174460644078135,2,4
+i697,"Basketball Diaries, The (1995)",Drama & Romance,17,43.15,3.33,False,3,0.7773390804570004,9,1
+i698,"Browning Version, The (1994)",Drama & Romance,14,119.71,2.86,False,0,1.3694098509730093,6,3
+i699,Little Women (1994),Drama & Romance,1,47.11,3.64,False,4,1.4519759893237931,9,3
+i700,Miami Rhapsody (1995),Comedy & Musical,2,45.62,2.64,False,4,1.5637668901440716,0,4
+i701,"Wonderful, Horrible Life of Leni Riefenstahl, The (1993)",Documentary,12,58.0,4.0,False,3,0.614201395367916,8,0
+i702,Barcelona (1994),Comedy & Musical,14,69.0,3.04,False,4,1.0405330739385632,2,1
+i703,Widows' Peak (1994),Drama & Romance,4,16.24,3.77,False,5,0.5851669250947582,3,5
+i704,"House of the Spirits, The (1993)",Drama & Romance,4,19.01,3.0,False,5,0.3063337351305117,0,6
+i705,Singin' in the Rain (1952),Comedy & Musical,3,48.98,3.97,False,4,1.3117379562547566,10,0
+i706,Bad Moon (1996),Horror & Thriller,13,30.84,2.5,True,5,1.073471910902687,7,2
+i707,Enchanted April (1991),Drama & Romance,0,84.97,3.92,False,4,1.3358909193296256,10,6
+i708,"Sex, Lies, and Videotape (1989)",Drama & Romance,13,37.66,3.42,True,4,0.38143436710980566,6,2
+i709,Strictly Ballroom (1992),Comedy & Musical,11,16.76,4.04,False,3,1.7432892685929129,1,3
+i710,Better Off Dead... (1985),Comedy & Musical,11,23.39,3.59,False,4,1.741522850420548,3,6
+i711,"Substance of Fire, The (1996)",Drama & Romance,16,11.15,4.0,True,0,0.947499738255269,4,6
+i712,Tin Men (1987),Comedy & Musical,12,39.22,3.1,True,3,1.549088072775754,1,4
+i713,Othello (1995),Drama & Romance,17,40.13,3.53,False,2,0.6153528337083352,10,4
+i714,Carrington (1995),Drama & Romance,18,35.66,3.2,True,5,1.3563492418349454,10,4
+i715,To Die For (1995),Comedy & Musical,22,75.62,3.3,False,0,1.5688387852203487,6,1
+i716,Home for the Holidays (1995),Drama & Romance,19,80.28,3.16,False,3,1.4719993991211677,6,6
+i717,"Juror, The (1996)",Horror & Thriller,12,40.49,2.86,True,1,1.4676611173617362,7,0
+i718,In the Bleak Midwinter (1995),Comedy & Musical,11,15.16,3.57,True,5,0.9445399481332977,7,0
+i719,Canadian Bacon (1994),Action & Adventure,5,60.04,2.43,False,5,1.479984921668159,0,4
+i720,First Knight (1995),Action & Adventure,14,58.21,3.03,False,1,1.2860572195319508,5,5
+i721,Mallrats (1995),Comedy & Musical,3,51.47,3.49,True,5,0.44867709721630655,8,5
+i722,Nine Months (1995),Comedy & Musical,22,72.03,2.98,False,2,0.4212766060967802,8,4
+i723,Boys on the Side (1995),Comedy & Musical,20,24.63,3.14,False,5,1.4078832039019598,6,2
+i724,Circle of Friends (1995),Drama & Romance,2,120.38,3.57,False,4,1.1881961331593858,9,2
+i725,Exit to Eden (1994),Comedy & Musical,18,27.29,2.77,False,0,1.0290641757870662,6,2
+i726,Fluke (1995),Children & Animation,2,64.13,2.5,False,1,1.6108926862732422,4,1
+i727,Immortal Beloved (1994),Drama & Romance,17,18.97,3.47,False,2,1.239385535306828,4,2
+i728,Junior (1994),Sci-Fi & Fantasy,2,27.69,3.09,False,1,0.8442201176324502,7,0
+i729,Nell (1994),Drama & Romance,11,94.11,3.5,False,0,0.8708977122642757,9,2
+i730,"Queen Margot (Reine Margot, La) (1994)",Drama & Romance,15,38.7,3.5,False,5,1.1578665412263773,2,6
+i731,"Corrina, Corrina (1994)",Comedy & Musical,17,67.1,3.31,True,5,1.3904129270295227,3,4
+i732,Dave (1993),Comedy & Musical,10,49.64,3.63,False,2,1.0965299604236862,7,0
+i733,Go Fish (1994),Drama & Romance,22,41.84,3.25,True,1,1.0131413233287696,8,2
+i734,Made in America (1993),Comedy & Musical,18,87.2,2.57,False,1,1.3403510539812729,4,1
+i735,Philadelphia (1993),Drama & Romance,4,39.17,3.91,True,5,1.3078968248605545,7,1
+i736,Shadowlands (1993),Drama & Romance,16,18.1,3.95,True,1,1.4955202609203415,0,4
+i737,Sirens (1994),Comedy & Musical,17,29.51,2.96,False,0,0.3438276794159416,3,6
+i738,Threesome (1994),Comedy & Musical,8,58.08,2.88,False,2,1.3824281981229682,10,4
+i739,Pretty Woman (1990),Comedy & Musical,17,53.73,3.32,False,2,1.020640676427535,6,3
+i740,Jane Eyre (1996),Drama & Romance,21,20.14,3.42,True,3,0.3620396800497278,9,1
+i741,"Last Supper, The (1995)",Horror & Thriller,19,30.7,3.51,False,2,1.2685150422542795,2,1
+i742,Ransom (1996),Horror & Thriller,18,32.96,3.67,False,5,1.3248102910029143,3,5
+i743,"Crow: City of Angels, The (1996)",Horror & Thriller,15,36.73,1.94,False,3,1.0354407543170268,10,4
+i744,Michael Collins (1996),Action & Adventure,6,22.16,3.47,False,5,1.4406984664746443,10,3
+i745,"Ruling Class, The (1972)",Comedy & Musical,19,32.2,3.64,False,2,0.7003721629439523,9,4
+i746,Real Genius (1985),Comedy & Musical,8,30.63,3.67,False,3,0.5528608277971542,3,5
+i747,Benny & Joon (1993),Comedy & Musical,12,64.85,3.44,False,2,0.7761009276149178,8,5
+i748,"Saint, The (1997)",Horror & Thriller,7,66.08,3.1,False,4,0.8650757699439663,5,0
+i749,"MatchMaker, The (1997)",Comedy & Musical,7,40.99,3.16,False,4,1.2939004036032533,9,2
+i750,Amistad (1997),Drama & Romance,3,36.24,3.86,False,1,1.5182799068173414,9,0
+i751,Tomorrow Never Dies (1997),Horror & Thriller,23,47.29,3.42,True,5,1.3313772851180148,4,2
+i752,"Replacement Killers, The (1998)",Horror & Thriller,3,29.31,3.0,False,5,0.5109813386044022,3,4
+i753,Burnt By the Sun (1994),Drama & Romance,2,24.85,3.53,False,5,0.7993256272003861,10,1
+i754,Red Corner (1997),Horror & Thriller,22,27.55,3.37,False,1,0.487620570171667,4,1
+i755,Jumanji (1995),Children & Animation,13,32.1,3.35,False,4,1.280086299337077,4,3
+i756,Father of the Bride Part II (1995),Comedy & Musical,10,24.64,2.93,False,0,0.6222578173253412,7,3
+i757,Across the Sea of Time (1995),Documentary,17,47.81,2.33,True,0,1.0380803992777703,10,4
+i758,Lawnmower Man 2: Beyond Cyberspace (1996),Sci-Fi & Fantasy,9,63.51,1.74,True,5,1.4377447647920265,1,0
+i759,Fair Game (1995),Action & Adventure,3,19.94,2.18,True,0,1.2564089123824227,10,1
+i760,Screamers (1995),Sci-Fi & Fantasy,17,44.65,2.58,False,5,0.697560985997699,4,5
+i761,Nick of Time (1995),Horror & Thriller,4,39.5,3.08,True,2,0.7493001259245113,0,4
+i762,Beautiful Girls (1996),Drama & Romance,13,52.3,3.41,False,1,1.2300464299045477,3,6
+i763,Happy Gilmore (1996),Comedy & Musical,22,43.81,3.34,False,0,1.0742016240099161,5,5
+i764,If Lucy Fell (1996),Comedy & Musical,22,21.32,2.71,False,4,0.3945902312050666,7,5
+i765,Boomerang (1992),Comedy & Musical,8,23.46,2.81,False,4,1.5609873839103192,6,3
+i766,Man of the Year (1995),Documentary,18,44.75,3.14,False,2,1.0189198720804429,1,6
+i767,"Addiction, The (1995)",Horror & Thriller,14,73.75,2.2,True,4,0.960041519796198,5,2
+i768,Casper (1995),Children & Animation,11,14.57,3.07,False,1,0.5476590049483935,2,6
+i769,Congo (1995),Sci-Fi & Fantasy,3,52.41,2.25,True,3,0.815490728455806,2,2
+i770,Devil in a Blue Dress (1995),Horror & Thriller,9,79.93,3.4,True,1,0.7492372934726487,7,3
+i771,Johnny Mnemonic (1995),Sci-Fi & Fantasy,15,40.84,2.74,False,3,0.6561035242441402,8,4
+i772,Kids (1995),Drama & Romance,23,58.06,3.04,True,0,1.1011098619701598,1,2
+i773,Mute Witness (1994),Horror & Thriller,0,31.02,2.94,False,2,0.9434130404204231,6,1
+i774,"Prophecy, The (1995)",Horror & Thriller,17,41.54,2.74,False,3,1.5837965279720008,4,6
+i775,Something to Talk About (1995),Comedy & Musical,20,19.61,2.77,False,3,1.6620159655707414,3,3
+i776,Three Wishes (1995),Drama & Romance,22,13.66,3.17,False,2,0.5792101438421363,7,6
+i777,Castle Freak (1995),Horror & Thriller,10,70.65,1.0,False,3,0.40015814315081577,2,2
+i778,Don Juan DeMarco (1995),Comedy & Musical,2,26.94,3.49,False,3,1.4280063272316241,8,6
+i779,Drop Zone (1994),Action & Adventure,6,35.11,2.48,False,1,1.7422921054579135,4,4
+i780,Dumb & Dumber (1994),Comedy & Musical,20,22.04,2.91,False,1,1.5454001047812311,1,5
+i781,French Kiss (1995),Comedy & Musical,21,21.79,3.33,True,3,0.2855461031781021,8,5
+i782,Little Odessa (1994),Drama & Romance,15,40.42,2.56,False,5,0.626895326059699,9,1
+i783,Milk Money (1994),Comedy & Musical,2,30.62,2.71,False,4,0.3150134155618959,6,5
+i784,Beyond Bedlam (1993),Horror & Thriller,2,53.27,1.0,True,3,1.4811690655617498,7,6
+i785,Only You (1994),Comedy & Musical,11,55.29,3.17,True,5,1.1221104644384745,1,4
+i786,"Perez Family, The (1995)",Comedy & Musical,14,51.77,2.9,False,5,1.0205778117505808,3,6
+i787,Roommates (1995),Comedy & Musical,0,49.68,3.09,False,3,1.0816748229947915,3,5
+i788,Relative Fear (1994),Horror & Thriller,16,97.05,1.67,False,0,0.6286768880448868,8,4
+i789,Swimming with Sharks (1995),Comedy & Musical,13,25.85,3.56,False,3,1.1524575537082942,3,3
+i790,Tommy Boy (1995),Comedy & Musical,0,42.9,2.89,False,3,0.296000467696045,8,6
+i791,"Baby-Sitters Club, The (1995)",Children & Animation,2,77.68,2.5,False,1,1.2190175859562595,3,1
+i792,Bullets Over Broadway (1994),Comedy & Musical,10,82.98,3.78,False,5,1.3516507452682462,6,3
+i793,Crooklyn (1994),Comedy & Musical,17,21.66,3.44,False,5,1.2595393955677407,2,5
+i794,It Could Happen to You (1994),Drama & Romance,19,37.72,3.63,True,1,0.7481762774683304,6,6
+i795,Richie Rich (1994),Children & Animation,10,86.95,2.33,True,2,1.4893943726913141,0,1
+i796,Speechless (1994),Comedy & Musical,7,56.85,3.1,False,1,1.323315995676223,8,0
+i797,Timecop (1994),Sci-Fi & Fantasy,23,48.61,3.15,False,1,0.4424459843864168,0,2
+i798,Bad Company (1995),Action & Adventure,11,39.55,2.22,False,1,0.5427163308074725,10,6
+i799,Boys Life (1995),Drama & Romance,7,36.39,3.2,False,2,1.205662619767358,9,3
+i800,In the Mouth of Madness (1995),Horror & Thriller,10,50.93,2.92,False,1,0.6841242003340392,6,0
+i801,"Air Up There, The (1994)",Comedy & Musical,0,38.87,2.8,False,0,0.4291494121693554,10,0
+i802,Hard Target (1993),Horror & Thriller,7,43.16,2.64,True,2,0.4824534897248383,8,2
+i803,Heaven & Earth (1993),Action & Adventure,12,45.86,2.56,True,3,0.49842577081060097,1,2
+i804,Jimmy Hollywood (1994),Comedy & Musical,22,31.41,2.88,True,1,0.9666863602275733,8,0
+i805,Manhattan Murder Mystery (1993),Comedy & Musical,17,57.53,3.68,False,3,1.161078180144246,4,3
+i806,Menace II Society (1993),Action & Adventure,18,189.32,3.49,False,1,0.5146034122816224,9,3
+i807,Poetic Justice (1993),Drama & Romance,13,18.13,2.88,False,4,1.3187449155448316,9,1
+i808,"Program, The (1993)",Action & Adventure,2,51.85,2.85,False,3,0.6715189112522927,10,1
+i809,Rising Sun (1993),Action & Adventure,9,30.15,2.88,False,5,0.7173372075909412,4,4
+i810,"Shadow, The (1994)",Action & Adventure,23,58.85,2.83,False,0,0.5852479316111614,2,6
+i811,Thirty-Two Short Films About Glenn Gould (1993),Documentary,1,45.13,3.86,False,5,1.4278092039147865,1,6
+i812,Andre (1994),Children & Animation,21,64.54,2.93,False,2,1.6897207494053155,1,3
+i813,"Celluloid Closet, The (1995)",Documentary,16,79.36,3.79,False,0,0.9887497730171391,10,0
+i814,"Great Day in Harlem, A (1994)",Documentary,6,48.55,5.0,False,4,0.3130459621479883,6,6
+i815,One Fine Day (1996),Drama & Romance,18,77.66,3.22,False,1,0.6408539746382138,3,6
+i816,Candyman: Farewell to the Flesh (1995),Horror & Thriller,20,13.66,2.53,False,1,0.4870754366782691,4,1
+i817,Frisk (1995),Drama & Romance,1,97.66,2.67,False,5,1.5141434272780268,1,2
+i818,Girl 6 (1996),Comedy & Musical,2,53.19,2.91,False,1,0.37728098114980774,6,0
+i819,Eddie (1996),Comedy & Musical,15,75.58,2.72,False,3,1.6997143610325756,4,5
+i820,Space Jam (1996),Children & Animation,23,23.96,2.78,True,1,1.1327706649369391,8,5
+i821,Mrs. Winterbourne (1996),Comedy & Musical,0,29.1,3.12,False,0,1.0266096806112448,0,0
+i822,Faces (1968),Drama & Romance,15,47.43,3.0,False,0,1.5210259336287801,10,4
+i823,Mulholland Falls (1996),Horror & Thriller,3,43.72,2.9,True,0,0.29132143193718424,0,2
+i824,"Great White Hype, The (1996)",Comedy & Musical,15,50.8,2.75,False,2,1.4157291241105145,4,3
+i825,"Arrival, The (1996)",Sci-Fi & Fantasy,14,75.83,3.03,True,2,0.42490606835277483,3,1
+i826,"Phantom, The (1996)",Action & Adventure,2,18.24,2.54,False,0,1.5111671484106481,7,5
+i827,Daylight (1996),Horror & Thriller,16,71.75,2.78,False,2,1.0437643288567928,7,2
+i828,Alaska (1996),Children & Animation,21,44.28,2.69,True,1,0.3416941035401377,2,5
+i829,Fled (1996),Action & Adventure,20,39.82,2.74,False,3,1.4998675582019865,5,1
+i830,Power 98 (1995),Horror & Thriller,0,21.13,1.0,False,5,0.29097117560687746,5,4
+i831,Escape from L.A. (1996),Sci-Fi & Fantasy,5,56.7,2.46,False,4,0.45755603934040523,5,2
+i832,Bogus (1996),Children & Animation,5,13.19,2.5,False,5,1.4467367857399434,0,6
+i833,Bulletproof (1996),Action & Adventure,10,60.98,3.15,False,1,0.9473066857868364,1,3
+i834,Halloween: The Curse of Michael Myers (1995),Horror & Thriller,3,20.91,2.32,False,1,1.5720830565322506,5,5
+i835,"Gay Divorcee, The (1934)",Comedy & Musical,20,45.29,3.8,False,4,1.2031439091866254,2,0
+i836,Ninotchka (1939),Comedy & Musical,18,41.54,3.53,True,1,1.185293131555612,5,4
+i837,Meet John Doe (1941),Drama & Romance,19,79.13,3.94,False,5,0.6883526591980222,1,0
+i838,In the Line of Duty 2 (1987),Action & Adventure,4,40.32,3.0,False,2,0.4505207853276003,8,2
+i839,Loch Ness (1995),Horror & Thriller,0,31.16,2.5,False,1,1.691758586345024,2,1
+i840,Last Man Standing (1996),Action & Adventure,21,34.23,2.67,False,5,0.40719653371509273,7,0
+i841,"Glimmer Man, The (1996)",Horror & Thriller,6,83.32,2.71,False,3,1.0435159001103513,9,4
+i842,Pollyanna (1960),Children & Animation,15,57.65,3.04,True,4,0.6588528862521703,3,1
+i843,"Shaggy Dog, The (1959)",Children & Animation,21,36.36,3.04,False,2,0.6462109953721821,1,3
+i844,Freeway (1996),Drama & Romance,0,39.18,3.5,False,0,1.1418793289542197,0,5
+i845,That Thing You Do! (1996),Comedy & Musical,0,20.14,3.52,True,4,1.4469011757683032,3,1
+i846,To Gillian on Her 37th Birthday (1996),Drama & Romance,0,53.55,3.14,False,0,1.415769224246918,1,4
+i847,Looking for Richard (1996),Documentary,3,18.29,3.69,False,3,1.5532025337903304,9,2
+i848,"Murder, My Sweet (1944)",Horror & Thriller,1,64.21,3.86,True,2,0.6893541068685507,10,2
+i849,Days of Thunder (1990),Action & Adventure,19,47.02,2.68,True,4,0.9486270725726107,10,4
+i850,"Perfect Candidate, A (1996)",Documentary,14,145.44,4.5,False,5,0.26400185983003743,10,4
+i851,Two or Three Things I Know About Her (1966),Drama & Romance,23,25.44,3.75,False,2,1.3702864347045483,6,4
+i852,"Bloody Child, The (1996)",Horror & Thriller,19,41.89,1.0,True,5,0.7035146682134246,3,1
+i853,Braindead (1992),Horror & Thriller,23,108.36,4.08,False,0,1.0922402999052796,4,4
+i854,Bad Taste (1987),Horror & Thriller,5,80.0,3.53,False,0,0.503950423029176,2,1
+i855,Diva (1981),Horror & Thriller,6,31.13,3.6,False,5,1.4790992607014928,9,1
+i856,Night on Earth (1991),Comedy & Musical,20,49.32,3.78,False,3,1.4759083289174166,4,6
+i857,Paris Was a Woman (1995),Documentary,5,44.14,3.0,False,2,1.5661793721294333,4,0
+i858,Amityville: Dollhouse (1996),Horror & Thriller,1,50.77,1.0,False,0,0.31890549566008425,7,2
+i859,April Fool's Day (1986),Horror & Thriller,16,31.09,2.5,False,1,1.7386880646625205,4,3
+i860,"Believers, The (1987)",Horror & Thriller,19,42.17,2.21,False,4,0.6216691216595418,3,1
+i861,Nosferatu a Venezia (1986),Horror & Thriller,23,19.83,2.33,True,4,0.7141505290710242,2,5
+i862,Jingle All the Way (1996),Children & Animation,22,47.17,1.94,False,5,0.6240035937856692,0,3
+i863,"Garden of Finzi-Contini, The (Giardino dei Finzi-Contini, Il) (1970)",Drama & Romance,2,55.22,3.58,True,2,0.6512990475497986,0,5
+i864,My Fellow Americans (1996),Comedy & Musical,18,39.35,3.2,False,2,1.07899203415547,4,2
+i865,"Ice Storm, The (1997)",Drama & Romance,20,19.66,3.76,True,0,0.6097158164556693,10,6
+i866,Michael (1996),Comedy & Musical,16,72.28,3.31,False,0,0.8406569671006072,2,5
+i867,"Whole Wide World, The (1996)",Drama & Romance,19,52.91,3.75,True,2,1.2334098736648231,7,2
+i868,Hearts and Minds (1996),Drama & Romance,20,30.67,3.8,False,3,1.5040393053665904,3,6
+i869,Fools Rush In (1997),Comedy & Musical,10,38.32,3.17,False,0,1.2891122504003194,3,6
+i870,Touch (1997),Drama & Romance,0,20.82,2.75,True,2,1.1414842671809848,1,4
+i871,Vegas Vacation (1997),Comedy & Musical,10,26.41,2.46,False,3,0.47159284381160305,6,0
+i872,Love Jones (1997),Drama & Romance,4,33.7,3.16,False,4,1.474173402311924,7,4
+i873,Picture Perfect (1997),Comedy & Musical,2,81.49,2.9,False,5,0.30591233198955803,3,4
+i874,Career Girls (1997),Drama & Romance,2,32.03,3.43,False,2,0.6462874948529531,5,2
+i875,She's So Lovely (1997),Drama & Romance,16,60.73,2.88,False,2,0.3355883753979418,5,1
+i876,Money Talks (1997),Action & Adventure,12,33.69,2.7,True,5,1.2511434633766938,2,3
+i877,Excess Baggage (1997),Action & Adventure,12,49.91,2.5,False,4,0.8025566238902717,7,5
+i878,That Darn Cat! (1997),Children & Animation,17,41.08,2.38,True,1,1.2280727248073,6,2
+i879,"Peacemaker, The (1997)",Horror & Thriller,13,68.23,3.28,False,4,0.7705464389553854,0,3
+i880,Soul Food (1997),Drama & Romance,15,33.75,3.25,False,0,0.9336110961992412,5,0
+i881,Money Talks (1997),Action & Adventure,2,20.09,2.97,False,2,0.9369415152492713,4,4
+i882,Washington Square (1997),Drama & Romance,20,22.09,3.0,False,1,0.3183709805013169,8,6
+i883,Telling Lies in America (1997),Drama & Romance,10,33.8,3.1,False,5,0.8953397895190054,3,5
+i884,Year of the Horse (1997),Documentary,3,23.61,2.8,False,0,1.2115965446728039,10,3
+i885,Phantoms (1998),Horror & Thriller,19,54.13,2.12,True,5,1.0690783691131507,6,0
+i886,"Life Less Ordinary, A (1997)",Horror & Thriller,17,34.93,3.11,True,1,0.3629256494174309,1,3
+i887,Eve's Bayou (1997),Drama & Romance,1,144.55,3.68,False,0,1.2520839785301232,4,6
+i888,One Night Stand (1997),Drama & Romance,4,18.49,3.67,False,3,0.7132941323728914,9,0
+i889,"Tango Lesson, The (1997)",Drama & Romance,0,48.82,3.29,False,4,0.27165220416853314,2,1
+i890,Mortal Kombat: Annihilation (1997),Action & Adventure,6,25.09,2.0,True,0,0.4833933356263678,7,5
+i891,Bent (1997),Action & Adventure,2,34.45,2.0,False,0,0.9963394859748392,8,3
+i892,Flubber (1997),Children & Animation,17,47.32,2.74,False,0,0.715602488545103,7,1
+i893,For Richer or Poorer (1997),Comedy & Musical,12,13.79,2.42,True,2,1.2915745206303262,0,0
+i894,Home Alone 3 (1997),Children & Animation,23,49.64,1.71,True,0,0.6109802133486466,4,2
+i895,Scream 2 (1997),Horror & Thriller,17,114.18,3.12,False,4,1.409194252712753,3,4
+i896,"Sweet Hereafter, The (1997)",Drama & Romance,14,35.15,3.83,False,0,0.6797157720909699,3,5
+i897,Time Tracers (1995),Sci-Fi & Fantasy,12,50.21,1.0,False,4,1.1812955613766234,9,6
+i898,"Postman, The (1997)",Drama & Romance,1,73.61,3.42,False,5,1.4488245703767701,0,3
+i899,"Winter Guest, The (1997)",Drama & Romance,1,40.62,3.2,False,4,0.8283341929656234,5,2
+i900,Kundun (1997),Drama & Romance,14,32.98,3.74,False,5,0.3202074127232057,10,6
+i901,Mr. Magoo (1997),Comedy & Musical,0,14.13,2.1,False,5,1.0531682815883214,9,5
+i902,"Big Lebowski, The (1998)",Horror & Thriller,1,60.75,3.52,False,0,1.7431135923167504,6,1
+i903,Afterglow (1997),Drama & Romance,5,41.67,3.4,False,2,1.7034877995653703,10,4
+i904,Ma vie en rose (My Life in Pink) (1997),Comedy & Musical,21,26.57,3.09,True,4,0.5815332909162523,4,5
+i905,Great Expectations (1998),Drama & Romance,11,46.97,3.21,True,2,1.3835447641363785,6,1
+i906,Oscar & Lucinda (1997),Drama & Romance,17,32.93,2.75,False,4,0.7674277477300989,5,6
+i907,Vermin (1998),Comedy & Musical,9,33.85,2.0,False,4,0.4904087202746372,0,2
+i908,Half Baked (1998),Comedy & Musical,4,59.71,2.4,False,5,1.2488720509037399,0,3
+i909,Dangerous Beauty (1998),Drama & Romance,8,22.58,3.6,False,1,1.0013030942901535,9,3
+i910,Nil By Mouth (1997),Drama & Romance,2,74.44,3.52,True,2,1.058845836483516,1,4
+i911,Twilight (1998),Drama & Romance,18,21.92,3.52,False,0,1.4910889933532627,3,6
+i912,U.S. Marshalls (1998),Horror & Thriller,4,31.66,3.52,False,1,0.7548155138311345,6,2
+i913,Love and Death on Long Island (1997),Comedy & Musical,9,115.33,3.52,False,1,1.2506421393334946,6,2
+i914,Wild Things (1998),Horror & Thriller,23,77.48,3.52,True,2,0.799287200443938,5,5
+i915,Primary Colors (1998),Drama & Romance,14,46.3,3.52,False,2,0.3140858448706438,10,6
+i916,Lost in Space (1998),Sci-Fi & Fantasy,11,27.55,3.52,False,5,0.8170226610045234,8,6
+i917,Mercury Rising (1998),Horror & Thriller,13,33.84,3.52,False,4,1.675051694806202,10,5
+i918,City of Angels (1998),Drama & Romance,18,45.74,3.52,False,4,0.9748937231326256,7,4
+i919,"City of Lost Children, The (1995)",Sci-Fi & Fantasy,6,44.93,3.83,False,0,0.41234565525530226,10,5
+i920,Two Bits (1995),Drama & Romance,15,42.13,2.2,False,2,1.2817402440643388,6,6
+i921,Farewell My Concubine (1993),Drama & Romance,20,43.42,3.89,False,4,1.6950690245777817,5,0
+i922,Dead Man (1995),Action & Adventure,13,39.61,3.71,False,1,1.6119178698163856,8,4
+i923,Raise the Red Lantern (1991),Drama & Romance,10,21.44,4.12,False,2,1.107941256712208,9,0
+i924,White Squall (1996),Action & Adventure,3,34.06,3.39,False,4,0.8144211165227968,0,4
+i925,Unforgettable (1996),Sci-Fi & Fantasy,5,69.66,3.42,False,4,1.1210165027638606,10,2
+i926,Down Periscope (1996),Comedy & Musical,22,22.25,2.73,False,5,1.4738965932988743,7,2
+i927,"Flower of My Secret, The (Flor de mi secreto, La) (1995)",Drama & Romance,12,40.11,3.0,False,2,1.5418560130276813,9,6
+i928,"Craft, The (1996)",Horror & Thriller,7,29.27,3.11,False,2,1.4782658274136617,7,4
+i929,Harriet the Spy (1996),Children & Animation,10,46.62,2.77,False,2,0.9332145676626066,10,3
+i930,Chain Reaction (1996),Horror & Thriller,13,36.31,2.72,False,4,0.42828698435534496,3,6
+i931,"Island of Dr. Moreau, The (1996)",Sci-Fi & Fantasy,12,92.3,2.1,False,2,1.1037601401081645,2,0
+i932,First Kid (1996),Children & Animation,16,56.8,2.86,False,2,0.48464324205004783,2,4
+i933,"Funeral, The (1996)",Drama & Romance,6,22.88,2.53,False,1,0.341437500846784,2,1
+i934,"Preacher's Wife, The (1996)",Drama & Romance,15,61.68,2.88,False,2,0.9980017501432914,2,1
+i935,Paradise Road (1997),Action & Adventure,10,29.93,3.6,False,1,1.233060175069942,4,1
+i936,Brassed Off (1996),Comedy & Musical,22,33.04,3.95,False,3,1.5312209596095896,2,3
+i937,"Thousand Acres, A (1997)",Drama & Romance,3,51.58,3.58,False,5,1.4242533309314553,1,4
+i938,"Smile Like Yours, A (1997)",Comedy & Musical,3,34.48,3.0,False,4,1.5358607691348223,5,5
+i939,Murder in the First (1995),Horror & Thriller,11,68.9,3.69,False,2,1.3901031562313357,8,3
+i940,Airheads (1994),Comedy & Musical,12,29.94,2.48,True,5,1.304859095359209,1,6
+i941,With Honors (1994),Comedy & Musical,16,32.36,2.98,False,5,0.26520635371104945,5,2
+i942,What's Love Got to Do with It (1993),Drama & Romance,9,31.76,3.47,False,2,1.1891534677138158,7,1
+i943,Killing Zoe (1994),Horror & Thriller,21,33.23,3.43,True,4,0.43072270620867653,7,0
+i944,Renaissance Man (1994),Action & Adventure,11,76.39,3.08,False,2,0.3380006984988116,1,0
+i945,Charade (1963),Horror & Thriller,3,60.38,3.79,False,5,0.4846182281584831,8,3
+i946,"Fox and the Hound, The (1981)",Children & Animation,2,103.68,3.16,True,2,1.4849382421626254,0,2
+i947,"Big Blue, The (Grand bleu, Le) (1988)",Action & Adventure,23,137.02,3.4,False,1,1.365774089650032,2,5
+i948,Booty Call (1997),Comedy & Musical,3,26.34,2.13,False,0,1.6731586078078184,3,0
+i949,How to Make an American Quilt (1995),Drama & Romance,22,45.67,3.36,False,5,1.7184643879756156,9,1
+i950,Georgia (1995),Drama & Romance,6,24.49,2.96,False,1,1.5899259795609733,2,6
+i951,"Indian in the Cupboard, The (1995)",Children & Animation,2,29.89,2.91,False,4,0.44938907646549875,8,0
+i952,Blue in the Face (1995),Comedy & Musical,7,32.18,3.2,False,0,1.5675741113874706,10,2
+i953,Unstrung Heroes (1995),Comedy & Musical,14,25.99,3.37,False,3,1.507955702182968,10,1
+i954,Unzipped (1995),Documentary,10,26.06,3.62,True,2,1.556628789789546,3,3
+i955,Before Sunrise (1995),Drama & Romance,18,41.02,3.45,False,2,0.47752842567473713,1,6
+i956,Nobody's Fool (1994),Drama & Romance,14,24.0,3.59,False,1,0.4251877416599763,2,1
+i957,Pushing Hands (1992),Comedy & Musical,9,67.18,2.0,False,0,1.6357133193761224,8,2
+i958,To Live (Huozhe) (1994),Drama & Romance,15,27.87,3.67,False,2,0.5107399737017568,2,3
+i959,Dazed and Confused (1993),Comedy & Musical,23,179.66,3.36,False,2,0.8029325965639018,7,5
+i960,Naked (1993),Drama & Romance,9,35.18,3.18,False,4,0.9339772742410903,4,6
+i961,Orlando (1993),Drama & Romance,3,45.71,3.6,False,2,0.43666379174434666,8,0
+i962,Ruby in Paradise (1993),Drama & Romance,9,23.07,3.33,False,1,0.2809514320488211,6,3
+i963,Some Folks Call It a Sling Blade (1993),Horror & Thriller,20,103.48,4.32,False,1,1.7411357046506741,6,5
+i964,"Month by the Lake, A (1995)",Comedy & Musical,5,77.17,3.17,False,3,1.5649858672524417,8,0
+i965,Funny Face (1957),Comedy & Musical,22,51.15,3.6,False,2,1.618506894025956,10,5
+i966,"Affair to Remember, An (1957)",Drama & Romance,14,22.49,4.1,False,5,0.6768446039081777,4,1
+i967,Little Lord Fauntleroy (1936),Drama & Romance,14,48.99,3.1,False,2,0.5801523591181585,5,3
+i968,"Inspector General, The (1949)",Comedy & Musical,7,25.17,3.5,False,3,0.8887998372631399,6,6
+i969,Winnie the Pooh and the Blustery Day (1968),Children & Animation,22,91.6,3.77,True,0,0.9299790534670103,9,4
+i970,Hear My Song (1991),Comedy & Musical,0,66.08,2.75,False,1,0.25839915829636095,5,6
+i971,Mediterraneo (1991),Action & Adventure,7,46.25,3.64,False,5,1.4188796688397494,4,4
+i972,Passion Fish (1992),Drama & Romance,10,13.04,3.05,False,2,1.745000557213026,9,1
+i973,Grateful Dead (1995),Documentary,11,26.97,3.5,False,2,1.0430363051531342,10,4
+i974,Eye for an Eye (1996),Horror & Thriller,11,62.19,3.1,True,3,0.8323880425186769,6,4
+i975,Fear (1996),Horror & Thriller,3,80.86,3.11,False,0,0.839127839831805,1,2
+i976,Solo (1996),Sci-Fi & Fantasy,5,76.78,1.83,False,3,0.394115698258151,3,0
+i977,"Substitute, The (1996)",Action & Adventure,2,19.89,2.81,False,2,0.6492427275460176,5,4
+i978,Heaven's Prisoners (1996),Horror & Thriller,13,51.27,2.5,True,0,1.0031991829519469,7,4
+i979,"Trigger Effect, The (1996)",Horror & Thriller,8,73.26,3.29,True,2,0.8977720017020461,7,5
+i980,Mother Night (1996),Drama & Romance,13,19.24,3.3,False,2,1.0675521186146653,9,0
+i981,Dangerous Ground (1997),Drama & Romance,14,43.92,1.57,False,1,1.52359847295611,0,3
+i982,Maximum Risk (1996),Horror & Thriller,16,50.56,2.83,True,3,0.587863454049418,5,5
+i983,"Rich Man's Wife, The (1996)",Horror & Thriller,13,37.94,2.4,True,4,0.29149627135946793,7,6
+i984,Shadow Conspiracy (1997),Horror & Thriller,15,17.47,2.81,False,1,0.3073381679241111,10,6
+i985,Blood & Wine (1997),Drama & Romance,14,37.47,2.84,True,5,0.45125320796028756,1,1
+i986,Turbulence (1997),Horror & Thriller,15,37.44,2.57,False,3,1.1057244772066037,9,1
+i987,Underworld (1997),Horror & Thriller,14,40.95,2.33,False,4,1.4622772150568872,0,4
+i988,"Beautician and the Beast, The (1997)",Comedy & Musical,7,33.27,2.23,True,0,1.5802089089209472,2,3
+i989,Cats Don't Dance (1997),Children & Animation,5,35.33,2.76,False,4,1.2026698029624567,9,1
+i990,Anna Karenina (1997),Drama & Romance,18,43.23,3.19,True,2,0.8547148786763401,8,0
+i991,Keys to Tulsa (1997),Drama & Romance,8,55.01,2.29,False,4,0.48177206223422114,10,1
+i992,Head Above Water (1996),Horror & Thriller,13,37.87,3.0,False,4,0.8521275091652185,6,2
+i993,Hercules (1997),Children & Animation,4,35.93,3.42,False,1,0.7486227008616753,6,5
+i994,"Last Time I Committed Suicide, The (1997)",Drama & Romance,10,46.18,2.5,False,1,1.5550388212857067,5,0
+i995,"Kiss Me, Guido (1997)",Comedy & Musical,12,16.88,2.86,True,0,0.9800790661159109,5,0
+i996,"Big Green, The (1995)",Children & Animation,15,55.97,2.55,False,3,0.5892938499317932,5,1
+i997,Stuart Saves His Family (1995),Comedy & Musical,12,44.08,2.08,False,4,0.6832016002236698,3,6
+i998,Cabin Boy (1994),Comedy & Musical,8,44.98,2.38,False,2,0.4547052468140335,9,6
+i999,Clean Slate (1994),Comedy & Musical,23,71.28,2.5,False,0,1.6278781736036967,3,3
+i1000,Lightning Jack (1994),Action & Adventure,12,16.61,3.0,True,1,0.3255187693547028,6,0
+i1001,"Stupids, The (1996)",Comedy & Musical,19,16.43,2.0,False,2,0.26926937283384134,7,0
+i1002,"Pest, The (1997)",Comedy & Musical,17,50.56,1.88,False,5,0.5244834002903032,5,6
+i1003,That Darn Cat! (1997),Children & Animation,13,43.94,2.17,False,0,1.4663110268659385,6,3
+i1004,Geronimo: An American Legend (1993),Action & Adventure,21,48.01,3.12,False,2,1.035200179946622,0,0
+i1005,"Double vie de Véronique, La (Double Life of Veronique, The) (1991)",Drama & Romance,3,35.0,3.85,False,3,1.1887649310654795,3,5
+i1006,Until the End of the World (Bis ans Ende der Welt) (1991),Sci-Fi & Fantasy,22,61.47,2.68,False,1,0.7865975131236023,4,3
+i1007,Waiting for Guffman (1996),Comedy & Musical,20,70.29,4.14,False,5,0.35301697832375506,4,2
+i1008,I Shot Andy Warhol (1996),Drama & Romance,12,56.16,3.42,False,5,1.5342372437382523,9,3
+i1009,Stealing Beauty (1996),Drama & Romance,17,38.7,3.43,False,2,0.5378414081881111,9,1
+i1010,Basquiat (1996),Drama & Romance,12,15.37,3.27,False,4,0.29958880081767203,7,6
+i1011,2 Days in the Valley (1996),Drama & Romance,6,64.77,3.23,False,4,1.1090562038997906,3,5
+i1012,Private Parts (1997),Comedy & Musical,19,81.22,3.52,False,4,0.3749338305769016,0,1
+i1013,Anaconda (1997),Horror & Thriller,5,60.86,2.3,False,1,0.3936427777897513,8,5
+i1014,Romy and Michele's High School Reunion (1997),Comedy & Musical,7,28.4,3.12,False,0,1.4505655472237877,9,1
+i1015,Shiloh (1997),Children & Animation,12,61.76,2.89,True,2,0.9874143839769932,5,3
+i1016,Con Air (1997),Horror & Thriller,20,67.8,3.46,False,0,0.6122626783707146,9,5
+i1017,Trees Lounge (1996),Drama & Romance,9,96.13,3.18,False,1,0.7729396350392781,10,0
+i1018,Tie Me Up! Tie Me Down! (1990),Drama & Romance,11,28.45,3.12,False,3,1.3438614682647572,6,5
+i1019,"Die xue shuang xiong (Killer, The) (1989)",Horror & Thriller,0,39.37,3.93,False,3,0.34953121713490276,2,1
+i1020,Gaslight (1944),Horror & Thriller,2,64.07,3.73,False,1,0.42472092389981486,0,4
+i1021,8 1/2 (1963),Drama & Romance,1,45.38,3.71,False,0,1.1743930524858546,8,3
+i1022,"Fast, Cheap & Out of Control (1997)",Documentary,1,25.22,3.41,False,1,1.160457601700661,6,0
+i1023,Fathers' Day (1997),Comedy & Musical,20,54.25,2.59,True,2,1.7086932768030576,1,5
+i1024,Mrs. Dalloway (1997),Drama & Romance,20,58.89,3.64,False,4,0.8118242218831744,0,1
+i1025,Fire Down Below (1997),Horror & Thriller,19,46.08,2.72,False,2,0.3476164407662738,10,6
+i1026,"Lay of the Land, The (1997)",Comedy & Musical,1,49.21,2.5,False,1,1.056306152274442,3,5
+i1027,"Shooter, The (1995)",Action & Adventure,1,38.74,2.0,False,3,1.2075202176426854,3,1
+i1028,Grumpier Old Men (1995),Comedy & Musical,6,92.34,2.99,False,0,0.4594041786793736,6,4
+i1029,Jury Duty (1995),Comedy & Musical,13,28.11,2.17,False,1,1.0792929603027952,4,2
+i1030,"Beverly Hillbillies, The (1993)",Comedy & Musical,8,32.87,2.25,False,0,0.5466506824873969,10,4
+i1031,Lassie (1994),Children & Animation,11,44.34,1.6,True,3,1.5170950868216027,7,3
+i1032,Little Big League (1994),Children & Animation,4,68.43,2.91,False,2,1.5027422436757445,3,2
+i1033,Homeward Bound II: Lost in San Francisco (1996),Children & Animation,17,20.86,2.81,False,3,0.8944436439976626,2,4
+i1034,"Quest, The (1996)",Action & Adventure,7,22.9,2.36,False,3,1.700114785769206,9,1
+i1035,Cool Runnings (1993),Comedy & Musical,1,15.92,3.23,False,2,1.7196608116746124,6,6
+i1036,Drop Dead Fred (1991),Sci-Fi & Fantasy,17,44.82,2.67,False,5,0.44387663342142925,10,6
+i1037,Grease 2 (1982),Comedy & Musical,21,25.21,1.95,False,5,0.8015707072487015,3,1
+i1038,Switchback (1997),Horror & Thriller,0,36.38,2.82,False,0,1.150482205069967,0,5
+i1039,Hamlet (1996),Drama & Romance,10,61.37,4.04,False,5,0.37725671437216657,9,6
+i1040,Two if by Sea (1996),Comedy & Musical,19,31.99,2.65,False,1,0.8239832557212056,2,0
+i1041,Forget Paris (1995),Comedy & Musical,16,49.5,3.17,False,1,0.6417581260248861,9,5
+i1042,Just Cause (1995),Horror & Thriller,20,37.96,3.11,False,3,1.678075331450056,7,6
+i1043,Rent-a-Kid (1995),Comedy & Musical,9,61.7,2.83,False,0,0.8673787342472057,2,1
+i1044,"Paper, The (1994)",Comedy & Musical,8,55.92,3.18,False,2,1.3940062878212687,8,4
+i1045,Fearless (1993),Drama & Romance,17,31.2,3.14,True,1,0.8300580452682607,0,5
+i1046,Malice (1993),Horror & Thriller,3,40.53,3.2,True,2,0.4477181056282532,4,2
+i1047,Multiplicity (1996),Comedy & Musical,5,74.3,2.8,False,4,1.5447272952412712,3,1
+i1048,She's the One (1996),Comedy & Musical,14,53.68,2.95,False,5,0.2506253753546558,7,2
+i1049,House Arrest (1996),Comedy & Musical,16,21.93,2.53,False,1,0.33391131096167503,5,2
+i1050,"Ghost and Mrs. Muir, The (1947)",Drama & Romance,2,61.2,3.56,False,3,0.7965766088455648,6,5
+i1051,"Associate, The (1996)",Comedy & Musical,12,25.64,3.25,False,2,1.2803473832781047,5,2
+i1052,Dracula: Dead and Loving It (1995),Horror & Thriller,8,89.35,2.24,False,2,0.7625564429361635,8,2
+i1053,Now and Then (1995),Drama & Romance,12,73.58,3.5,True,3,0.34946922643146244,1,6
+i1054,Mr. Wrong (1996),Comedy & Musical,23,50.97,2.3,False,5,0.7267600506012233,7,4
+i1055,"Simple Twist of Fate, A (1994)",Drama & Romance,1,47.7,3.12,True,2,0.6174712884852435,0,6
+i1056,Cronos (1992),Horror & Thriller,23,39.72,3.33,False,0,0.25812969972729694,0,4
+i1057,"Pallbearer, The (1996)",Comedy & Musical,10,61.9,2.3,True,5,1.0522028697706027,7,6
+i1058,"War, The (1994)",Action & Adventure,18,36.63,3.18,True,5,0.4249688721162791,1,1
+i1059,Don't Be a Menace to South Central While Drinking Your Juice in the Hood (1996),Comedy & Musical,10,49.6,2.73,True,1,0.6812444331949992,8,6
+i1060,"Adventures of Pinocchio, The (1996)",Children & Animation,7,68.19,2.88,True,3,1.2117847453336217,1,6
+i1061,"Evening Star, The (1996)",Comedy & Musical,18,33.29,2.8,True,5,1.3376735332344658,1,0
+i1062,Four Days in September (1997),Drama & Romance,16,32.4,3.14,False,3,0.6451834402840337,10,2
+i1063,"Little Princess, A (1995)",Children & Animation,3,24.27,3.66,False,2,0.743790506597851,1,2
+i1064,Crossfire (1947),Drama & Romance,16,25.9,4.0,False,5,0.6203638571911978,10,2
+i1065,Koyaanisqatsi (1983),Documentary,18,17.67,3.44,False,4,1.6853329004742879,3,5
+i1066,Balto (1995),Children & Animation,9,63.51,2.64,False,3,0.5357795904811042,8,4
+i1067,Bottle Rocket (1996),Comedy & Musical,22,108.94,3.61,False,0,0.5247709054505144,10,1
+i1068,"Star Maker, The (Uomo delle stelle, L') (1995)",Drama & Romance,15,89.92,3.0,False,2,0.917552943747298,1,4
+i1069,Amateur (1994),Horror & Thriller,8,19.56,3.24,True,4,0.5339595388008538,3,6
+i1070,Living in Oblivion (1995),Comedy & Musical,0,63.35,3.73,False,1,0.4850626844284122,6,3
+i1071,Party Girl (1995),Comedy & Musical,16,89.78,3.07,False,3,0.3938193065516282,9,6
+i1072,"Pyromaniac's Love Story, A (1995)",Comedy & Musical,5,35.09,2.17,False,3,1.210256872162374,2,4
+i1073,Shallow Grave (1994),Horror & Thriller,18,46.39,3.8,False,0,1.168123382352844,2,6
+i1074,Reality Bites (1994),Comedy & Musical,12,16.16,3.0,False,3,1.2252443378169495,4,6
+i1075,"Man of No Importance, A (1994)",Drama & Romance,11,50.38,3.5,False,4,1.4099500120140944,2,0
+i1076,"Pagemaster, The (1994)",Children & Animation,3,25.91,2.11,False,1,0.7395370191888637,2,5
+i1077,Love and a .45 (1994),Horror & Thriller,17,48.72,3.12,False,3,1.6276356004178822,1,1
+i1078,Oliver & Company (1988),Children & Animation,3,20.2,2.71,False,4,1.349806916603134,9,5
+i1079,Joe's Apartment (1996),Comedy & Musical,10,57.84,2.34,False,0,1.4570628828717802,8,5
+i1080,Celestial Clockwork (1994),Comedy & Musical,20,73.59,4.0,False,3,1.3314432457400667,1,1
+i1081,Curdled (1996),Drama & Romance,22,29.81,3.0,True,1,0.7876834681488427,5,0
+i1082,Female Perversions (1996),Drama & Romance,23,24.97,2.67,True,2,0.6745487320939524,7,2
+i1083,Albino Alligator (1996),Horror & Thriller,22,15.0,2.5,False,3,0.8837756043685212,6,2
+i1084,Anne Frank Remembered (1995),Documentary,13,38.59,3.85,False,0,0.3955455408000377,10,3
+i1085,Carried Away (1996),Drama & Romance,4,32.97,3.0,False,0,0.9269207523489207,7,0
+i1086,It's My Party (1995),Drama & Romance,20,20.3,3.22,False,2,0.31471147464285976,7,0
+i1087,Bloodsport 2 (1995),Action & Adventure,19,55.3,1.75,True,5,0.25591894004079174,0,3
+i1088,Double Team (1997),Action & Adventure,23,35.21,2.2,False,0,1.6472484092120392,0,5
+i1089,Speed 2: Cruise Control (1997),Horror & Thriller,15,25.75,2.06,True,4,1.2840052908818393,6,2
+i1090,Sliver (1993),Horror & Thriller,3,33.42,2.39,False,0,1.0927704205989535,9,2
+i1091,Pete's Dragon (1977),Children & Animation,12,75.34,2.76,False,2,0.7616530591345867,4,1
+i1092,Dear God (1996),Comedy & Musical,10,59.61,2.4,False,2,1.1058070220276113,7,1
+i1093,Live Nude Girls (1995),Comedy & Musical,20,41.32,3.18,True,2,1.5873636645074976,2,2
+i1094,"Thin Line Between Love and Hate, A (1996)",Comedy & Musical,9,60.09,2.42,False,0,1.2285702009157968,5,1
+i1095,High School High (1996),Comedy & Musical,7,24.68,2.62,True,4,1.1537229969302563,8,2
+i1096,Commandments (1997),Drama & Romance,1,44.81,3.0,True,1,0.940306754457517,7,1
+i1097,"Hate (Haine, La) (1995)",Drama & Romance,20,47.46,3.62,False,4,0.768545545976287,1,4
+i1098,Flirting With Disaster (1996),Comedy & Musical,18,34.86,3.66,False,3,1.2978206708825677,9,2
+i1099,"Red Firecracker, Green Firecracker (1994)",Drama & Romance,0,54.82,3.14,False,3,1.7214714115237213,10,5
+i1100,What Happened Was... (1994),Comedy & Musical,10,29.85,2.71,True,1,0.8871365402808852,5,4
+i1101,Six Degrees of Separation (1993),Drama & Romance,11,56.89,3.84,False,3,0.8383078060213012,3,4
+i1102,Two Much (1996),Comedy & Musical,11,58.1,2.4,False,5,0.8921702085475638,5,4
+i1103,Trust (1990),Comedy & Musical,22,10.25,3.71,True,5,0.8883159520745822,8,6
+i1104,C'est arrivé près de chez vous (1992),Comedy & Musical,3,79.95,3.0,False,5,1.7359371600527427,4,1
+i1105,Firestorm (1998),Horror & Thriller,7,9.61,2.56,True,1,1.3101673862640109,0,6
+i1106,"Newton Boys, The (1998)",Drama & Romance,4,32.4,3.52,False,3,0.7887766738158875,0,1
+i1107,Beyond Rangoon (1995),Drama & Romance,5,73.62,3.06,True,2,0.8072535607400839,8,0
+i1108,Feast of July (1995),Drama & Romance,21,37.62,2.33,True,5,0.8961953871160836,8,5
+i1109,Death and the Maiden (1994),Horror & Thriller,22,21.18,3.44,False,5,0.30506828137067454,8,6
+i1110,Tank Girl (1995),Sci-Fi & Fantasy,1,25.52,2.74,False,5,1.041724603031875,1,0
+i1111,Double Happiness (1994),Drama & Romance,15,73.68,3.33,True,0,1.467071427284147,1,4
+i1112,Cobb (1994),Drama & Romance,5,16.87,2.71,True,1,1.2408516898112658,4,3
+i1113,Mrs. Parker and the Vicious Circle (1994),Drama & Romance,4,77.54,3.2,False,4,0.5476312701423124,2,1
+i1114,Faithful (1996),Comedy & Musical,7,42.89,3.22,False,4,1.342051362067555,4,3
+i1115,Twelfth Night (1996),Comedy & Musical,4,24.29,3.35,False,2,1.3291879094980454,6,4
+i1116,"Mark of Zorro, The (1940)",Action & Adventure,11,32.94,3.64,True,0,0.6438088234734956,3,4
+i1117,Surviving Picasso (1996),Drama & Romance,23,26.51,2.93,False,0,1.1843119852854027,1,3
+i1118,Up in Smoke (1978),Comedy & Musical,14,67.99,3.24,True,4,1.1664235496829043,4,6
+i1119,Some Kind of Wonderful (1987),Drama & Romance,17,63.59,3.62,True,2,1.5096814357842723,7,1
+i1120,I'm Not Rappaport (1996),Comedy & Musical,11,18.67,3.0,False,2,0.4541084677501619,6,4
+i1121,"Umbrellas of Cherbourg, The (Parapluies de Cherbourg, Les) (1964)",Comedy & Musical,0,36.04,3.5,False,4,0.5422577567672842,3,2
+i1122,They Made Me a Criminal (1939),Drama & Romance,2,28.64,5.0,False,0,0.9789542556517079,3,6
+i1123,"Last Time I Saw Paris, The (1954)",Drama & Romance,6,84.19,4.0,False,4,0.31621772333846054,6,1
+i1124,"Farewell to Arms, A (1932)",Action & Adventure,5,22.45,3.82,False,1,0.8733912964025599,1,6
+i1125,"Innocents, The (1961)",Horror & Thriller,20,98.34,4.0,False,5,1.4323285629995848,9,4
+i1126,"Old Man and the Sea, The (1958)",Action & Adventure,20,43.36,3.22,False,5,0.4730715909759973,9,1
+i1127,"Truman Show, The (1998)",Drama & Romance,20,24.66,3.0,False,3,0.9399231054047872,0,5
+i1128,Heidi Fleiss: Hollywood Madam (1995) ,Documentary,15,31.43,2.69,False,1,1.7346538500736668,10,1
+i1129,Chungking Express (1994),Drama & Romance,13,29.53,3.56,False,1,1.0088800201372965,0,1
+i1130,Jupiter's Wife (1994),Documentary,15,23.31,4.0,False,1,0.9974857361831357,5,2
+i1131,Safe (1995),Horror & Thriller,9,46.23,3.92,True,5,1.088190375586252,7,4
+i1132,Feeling Minnesota (1996),Drama & Romance,16,23.86,2.7,False,1,0.5290065554991118,3,2
+i1133,Escape to Witch Mountain (1975),Children & Animation,19,14.82,3.0,True,2,0.4707458240289164,2,3
+i1134,Get on the Bus (1996),Drama & Romance,18,36.47,3.29,False,2,1.2660319436726626,0,3
+i1135,"Doors, The (1991)",Comedy & Musical,14,17.9,3.0,False,4,0.8436502148586553,8,1
+i1136,Ghosts of Mississippi (1996),Drama & Romance,1,30.27,3.4,True,5,0.6848599423232136,0,1
+i1137,Beautiful Thing (1996),Drama & Romance,17,27.99,3.91,True,3,0.2970874298798464,5,2
+i1138,Best Men (1997),Action & Adventure,8,28.52,3.0,False,4,1.5190757457677238,4,1
+i1139,Hackers (1995),Horror & Thriller,17,119.91,2.62,False,3,0.2984932987672491,10,6
+i1140,"Road to Wellville, The (1994)",Comedy & Musical,12,45.35,2.38,False,2,1.374974686124979,10,2
+i1141,"War Room, The (1993)",Documentary,21,49.85,3.29,False,0,0.8229828384978715,8,2
+i1142,When We Were Kings (1996),Documentary,8,18.14,4.13,True,1,1.1480317157569753,8,4
+i1143,Hard Eight (1996),Horror & Thriller,22,31.8,4.09,False,2,0.6215170010352435,5,5
+i1144,"Quiet Room, The (1996)",Drama & Romance,20,49.1,4.0,True,0,0.4830994993481097,3,4
+i1145,Blue Chips (1994),Drama & Romance,7,26.42,2.67,False,1,1.050082001252421,1,3
+i1146,Calendar Girl (1993),Drama & Romance,11,69.43,2.0,False,2,1.2934265424312155,10,6
+i1147,My Family (1995),Drama & Romance,12,24.17,3.65,False,2,0.5432399424177199,4,6
+i1148,Tom & Viv (1994),Drama & Romance,18,38.21,3.29,False,4,0.9045384211488463,4,1
+i1149,Walkabout (1971),Drama & Romance,16,32.89,3.94,True,5,0.9169824554370936,1,1
+i1150,Last Dance (1996),Drama & Romance,20,47.87,3.25,True,4,0.5739687236191942,3,2
+i1151,Original Gangstas (1996),Drama & Romance,8,32.01,2.14,False,0,1.0975741693781966,6,5
+i1152,In Love and War (1996),Action & Adventure,12,38.51,3.41,False,2,0.468903530172551,4,6
+i1153,Backbeat (1993),Comedy & Musical,10,39.18,3.4,True,4,1.01462375997787,6,4
+i1154,Alphaville (1965),Sci-Fi & Fantasy,21,30.54,3.44,False,3,0.42014726704899924,2,4
+i1155,"Rendezvous in Paris (Rendez-vous de Paris, Les) (1995)",Comedy & Musical,7,56.2,2.5,False,2,0.9783136132827062,0,1
+i1156,Cyclo (1995),Drama & Romance,14,49.67,3.0,True,2,0.7173985823133353,9,4
+i1157,"Relic, The (1997)",Horror & Thriller,2,42.18,3.0,True,2,0.9283694381223024,4,1
+i1158,"Fille seule, La (A Single Girl) (1995)",Drama & Romance,20,35.55,4.0,False,3,0.9006240391647613,3,3
+i1159,Stalker (1979),Sci-Fi & Fantasy,9,65.67,3.38,False,1,1.6118996842278892,3,1
+i1160,Love! Valour! Compassion! (1997),Drama & Romance,8,39.19,3.82,False,3,0.9849033999346941,7,0
+i1161,Palookaville (1996),Action & Adventure,13,37.82,3.0,False,1,1.4777483558153115,6,6
+i1162,Phat Beach (1996),Comedy & Musical,11,46.46,1.6,False,4,0.5884785893675728,4,6
+i1163,"Portrait of a Lady, The (1996)",Drama & Romance,20,102.99,2.71,False,5,0.7781241919513883,10,4
+i1164,Zeus and Roxanne (1997),Children & Animation,12,22.56,2.17,False,3,0.3626340709497864,9,4
+i1165,Big Bully (1996),Comedy & Musical,12,64.79,1.83,False,2,0.8811216922322405,2,1
+i1166,Love & Human Remains (1993),Comedy & Musical,2,17.11,3.18,False,5,1.2530498306123965,7,4
+i1167,"Sum of Us, The (1994)",Comedy & Musical,0,49.15,3.33,False,3,1.5072505511640943,10,5
+i1168,Little Buddha (1993),Drama & Romance,9,96.92,3.4,False,2,1.0988723676987329,5,3
+i1169,Fresh (1994),Drama & Romance,23,56.3,4.12,False,0,1.2101090043896177,0,1
+i1170,Spanking the Monkey (1994),Comedy & Musical,22,48.02,3.33,False,0,0.5159006164254223,1,2
+i1171,Wild Reeds (1994),Drama & Romance,15,33.32,2.92,False,1,0.30580905735015906,7,5
+i1172,"Women, The (1939)",Comedy & Musical,15,44.78,3.89,False,1,1.437532217765974,9,1
+i1173,Bliss (1997),Drama & Romance,9,38.87,2.67,False,4,0.5005573111619296,1,6
+i1174,Caught (1996),Horror & Thriller,4,29.76,3.25,False,3,0.38675430329912863,6,5
+i1175,Hugo Pool (1997),Drama & Romance,0,38.14,3.4,False,5,1.656343481359893,5,6
+i1176,Welcome To Sarajevo (1997),Action & Adventure,8,48.69,3.24,False,3,1.6952820460887648,3,3
+i1177,Dunston Checks In (1996),Comedy & Musical,7,30.04,1.33,False,5,1.174385937403742,6,1
+i1178,Major Payne (1994),Comedy & Musical,4,29.46,2.53,False,3,0.8179559090309401,9,0
+i1179,Man of the House (1995),Comedy & Musical,6,22.34,1.88,True,2,1.4998593114460779,2,3
+i1180,I Love Trouble (1994),Action & Adventure,0,53.61,2.33,False,4,0.5570799390031187,0,2
+i1181,"Low Down Dirty Shame, A (1994)",Action & Adventure,14,57.91,2.71,False,2,0.8940884911445228,3,0
+i1182,Cops and Robbersons (1994),Comedy & Musical,22,49.51,2.18,False,1,0.7855259485009026,3,6
+i1183,"Cowboy Way, The (1994)",Action & Adventure,16,71.44,2.25,False,2,1.6190499861125225,7,6
+i1184,"Endless Summer 2, The (1994)",Documentary,10,46.07,2.5,False,3,1.6296661230434104,5,2
+i1185,In the Army Now (1994),Action & Adventure,10,53.64,2.14,False,2,1.2263288894854996,0,4
+i1186,"Inkwell, The (1994)",Comedy & Musical,7,51.33,3.0,True,4,0.4161102104090378,3,2
+i1187,Switchblade Sisters (1975),Drama & Romance,3,42.12,3.25,False,5,0.9732891844874537,8,3
+i1188,Young Guns II (1990),Action & Adventure,14,33.81,2.81,False,2,0.6179925493360852,5,4
+i1189,Prefontaine (1997),Drama & Romance,13,133.4,5.0,False,1,1.5773734947767228,6,2
+i1190,That Old Feeling (1997),Comedy & Musical,0,35.17,3.5,False,2,0.45760419852430284,2,5
+i1191,"Letter From Death Row, A (1998)",Drama & Romance,9,31.61,3.52,False,5,0.33146541379106104,3,1
+i1192,"Boys of St. Vincent, The (1993)",Drama & Romance,6,54.78,3.2,True,1,1.3066435503251173,1,4
+i1193,Before the Rain (Pred dozhdot) (1994),Drama & Romance,4,50.01,3.5,True,5,0.9299291124522293,0,6
+i1194,Once Were Warriors (1994),Drama & Romance,16,21.84,4.0,False,2,1.5075473314046266,0,5
+i1195,Strawberry and Chocolate (Fresa y chocolate) (1993),Drama & Romance,12,77.3,3.14,False,5,0.36194444675396764,6,0
+i1196,"Savage Nights (Nuits fauves, Les) (1992)",Drama & Romance,15,42.06,3.0,True,4,1.4516141989117637,1,0
+i1197,"Family Thing, A (1996)",Comedy & Musical,17,25.3,3.54,False,4,0.3060021292662375,6,4
+i1198,Purple Noon (1960),Horror & Thriller,23,79.89,2.75,False,5,0.29210501787093546,10,6
+i1199,Cemetery Man (Dellamorte Dellamore) (1994),Horror & Thriller,19,60.29,3.0,False,1,0.9419736275965445,7,5
+i1200,Kim (1950),Children & Animation,14,23.43,2.67,False,3,0.5819369345209777,6,6
+i1201,Marlene Dietrich: Shadow and Light (1996) ,Documentary,21,107.22,3.52,True,0,1.140578060509796,1,1
+i1202,"Maybe, Maybe Not (Bewegte Mann, Der) (1994)",Comedy & Musical,11,61.29,3.17,True,1,0.28872549131720565,5,3
+i1203,Top Hat (1935),Comedy & Musical,23,43.87,3.85,False,0,0.3030843135444678,9,5
+i1204,To Be or Not to Be (1942),Action & Adventure,18,97.65,3.5,False,4,1.3407227442579106,4,4
+i1205,"Secret Agent, The (1996)",Drama & Romance,15,47.75,3.0,False,3,0.5652477437384675,9,5
+i1206,Amos & Andrew (1993),Comedy & Musical,21,43.48,2.69,False,4,1.2346256854911004,7,1
+i1207,Jade (1995),Horror & Thriller,12,31.69,2.29,False,1,1.374883242251138,2,3
+i1208,Kiss of Death (1995),Horror & Thriller,17,58.98,2.85,False,1,0.33899674858745116,1,3
+i1209,Mixed Nuts (1994),Comedy & Musical,6,55.96,2.57,False,4,1.4046309316963588,0,6
+i1210,Virtuosity (1995),Sci-Fi & Fantasy,23,44.42,2.69,False,4,0.6526318269419291,3,1
+i1211,Blue Sky (1994),Drama & Romance,14,29.7,3.27,True,5,0.8343189372996224,3,2
+i1212,Flesh and Bone (1993),Drama & Romance,18,47.05,3.0,False,0,0.37995878844297504,7,0
+i1213,Guilty as Sin (1993),Horror & Thriller,11,42.58,2.17,False,2,1.507944975047279,6,1
+i1214,In the Realm of the Senses (Ai no corrida) (1976),Drama & Romance,20,22.64,2.4,True,0,1.091093179488646,5,6
+i1215,Barb Wire (1996),Sci-Fi & Fantasy,1,21.12,1.88,True,4,1.0069979167707583,7,5
+i1216,Kissed (1996),Drama & Romance,2,58.49,3.2,True,0,1.7028322163541334,8,1
+i1217,Assassins (1995),Horror & Thriller,12,12.01,2.85,False,4,0.7517586399110061,7,4
+i1218,Friday (1995),Comedy & Musical,17,48.86,3.44,False,0,1.586168929715044,9,4
+i1219,"Goofy Movie, A (1995)",Children & Animation,19,34.72,2.71,False,0,1.3295318215969063,3,6
+i1220,Higher Learning (1995),Drama & Romance,10,84.81,3.29,False,5,1.6427922037783584,9,2
+i1221,When a Man Loves a Woman (1994),Drama & Romance,15,34.45,3.54,False,2,1.6117030791436897,4,6
+i1222,Judgment Night (1993),Action & Adventure,13,61.32,2.55,False,2,1.7365447075391045,2,2
+i1223,King of the Hill (1993),Drama & Romance,23,36.16,3.5,False,3,0.44751512805573634,1,5
+i1224,"Scout, The (1994)",Drama & Romance,15,46.67,2.6,False,1,1.4440245881373925,1,2
+i1225,Angus (1995),Comedy & Musical,10,63.73,2.6,False,4,1.4567415324212547,10,4
+i1226,Night Falls on Manhattan (1997),Drama & Romance,23,34.99,3.35,False,2,1.2165602922677303,1,2
+i1227,"Awfully Big Adventure, An (1995)",Drama & Romance,2,72.57,2.29,False,1,0.668291437357303,9,5
+i1228,Under Siege 2: Dark Territory (1995),Action & Adventure,23,26.83,2.35,False,2,1.6977224074424726,8,4
+i1229,Poison Ivy II (1995),Horror & Thriller,3,51.09,2.17,True,0,0.5566332068353144,4,2
+i1230,Ready to Wear (Pret-A-Porter) (1994),Comedy & Musical,6,69.94,1.69,False,1,0.9993630675376586,10,6
+i1231,Marked for Death (1990),Action & Adventure,19,61.33,2.5,False,3,1.0322306692287793,9,4
+i1232,Madonna: Truth or Dare (1991),Documentary,17,114.95,2.53,True,0,0.49274401725405825,10,3
+i1233,Nénette et Boni (1996),Drama & Romance,23,30.1,3.6,False,0,1.3337932334998612,5,0
+i1234,Chairman of the Board (1998),Comedy & Musical,17,22.13,3.33,False,3,0.38330074627035965,3,6
+i1235,"Big Bang Theory, The (1994)",Drama & Romance,15,26.82,3.52,True,2,1.2896466682700665,0,5
+i1236,"Other Voices, Other Rooms (1997)",Drama & Romance,8,61.35,3.52,False,0,1.5229232444359555,9,4
+i1237,Twisted (1996),Comedy & Musical,0,56.56,3.0,False,4,0.7740946376235993,9,5
+i1238,Full Speed (1996),Drama & Romance,2,46.41,3.2,False,4,1.3141312128988003,5,4
+i1239,Cutthroat Island (1995),Action & Adventure,7,25.15,2.25,True,0,0.4851610122217747,0,1
+i1240,Ghost in the Shell (Kokaku kidotai) (1995),Children & Animation,0,64.7,3.58,False,1,1.518923502179318,9,1
+i1241,"Van, The (1996)",Comedy & Musical,12,23.9,2.67,False,2,1.678047547829837,3,0
+i1242,"Old Lady Who Walked in the Sea, The (Vieille qui marchait dans la mer, La) (1991)",Comedy & Musical,18,78.71,2.6,True,4,0.47904054024966536,6,0
+i1243,Night Flier (1997),Horror & Thriller,23,184.01,3.52,False,0,1.2877892109584983,7,5
+i1244,Metro (1997),Action & Adventure,11,52.96,2.9,True,4,1.0087466448347886,1,5
+i1245,Gridlock'd (1997),Drama & Romance,21,59.02,3.25,True,1,1.047248997748568,0,1
+i1246,Bushwhacked (1995),Comedy & Musical,23,34.46,1.5,False,0,1.3097345779010323,0,4
+i1247,Bad Girls (1994),Action & Adventure,20,17.84,2.0,False,5,0.9831107490046559,10,0
+i1248,Blink (1994),Horror & Thriller,11,32.62,3.0,False,0,1.150489588026575,10,2
+i1249,For Love or Money (1993),Comedy & Musical,7,25.53,2.7,False,0,0.5963515291170658,4,5
+i1250,Best of the Best 3: No Turning Back (1995),Action & Adventure,23,21.39,1.5,False,5,0.8177598947329454,4,5
+i1251,A Chef in Love (1996),Comedy & Musical,5,104.32,4.33,False,3,1.547860525107253,4,6
+i1252,"Contempt (Mépris, Le) (1963)",Drama & Romance,9,50.54,3.29,True,2,0.4148537674725784,3,2
+i1253,"Tie That Binds, The (1995)",Horror & Thriller,1,53.31,2.2,True,4,1.1463628914004598,5,6
+i1254,Gone Fishin' (1997),Comedy & Musical,19,37.78,1.62,False,3,0.5264305933523353,3,5
+i1255,Broken English (1996),Drama & Romance,15,40.44,2.5,True,3,1.519809396885058,6,2
+i1256,"Designated Mourner, The (1997)",Drama & Romance,2,71.42,2.0,True,0,1.1185659307803246,4,2
+i1257,"Designated Mourner, The (1997)",Drama & Romance,5,43.39,2.0,True,3,0.8545731740054067,6,0
+i1258,Trial and Error (1997),Comedy & Musical,13,57.49,2.58,False,1,0.6247370104777269,10,6
+i1259,Pie in the Sky (1995),Comedy & Musical,12,39.98,2.0,False,4,0.9052670487844516,2,1
+i1260,Total Eclipse (1995),Drama & Romance,19,37.16,2.75,False,3,1.6864184888826135,0,1
+i1261,"Run of the Country, The (1995)",Drama & Romance,6,21.82,3.25,False,0,1.013813934615431,5,2
+i1262,Walking and Talking (1996),Drama & Romance,22,16.4,3.6,False,5,0.9542342975497903,1,0
+i1263,Foxfire (1996),Drama & Romance,10,38.69,2.85,True,1,1.3694107202504635,2,5
+i1264,Nothing to Lose (1994),Drama & Romance,19,45.36,3.33,False,1,0.81857060624786,8,4
+i1265,Star Maps (1997),Drama & Romance,5,23.18,3.0,True,5,0.891135924821191,4,1
+i1266,Bread and Chocolate (Pane e cioccolata) (1973),Drama & Romance,0,43.34,2.4,False,4,0.7554215973574285,6,1
+i1267,Clockers (1995),Drama & Romance,1,45.29,3.07,False,5,0.4763796329940871,8,0
+i1268,Bitter Moon (1992),Drama & Romance,8,15.0,3.5,False,3,1.320713821303976,1,6
+i1269,Love in the Afternoon (1957),Comedy & Musical,22,27.9,3.88,False,5,1.5595463708254356,5,3
+i1270,Life with Mikey (1993),Comedy & Musical,1,54.05,2.25,False,0,1.6083889738641484,0,4
+i1271,North (1994),Comedy & Musical,8,53.51,2.83,False,3,1.5712044070566695,5,1
+i1272,Talking About Sex (1994),Comedy & Musical,2,24.77,1.8,False,1,0.9276757036569894,2,1
+i1273,Color of Night (1994),Horror & Thriller,22,47.73,2.71,False,2,0.6760992883047945,10,3
+i1274,Robocop 3 (1993),Sci-Fi & Fantasy,16,73.52,1.6,False,1,1.2068856244012351,2,1
+i1275,Killer (Bulletproof Heart) (1994),Horror & Thriller,18,65.03,2.5,True,1,1.6820573678590476,2,4
+i1276,Sunset Park (1996),Drama & Romance,17,42.04,2.43,False,2,1.3405759722529074,0,6
+i1277,Set It Off (1996),Action & Adventure,15,34.89,3.5,False,5,0.9922728423852348,1,2
+i1278,Selena (1997),Comedy & Musical,18,32.19,3.46,False,3,1.2832128617701724,2,4
+i1279,Wild America (1997),Children & Animation,0,55.71,2.86,False,2,1.4088068686815953,2,6
+i1280,Gang Related (1997),Drama & Romance,20,48.61,2.73,False,2,1.6289038919921062,8,6
+i1281,Manny & Lo (1996),Drama & Romance,17,60.4,3.3,False,3,1.3948236309582311,9,0
+i1282,"Grass Harp, The (1995)",Drama & Romance,17,47.1,3.22,False,1,0.8997858334538584,9,0
+i1283,Out to Sea (1997),Comedy & Musical,9,66.4,2.8,False,3,0.6604097776982262,10,6
+i1284,Before and After (1996),Drama & Romance,19,46.23,2.92,False,4,0.999822497094387,9,6
+i1285,Princess Caraboo (1994),Drama & Romance,9,65.28,3.1,False,1,0.7422669169082077,5,2
+i1286,Shall We Dance? (1937),Comedy & Musical,1,68.15,3.62,False,3,1.664146889031721,4,3
+i1287,Ed (1996),Comedy & Musical,21,29.49,1.33,False,4,1.0119487651749433,7,4
+i1288,Denise Calls Up (1995),Comedy & Musical,5,17.85,2.6,False,3,0.9580845039460124,3,4
+i1289,Jack and Sarah (1995),Drama & Romance,2,95.4,2.17,True,1,0.7722943272322944,6,5
+i1290,Country Life (1994),Drama & Romance,14,50.13,1.5,False,3,1.2091104854374004,10,2
+i1291,Celtic Pride (1996),Comedy & Musical,5,18.71,2.14,False,4,1.0300769179314218,2,6
+i1292,"Simple Wish, A (1997)",Children & Animation,20,30.86,1.0,False,1,0.4435733843473848,8,0
+i1293,Star Kid (1997),Children & Animation,10,64.86,5.0,False,3,1.5538117162457419,10,0
+i1294,Ayn Rand: A Sense of Life (1997),Documentary,0,38.34,5.0,False,4,0.7885192482156976,5,6
+i1295,Kicked in the Head (1997),Comedy & Musical,22,34.13,2.57,False,1,0.8988676449372313,3,1
+i1296,Indian Summer (1996),Comedy & Musical,12,88.83,3.08,False,2,0.5585005849953686,2,6
+i1297,Love Affair (1994),Drama & Romance,6,26.12,3.0,False,5,1.0800973114268337,1,2
+i1298,"Band Wagon, The (1953)",Comedy & Musical,16,29.58,3.67,False,2,1.3030825936428745,3,2
+i1299,Penny Serenade (1941),Drama & Romance,12,49.01,3.0,False,3,1.5717479809389094,8,0
+i1300,'Til There Was You (1997),Drama & Romance,0,53.6,2.67,True,0,0.327411497458394,5,6
+i1301,Stripes (1981),Comedy & Musical,18,56.51,4.0,False,5,1.7099978645490674,2,2
+i1302,Late Bloomers (1996),Comedy & Musical,9,69.54,3.5,False,3,1.3057266130305352,5,1
+i1303,"Getaway, The (1994)",Action & Adventure,16,48.7,2.44,False,4,0.6764480266172761,8,3
+i1304,New York Cop (1996),Action & Adventure,21,56.32,3.52,False,3,0.5567121325209491,0,1
+i1305,National Lampoon's Senior Trip (1995),Comedy & Musical,14,38.73,2.8,False,2,0.6941318779818969,0,5
+i1306,Delta of Venus (1994),Drama & Romance,16,45.5,1.0,False,2,1.5635886274996635,10,0
+i1307,Carmen Miranda: Bananas Is My Business (1994),Documentary,6,46.53,1.0,True,4,0.6870852597939257,8,3
+i1308,Babyfever (1994),Comedy & Musical,5,49.1,1.0,False,5,0.9442317018358536,6,2
+i1309,"Very Natural Thing, A (1974)",Drama & Romance,9,64.88,3.52,False,0,1.3086070813633488,9,0
+i1310,"Walk in the Sun, A (1945)",Drama & Romance,20,58.2,3.52,False,5,1.5579847955858284,6,0
+i1311,Waiting to Exhale (1995),Comedy & Musical,12,45.08,2.71,True,4,1.2378567435191563,5,3
+i1312,"Pompatus of Love, The (1996)",Comedy & Musical,8,29.42,2.8,False,0,1.379663794801634,2,2
+i1313,Palmetto (1998),Horror & Thriller,18,45.61,3.0,True,0,0.5099901944439333,8,0
+i1314,Surviving the Game (1994),Horror & Thriller,20,43.48,2.62,False,4,1.5661117415367083,8,0
+i1315,Inventing the Abbotts (1997),Drama & Romance,21,48.56,3.05,False,5,0.663578775427166,3,5
+i1316,"Horse Whisperer, The (1998)",Drama & Romance,7,132.89,3.0,False,2,0.44256724608477355,8,5
+i1317,"Journey of August King, The (1995)",Drama & Romance,17,33.93,2.0,False,3,1.714366435511004,7,4
+i1318,Catwalk (1995),Documentary,14,54.46,1.33,False,5,0.5524598881812415,1,5
+i1319,"Neon Bible, The (1995)",Drama & Romance,10,75.23,1.67,False,1,0.4549779551169647,1,0
+i1320,Homage (1995),Drama & Romance,9,46.31,1.0,False,1,1.18903135015268,6,4
+i1321,Open Season (1996),Comedy & Musical,2,141.91,2.5,False,5,0.7282947242441429,6,5
+i1322,Metisse (Café au Lait) (1993),Comedy & Musical,6,36.5,2.33,False,1,0.45002380777073997,7,1
+i1323,"Wooden Man's Bride, The (Wu Kui) (1994)",Drama & Romance,13,51.85,2.5,True,2,1.151681675823814,4,3
+i1324,Loaded (1994),Horror & Thriller,21,29.57,2.25,True,2,1.3884778408333531,9,5
+i1325,August (1996),Drama & Romance,20,36.99,1.0,True,3,1.4397975613107348,4,4
+i1326,Boys (1996),Drama & Romance,4,49.94,3.33,False,1,0.48326890151840857,2,1
+i1327,Captives (1994),Drama & Romance,16,67.32,1.5,False,4,1.0853006019099134,1,4
+i1328,Of Love and Shadows (1994),Drama & Romance,2,51.72,3.0,True,4,1.470517556022191,9,5
+i1329,"Low Life, The (1994)",Drama & Romance,16,82.75,1.0,False,1,0.49163051713627787,7,0
+i1330,An Unforgettable Summer (1994),Drama & Romance,8,42.05,2.33,True,2,0.5615233776560123,5,3
+i1331,"Last Klezmer: Leopold Kozlowski, His Life and Music, The (1995)",Documentary,10,37.35,3.0,False,0,0.25361709614751643,2,3
+i1332,My Life and Times With Antonin Artaud (En compagnie d'Antonin Artaud) (1993),Drama & Romance,17,170.42,2.0,False,1,1.0369512345929321,1,2
+i1333,Midnight Dancers (Sibak) (1994),Comedy & Musical,10,53.7,2.8,False,5,0.5420225452929264,1,0
+i1334,Somebody to Love (1994),Drama & Romance,19,30.77,1.0,False,3,1.3363638635903485,1,0
+i1335,American Buffalo (1996),Drama & Romance,12,31.16,2.64,False,3,1.6933207834264086,5,5
+i1336,Kazaam (1996),Children & Animation,23,27.52,1.8,False,5,0.5631332334986054,2,5
+i1337,Larger Than Life (1996),Comedy & Musical,15,70.43,2.33,True,4,1.223645517645299,1,2
+i1338,Two Deaths (1995),Drama & Romance,7,36.75,2.25,False,4,0.567751692187767,3,6
+i1339,Stefano Quantestorie (1993),Comedy & Musical,18,46.99,1.0,False,4,0.277010288469556,7,6
+i1340,"Crude Oasis, The (1995)",Drama & Romance,9,42.71,1.0,False,2,1.387831291321877,5,4
+i1341,Hedd Wyn (1992),Drama & Romance,12,63.56,1.0,False,3,0.9010070149763392,1,4
+i1342,"Convent, The (Convento, O) (1995)",Drama & Romance,3,28.87,2.5,True,1,1.6701802922719797,8,6
+i1343,Lotto Land (1995),Drama & Romance,2,25.75,1.0,False,5,1.0514288232151083,5,4
+i1344,"Story of Xinghua, The (1993)",Drama & Romance,13,49.33,3.25,False,1,0.48622430346352596,2,6
+i1345,"Day the Sun Turned Cold, The (Tianguo niezi) (1994)",Drama & Romance,4,59.55,2.0,False,5,0.9246616626959168,7,6
+i1346,Dingo (1992),Drama & Romance,23,52.07,2.4,False,5,0.5543376922090247,10,1
+i1347,"Ballad of Narayama, The (Narayama Bushiko) (1958)",Drama & Romance,20,29.42,3.0,False,0,1.5670439090298618,5,4
+i1348,Every Other Weekend (1990),Drama & Romance,16,61.87,1.0,False,4,1.286354771331287,1,5
+i1349,Mille bolle blu (1993),Comedy & Musical,17,30.4,1.0,False,5,0.7618582069820554,3,5
+i1350,Crows and Sparrows (1949),Drama & Romance,14,33.97,1.5,True,3,1.0417304842107107,6,2
+i1351,Lover's Knot (1996),Comedy & Musical,1,27.5,2.0,True,2,1.2542202823195427,10,6
+i1352,Shadow of Angels (Schatten der Engel) (1976),Drama & Romance,9,84.51,1.0,True,5,1.424286574968138,10,3
+i1353,1-900 (1994),Drama & Romance,11,60.52,2.6,False,3,0.37022081480581254,10,2
+i1354,Venice/Venice (1992),Drama & Romance,21,59.67,1.0,False,0,0.2837782629928702,9,1
+i1355,Infinity (1996),Drama & Romance,5,82.26,2.67,False,1,0.4216790457548347,6,2
+i1356,Ed's Next Move (1996),Comedy & Musical,11,179.94,2.67,False,4,0.8424944652588444,7,6
+i1357,For the Moment (1994),Action & Adventure,8,18.76,2.67,False,2,0.950059915123138,8,5
+i1358,The Deadly Cure (1996),Action & Adventure,3,30.48,3.0,False,1,0.4546924453207726,7,5
+i1359,Boys in Venice (1996),Drama & Romance,2,32.4,1.0,False,4,0.866729706849408,7,6
+i1360,"Sexual Life of the Belgians, The (1994)",Comedy & Musical,8,28.81,1.5,False,0,0.9124341795427457,1,1
+i1361,"Search for One-eye Jimmy, The (1996)",Comedy & Musical,1,25.73,2.0,False,1,0.41363494551623003,9,4
+i1362,American Strays (1996),Action & Adventure,1,37.96,2.0,False,2,1.624989940293601,0,2
+i1363,"Leopard Son, The (1996)",Documentary,8,24.0,1.0,False,0,1.1487188913815614,4,5
+i1364,Bird of Prey (1996),Action & Adventure,4,52.13,1.0,False,2,0.8328032956844231,4,2
+i1365,Johnny 100 Pesos (1993),Action & Adventure,13,45.25,1.5,False,5,1.01036077520831,10,5
+i1366,JLG/JLG - autoportrait de décembre (1994),Documentary,0,56.08,1.0,False,5,0.7212962297032102,0,5
+i1367,Faust (1994),Children & Animation,7,56.84,4.2,False,5,1.5314965474668896,5,5
+i1368,Mina Tannenbaum (1994),Drama & Romance,10,59.61,3.67,False,1,1.1125225623527555,3,6
+i1369,"Forbidden Christ, The (Cristo proibito, Il) (1950)",Drama & Romance,23,36.58,2.67,False,0,0.9923437215903153,1,5
+i1370,I Can't Sleep (J'ai pas sommeil) (1994),Horror & Thriller,15,127.34,2.5,False,4,1.6163281046433964,2,2
+i1371,"Machine, The (1994)",Horror & Thriller,21,49.58,1.5,False,2,1.5069695473511016,4,3
+i1372,"Stranger, The (1994)",Action & Adventure,8,17.38,2.5,True,4,1.469202837138774,10,3
+i1373,Good Morning (1971),Other,10,26.71,1.0,False,0,0.5884138063477662,4,0
+i1374,Falling in Love Again (1980),Comedy & Musical,10,18.47,1.0,False,4,0.47968466720253516,9,4
+i1375,"Cement Garden, The (1993)",Drama & Romance,21,44.48,3.44,False,3,1.2851447795691215,8,3
+i1376,Meet Wally Sparks (1997),Comedy & Musical,23,41.49,2.33,True,5,0.9529633845120938,9,2
+i1377,Hotel de Love (1996),Comedy & Musical,23,34.89,3.0,False,0,1.2755690694352653,9,0
+i1378,Rhyme & Reason (1997),Documentary,18,120.51,2.33,False,2,1.3909408481666745,7,3
+i1379,Love and Other Catastrophes (1996),Drama & Romance,12,58.02,2.83,False,5,0.6929702610171264,8,4
+i1380,Hollow Reed (1996),Drama & Romance,12,63.39,2.4,True,2,0.676975649684213,1,0
+i1381,Losing Chase (1996),Drama & Romance,23,27.68,3.14,False,3,0.9862473493872755,7,4
+i1382,"Bonheur, Le (1965)",Drama & Romance,6,26.76,1.67,False,0,0.6603239702897461,0,1
+i1383,"Second Jungle Book: Mowgli & Baloo, The (1997)",Children & Animation,8,44.91,1.75,False,4,1.2509429140242994,8,1
+i1384,Squeeze (1996),Drama & Romance,21,48.08,1.0,False,1,1.3700956688210753,7,2
+i1385,Roseanna's Grave (For Roseanna) (1997),Comedy & Musical,9,17.43,2.5,True,3,0.9580584190798666,8,2
+i1386,Tetsuo II: Body Hammer (1992),Sci-Fi & Fantasy,5,40.29,2.6,False,5,1.3356996483979648,7,6
+i1387,Fall (1997),Drama & Romance,13,44.4,1.5,False,3,1.0156563536061642,4,0
+i1388,Gabbeh (1996),Drama & Romance,7,39.6,3.25,False,2,1.3193075829505139,4,2
+i1389,Mondo (1996),Drama & Romance,21,29.36,3.0,False,1,0.587452371693588,6,5
+i1390,"Innocent Sleep, The (1995)",Drama & Romance,21,33.67,1.0,False,2,1.358264568899563,5,1
+i1391,For Ever Mozart (1996),Drama & Romance,7,40.36,1.0,True,5,1.3226860351855265,3,6
+i1392,"Locusts, The (1997)",Drama & Romance,12,46.14,2.0,True,1,0.6499085605737664,5,5
+i1393,Stag (1997),Horror & Thriller,23,59.66,2.12,True,3,1.0839564865602624,5,6
+i1394,Swept from the Sea (1997),Drama & Romance,17,75.7,2.17,True,2,1.5329675018116025,2,6
+i1395,Hurricane Streets (1998),Drama & Romance,5,38.06,1.5,False,1,0.6242839704586585,7,0
+i1396,Stonewall (1995),Drama & Romance,14,35.1,4.0,True,4,1.3539696760220146,3,3
+i1397,Of Human Bondage (1934),Drama & Romance,14,54.88,1.0,False,2,1.6809500757203306,2,5
+i1398,Anna (1996),Drama & Romance,15,59.84,4.0,True,1,1.5493628796363474,4,0
+i1399,Stranger in the House (1997),Horror & Thriller,0,35.49,2.6,True,3,0.8522801240204143,1,3
+i1400,Picture Bride (1995),Drama & Romance,7,65.46,3.14,False,4,1.1608115994822077,6,4
+i1401,M. Butterfly (1993),Drama & Romance,20,71.96,2.92,False,5,1.7376552013790558,8,5
+i1402,"Ciao, Professore! (1993)",Drama & Romance,5,84.11,2.33,False,3,1.1026561170635776,10,2
+i1403,Caro Diario (Dear Diary) (1994),Comedy & Musical,7,107.28,2.33,False,3,0.4225414036455499,3,6
+i1404,Withnail and I (1987),Comedy & Musical,7,28.59,2.75,False,4,0.31814613216814136,5,4
+i1405,Boy's Life 2 (1997),Drama & Romance,4,44.4,3.75,False,1,1.4354717646160426,5,0
+i1406,When Night Is Falling (1995),Drama & Romance,3,44.34,3.4,True,1,0.8854424881027692,8,1
+i1407,"Specialist, The (1994)",Action & Adventure,8,41.98,2.12,False,2,0.6202193359437916,6,6
+i1408,Gordy (1995),Comedy & Musical,20,31.87,1.0,False,3,0.7715080459914205,8,0
+i1409,"Swan Princess, The (1994)",Children & Animation,0,20.98,2.25,False,3,1.3860592998196783,9,0
+i1410,Harlem (1993),Drama & Romance,6,46.18,2.75,True,0,0.9478710034507437,1,2
+i1411,Barbarella (1968),Sci-Fi & Fantasy,1,30.03,2.6,False,4,1.5527492387888149,3,6
+i1412,Land Before Time III: The Time of the Great Giving (1995) (V),Children & Animation,13,46.03,1.67,False,2,1.352388383166549,7,4
+i1413,Street Fighter (1994),Action & Adventure,6,29.64,2.86,True,5,1.7110212256681376,5,1
+i1414,Coldblooded (1995),Action & Adventure,19,25.44,2.0,False,4,1.582755650184765,5,2
+i1415,"Next Karate Kid, The (1994)",Children & Animation,14,49.57,2.43,False,5,0.6318208176790137,1,6
+i1416,No Escape (1994),Sci-Fi & Fantasy,18,47.55,2.4,False,3,1.23858884920383,6,1
+i1417,"Turning, The (1992)",Drama & Romance,15,58.91,3.0,True,3,0.2808145517922158,8,4
+i1418,"Joy Luck Club, The (1993)",Drama & Romance,10,131.53,3.5,False,1,1.7366600866443973,0,3
+i1419,Highlander III: The Sorcerer (1994),Sci-Fi & Fantasy,20,50.65,2.18,True,2,0.6415091632038948,6,5
+i1420,Gilligan's Island: The Movie (1998),Comedy & Musical,11,56.2,1.0,False,5,1.247192640435376,9,5
+i1421,My Crazy Life (Mi vida loca) (1993),Drama & Romance,22,25.73,3.18,True,2,1.5237304317993479,6,5
+i1422,Suture (1993),Horror & Thriller,23,23.17,2.25,False,0,0.49069699409195716,10,0
+i1423,"Walking Dead, The (1995)",Action & Adventure,14,97.29,2.25,True,1,1.5218190142157186,3,3
+i1424,I Like It Like That (1994),Comedy & Musical,16,27.79,2.33,False,3,0.26836849868623364,0,4
+i1425,I'll Do Anything (1994),Comedy & Musical,6,26.16,2.78,True,3,0.9129657071281111,7,2
+i1426,Grace of My Heart (1996),Comedy & Musical,19,43.24,2.83,True,5,0.9580564337967077,2,4
+i1427,Drunks (1995),Drama & Romance,16,42.15,3.0,True,5,0.8111360698881038,0,4
+i1428,SubUrbia (1997),Comedy & Musical,21,28.08,3.4,True,3,1.1295771194507496,1,2
+i1429,Sliding Doors (1998),Drama & Romance,6,37.86,2.75,True,3,1.622263523053948,10,0
+i1430,Ill Gotten Gains (1997),Drama & Romance,18,81.53,2.33,False,4,0.7404836714504337,8,6
+i1431,Legal Deceit (1997),Horror & Thriller,11,29.47,3.25,False,0,1.1188898307496362,3,5
+i1432,"Mighty, The (1998)",Drama & Romance,4,21.97,1.0,True,3,1.5661937886149842,6,6
+i1433,Men of Means (1998),Action & Adventure,4,70.64,2.0,False,2,1.4094930926520672,3,2
+i1434,Shooting Fish (1997),Drama & Romance,13,56.4,2.38,False,4,0.311099897208244,1,2
+i1435,"Steal Big, Steal Little (1995)",Comedy & Musical,7,32.33,2.4,True,4,1.6641861461914935,10,2
+i1436,Mr. Jones (1993),Drama & Romance,2,19.99,2.5,False,3,0.3199703563879191,8,0
+i1437,House Party 3 (1994),Comedy & Musical,10,30.39,1.88,True,3,1.1331377115614945,3,1
+i1438,Panther (1995),Drama & Romance,15,42.9,2.25,True,4,1.1130304304727472,3,2
+i1439,Jason's Lyric (1994),Drama & Romance,7,78.97,2.67,False,3,1.4295853460534742,8,6
+i1440,Above the Rim (1994),Drama & Romance,22,26.26,3.0,False,1,0.4726645777734665,5,1
+i1441,Moonlight and Valentino (1995),Drama & Romance,18,42.27,2.5,False,1,0.5190555880940557,4,3
+i1442,"Scarlet Letter, The (1995)",Drama & Romance,12,61.8,2.4,False,4,1.3781603991075406,4,3
+i1443,8 Seconds (1994),Drama & Romance,22,13.41,3.33,False,3,0.47425712861743763,4,2
+i1444,That Darn Cat! (1965),Children & Animation,10,73.94,2.53,True,1,0.9541676905984593,5,6
+i1445,Ladybird Ladybird (1994),Drama & Romance,3,24.41,2.33,False,5,1.3474721353163979,0,0
+i1446,"Bye Bye, Love (1995)",Comedy & Musical,0,52.05,3.23,True,5,1.2268628931740218,5,6
+i1447,Century (1993),Drama & Romance,22,49.88,3.52,True,3,0.5659062791696428,4,5
+i1448,My Favorite Season (1993),Drama & Romance,23,75.84,3.0,True,1,0.7059403880291284,3,2
+i1449,Pather Panchali (1955),Drama & Romance,17,58.08,4.5,False,5,1.7034623548615615,3,5
+i1450,Golden Earrings (1947),Action & Adventure,2,13.43,5.0,False,1,0.9230059302323259,4,3
+i1451,Foreign Correspondent (1940),Horror & Thriller,7,29.78,3.75,True,2,0.3166862146545708,4,6
+i1452,Lady of Burlesque (1943),Comedy & Musical,0,47.25,3.52,False,5,0.5793773491994989,9,0
+i1453,Angel on My Shoulder (1946),Drama & Romance,1,40.0,3.52,False,3,0.7636526344927566,5,0
+i1454,Angel and the Badman (1947),Action & Adventure,5,55.99,2.67,False,1,1.7492341064418788,5,3
+i1455,"Outlaw, The (1943)",Action & Adventure,13,65.43,3.0,True,0,0.7040373212153779,2,6
+i1456,Beat the Devil (1954),Comedy & Musical,1,59.77,3.6,False,2,0.28959377317381746,10,0
+i1457,Love Is All There Is (1996),Comedy & Musical,23,39.61,3.52,True,4,1.019382366333004,0,5
+i1458,"Damsel in Distress, A (1937)",Comedy & Musical,10,17.52,3.52,False,4,0.3754080774609656,6,6
+i1459,Madame Butterfly (1995),Comedy & Musical,6,35.11,3.6,True,1,0.6611013980435827,1,3
+i1460,Sleepover (1995),Comedy & Musical,12,54.3,3.52,True,0,1.7385747641409086,8,6
+i1461,Here Comes Cookie (1935),Comedy & Musical,18,25.56,3.52,False,4,1.3069577783952315,4,5
+i1462,"Thieves (Voleurs, Les) (1996)",Drama & Romance,7,60.46,3.75,False,0,0.32599994392430554,3,1
+i1463,"Boys, Les (1997)",Comedy & Musical,1,69.44,1.0,True,0,0.923030077887694,0,5
+i1464,"Stars Fell on Henrietta, The (1995)",Drama & Romance,1,46.98,1.0,False,2,0.507456268943274,8,4
+i1465,Last Summer in the Hamptons (1995),Comedy & Musical,20,9.53,2.5,True,3,0.4344169846031819,4,0
+i1466,Margaret's Museum (1995),Drama & Romance,2,23.27,3.5,False,1,1.130598120023203,2,3
+i1467,"Saint of Fort Washington, The (1993)",Drama & Romance,15,113.23,5.0,False,1,1.0084838344603235,9,4
+i1468,"Cure, The (1995)",Drama & Romance,9,33.55,3.5,False,1,1.3642998764732623,0,5
+i1469,Tom and Huck (1995),Children & Animation,18,16.35,3.2,False,2,1.5884593423477895,5,5
+i1470,Gumby: The Movie (1995),Children & Animation,1,81.77,3.0,True,0,0.620022786147493,1,3
+i1471,Hideaway (1995),Horror & Thriller,21,44.39,2.44,False,0,1.6344879799830956,1,2
+i1472,"Visitors, The (Visiteurs, Les) (1993)",Sci-Fi & Fantasy,16,76.61,3.5,True,2,1.026987658831143,0,1
+i1473,"Little Princess, The (1939)",Children & Animation,10,50.64,3.43,True,0,0.6382523772776758,2,0
+i1474,Nina Takes a Lover (1994),Comedy & Musical,4,55.46,2.8,False,1,1.518678757153914,10,4
+i1475,Bhaji on the Beach (1993),Comedy & Musical,23,52.87,2.83,False,3,0.30329487704353375,4,6
+i1476,Raw Deal (1948),Drama & Romance,7,62.49,2.0,False,0,1.0892640662094408,10,0
+i1477,Nightwatch (1997),Horror & Thriller,11,137.69,2.0,False,3,1.3324323025449498,2,4
+i1478,Dead Presidents (1995),Action & Adventure,9,71.65,2.87,False,3,0.6699665307342149,8,4
+i1479,Reckless (1995),Comedy & Musical,5,20.01,2.83,False,3,1.5452378763448267,0,1
+i1480,Herbie Rides Again (1974),Children & Animation,9,55.13,2.33,False,3,0.6104268450369773,1,1
+i1481,S.F.W. (1994),Drama & Romance,3,78.03,3.0,False,4,1.5098114240976086,0,1
+i1482,"Gate of Heavenly Peace, The (1995)",Documentary,0,80.45,4.0,False,0,0.36781744574868586,9,4
+i1483,"Man in the Iron Mask, The (1998)",Action & Adventure,6,35.62,3.52,False,1,0.48989138780264696,7,2
+i1484,"Jerky Boys, The (1994)",Action & Adventure,2,78.95,2.67,False,1,0.8214768758528622,8,5
+i1485,"Colonel Chabert, Le (1994)",Action & Adventure,9,70.12,3.5,False,4,1.531083269197269,10,2
+i1486,Girl in the Cadillac (1995),Drama & Romance,20,159.58,1.0,True,5,0.46687804769017366,3,0
+i1487,Even Cowgirls Get the Blues (1993),Comedy & Musical,3,30.3,1.75,False,5,1.5631573596913624,7,0
+i1488,Germinal (1993),Drama & Romance,0,34.21,2.67,False,3,0.5945972899191906,5,2
+i1489,Chasers (1994),Comedy & Musical,2,37.84,2.0,False,2,0.928762597891793,5,2
+i1490,Fausto (1993),Comedy & Musical,12,34.51,3.0,False,2,0.7791016063905066,7,5
+i1491,Tough and Deadly (1995),Horror & Thriller,6,28.26,1.0,False,0,0.4271893399217853,5,3
+i1492,Window to Paris (1994),Comedy & Musical,11,11.08,4.0,False,2,1.66646460927871,0,1
+i1493,"Modern Affair, A (1995)",Drama & Romance,0,35.48,1.0,False,3,0.9072674361283202,0,1
+i1494,"Mostro, Il (1994)",Comedy & Musical,7,53.04,1.0,True,1,1.2854968920342917,5,3
+i1495,Flirt (1995),Drama & Romance,9,34.46,3.0,False,4,1.1129015149960466,6,2
+i1496,Carpool (1996),Comedy & Musical,10,116.05,2.8,False,4,1.002573875278311,8,4
+i1497,"Line King: Al Hirschfeld, The (1996)",Documentary,13,44.39,4.0,False,1,1.1748664353352734,6,6
+i1498,Farmer & Chase (1995),Comedy & Musical,18,84.08,3.52,True,5,1.5975134593036433,2,2
+i1499,Grosse Fatigue (1994),Comedy & Musical,11,50.25,3.0,False,0,1.2989685635411643,4,3
+i1500,Santa with Muscles (1996),Comedy & Musical,20,66.65,5.0,False,5,1.0487201191828317,4,5
+i1501,Prisoner of the Mountains (Kavkazsky Plennik) (1996),Action & Adventure,12,50.7,2.75,False,4,1.2177789409989646,10,1
+i1502,Naked in New York (1994),Comedy & Musical,6,87.42,1.5,False,1,1.1595914207635323,5,3
+i1503,Gold Diggers: The Secret of Bear Mountain (1995),Children & Animation,5,45.34,3.0,False,3,0.8996818112294697,6,2
+i1504,"Bewegte Mann, Der (1994)",Comedy & Musical,7,56.51,4.0,False,1,1.1871460151956756,8,4
+i1505,Killer: A Journal of Murder (1995),Drama & Romance,14,52.96,4.0,False,4,0.9153547002462454,3,5
+i1506,Nelly & Monsieur Arnaud (1995),Drama & Romance,5,38.17,3.67,False,0,1.3864215668078685,10,0
+i1507,Three Lives and Only One Death (1996),Comedy & Musical,21,53.99,3.0,False,1,1.7033687252834282,7,1
+i1508,"Babysitter, The (1995)",Horror & Thriller,11,134.76,2.0,False,1,1.6897980362458438,9,0
+i1509,Getting Even with Dad (1994),Comedy & Musical,20,38.52,1.6,False,1,1.4811036796374708,8,0
+i1510,Mad Dog Time (1996),Drama & Romance,16,54.38,3.0,False,1,1.1526383455892277,6,0
+i1511,Children of the Revolution (1996),Comedy & Musical,8,82.7,3.5,False,3,1.3739979821061108,0,4
+i1512,"World of Apu, The (Apur Sansar) (1959)",Drama & Romance,5,77.98,4.33,False,3,0.5170724428863316,6,6
+i1513,Sprung (1997),Comedy & Musical,17,44.35,2.0,False,3,0.9685276859708838,1,2
+i1514,Dream With the Fishes (1997),Drama & Romance,7,13.39,3.33,True,1,0.6359571474870465,6,6
+i1515,Wings of Courage (1995),Action & Adventure,5,57.09,4.0,False,1,0.25524247166402064,7,5
+i1516,"Wedding Gift, The (1994)",Drama & Romance,22,14.53,3.0,True,5,1.700106362008114,5,5
+i1517,Race the Sun (1996),Drama & Romance,11,91.95,2.8,False,1,1.545772842777762,3,5
+i1518,Losing Isaiah (1995),Drama & Romance,1,47.99,2.91,False,0,1.0205479277048903,0,1
+i1519,New Jersey Drive (1995),Drama & Romance,11,72.68,3.0,False,2,0.6312284321785102,7,3
+i1520,"Fear, The (1995)",Horror & Thriller,11,28.09,3.0,False,0,1.289462815298855,7,3
+i1521,Mr. Wonderful (1993),Comedy & Musical,20,20.29,3.0,True,2,0.9022016268248912,5,4
+i1522,Trial by Jury (1994),Horror & Thriller,17,50.23,2.33,False,5,1.455024300134049,7,5
+i1523,"Good Man in Africa, A (1994)",Action & Adventure,4,43.36,2.0,False,1,1.749277165271424,8,0
+i1524,Kaspar Hauser (1993),Drama & Romance,3,34.48,4.4,False,4,0.7736239112348051,5,4
+i1525,"Object of My Affection, The (1998)",Comedy & Musical,14,46.0,3.52,True,2,0.6166045652170716,0,5
+i1526,Witness (1985),Horror & Thriller,1,175.92,3.52,True,2,0.6510737331921373,9,0
+i1527,Senseless (1998),Comedy & Musical,7,66.92,2.5,False,3,0.39001936852100794,5,2
+i1528,Nowhere (1997),Drama & Romance,3,74.52,3.0,False,3,0.8410692947502331,7,6
+i1529,Underground (1995),Action & Adventure,0,67.24,2.75,False,1,0.27613757907536396,10,0
+i1530,Jefferson in Paris (1995),Drama & Romance,22,92.39,2.0,True,1,0.4215933361019134,3,1
+i1531,Far From Home: The Adventures of Yellow Dog (1995),Children & Animation,2,40.1,3.17,False,5,0.6575436209090055,6,5
+i1532,Foreign Student (1994),Drama & Romance,0,15.78,2.0,False,1,0.4897941638642211,0,1
+i1533,I Don't Want to Talk About It (De eso no se habla) (1993),Drama & Romance,22,40.13,3.52,False,5,1.3482386492510878,9,4
+i1534,Twin Town (1997),Comedy & Musical,4,66.17,2.5,False,2,0.40840718630185047,0,6
+i1535,"Enfer, L' (1994)",Drama & Romance,19,27.15,2.67,False,5,1.548991157536787,5,3
+i1536,Aiqing wansui (1994),Drama & Romance,0,40.37,5.0,False,2,0.5816717555664292,3,3
+i1537,Cosi (1996),Comedy & Musical,3,31.2,4.33,False,3,0.41288592545735153,0,3
+i1538,All Over Me (1997),Drama & Romance,2,93.44,3.0,False,3,0.2651599666468878,5,2
+i1539,Being Human (1993),Drama & Romance,16,64.14,1.67,False,2,1.3228075064832197,10,2
+i1540,"Amazing Panda Adventure, The (1995)",Children & Animation,14,61.07,2.67,True,1,0.634925118907813,1,3
+i1541,"Beans of Egypt, Maine, The (1994)",Drama & Romance,11,60.17,3.5,True,3,1.0142479077066622,3,6
+i1542,"Scarlet Letter, The (1926)",Drama & Romance,5,43.28,3.0,True,3,0.4174240700082336,2,6
+i1543,Johns (1996),Drama & Romance,2,48.67,3.0,False,1,1.727943884854374,1,6
+i1544,It Takes Two (1995),Comedy & Musical,13,24.38,2.67,False,4,0.43807710860493293,2,0
+i1545,Frankie Starlight (1995),Drama & Romance,5,14.78,2.5,True,3,0.8678888899628173,6,2
+i1546,Shadows (Cienie) (1988),Drama & Romance,14,47.53,1.0,True,0,1.527474253501699,8,5
+i1547,"Show, The (1995)",Documentary,16,51.85,3.0,False,5,0.6173304227206102,7,3
+i1548,The Courtyard (1995),Horror & Thriller,20,80.72,1.0,False,0,0.6504576780192601,8,2
+i1549,Dream Man (1995),Horror & Thriller,11,96.73,1.0,False,3,1.4627492738360992,7,2
+i1550,Destiny Turns on the Radio (1995),Comedy & Musical,0,96.67,3.0,False,2,0.660009485788019,4,0
+i1551,"Glass Shield, The (1994)",Drama & Romance,6,26.77,2.0,False,3,0.25430696664221947,9,2
+i1552,"Hunted, The (1995)",Action & Adventure,20,36.97,2.0,False,4,0.8918705807349248,1,2
+i1553,"Underneath, The (1995)",Horror & Thriller,12,56.06,2.75,False,4,0.2688028145177125,7,2
+i1554,Safe Passage (1994),Drama & Romance,14,156.37,3.0,False,3,1.6146884257440504,1,3
+i1555,"Secret Adventures of Tom Thumb, The (1993)",Children & Animation,10,92.42,2.6,False,5,1.2127198362688314,8,1
+i1556,Condition Red (1995),Horror & Thriller,3,77.17,1.0,False,4,1.1245213993318632,0,1
+i1557,Yankee Zulu (1994),Comedy & Musical,21,36.32,1.0,True,4,0.5523842662935446,2,6
+i1558,Aparajito (1956),Drama & Romance,18,28.35,3.0,False,2,1.2999192781429545,4,2
+i1559,Hostile Intentions (1994),Horror & Thriller,23,65.41,1.0,False,1,1.2658819655175186,7,1
+i1560,Clean Slate (Coup de Torchon) (1981),Drama & Romance,20,25.43,2.75,False,1,0.3406953608880474,0,4
+i1561,Tigrero: A Film That Was Never Made (1994),Documentary,6,39.14,1.0,False,3,1.5712697962158588,2,3
+i1562,"Eye of Vichy, The (Oeil de Vichy, L') (1993)",Documentary,6,41.63,1.0,False,3,1.1191200443947082,3,4
+i1563,"Promise, The (Versprechen, Das) (1994)",Drama & Romance,5,97.78,1.0,False,0,1.4387003215579153,8,1
+i1564,To Cross the Rubicon (1991),Drama & Romance,22,36.93,1.0,False,1,0.6443711081932664,10,5
+i1565,Daens (1992),Drama & Romance,13,13.02,1.0,False,5,0.4330716996301812,6,1
+i1566,"Man from Down Under, The (1943)",Drama & Romance,10,56.74,1.0,False,4,1.3036743597801768,5,5
+i1567,Careful (1992),Comedy & Musical,23,31.09,1.0,False,4,1.4408240293827432,3,2
+i1568,Vermont Is For Lovers (1992),Comedy & Musical,14,45.04,1.0,False,1,0.8290503004289371,9,2
+i1569,"Vie est belle, La (Life is Rosey) (1987)",Comedy & Musical,21,42.22,1.0,False,0,0.28553841297446686,1,2
+i1570,Quartier Mozart (1992),Comedy & Musical,23,38.45,1.0,False,1,1.477381036980797,1,2
+i1571,Touki Bouki (Journey of the Hyena) (1973),Drama & Romance,1,65.46,1.0,False,5,0.5591408594956611,2,4
+i1572,Wend Kuuni (God's Gift) (1982),Drama & Romance,8,20.49,1.0,False,3,0.7585479128462322,2,3
+i1573,Spirits of the Dead (Tre passi nel delirio) (1968),Horror & Thriller,17,34.05,1.0,False,4,1.1923465116656953,5,0
+i1574,Pharaoh's Army (1995),Action & Adventure,19,62.07,1.0,False,2,0.3999320788169541,10,3
+i1575,"I, Worst of All (Yo, la peor de todas) (1990)",Drama & Romance,3,32.44,1.0,False,2,0.3579936492076947,7,1
+i1576,"Hungarian Fairy Tale, A (1987)",Sci-Fi & Fantasy,7,19.73,1.0,False,3,0.2885556573629114,4,0
+i1577,"Death in the Garden (Mort en ce jardin, La) (1956)",Drama & Romance,13,61.59,1.0,True,5,1.624959790359183,2,5
+i1578,"Collectionneuse, La (1967)",Drama & Romance,19,77.31,2.0,False,2,0.7170741164029835,7,2
+i1579,Baton Rouge (1988),Horror & Thriller,2,43.11,1.0,False,3,1.2409882226756979,2,4
+i1580,Liebelei (1933),Drama & Romance,14,16.54,1.0,False,5,1.7338528735266132,10,1
+i1581,"Woman in Question, The (1950)",Drama & Romance,7,62.76,1.0,False,2,1.2541761903429152,5,2
+i1582,T-Men (1947),Drama & Romance,5,19.23,1.0,False,5,1.03764219378427,6,2
+i1583,"Invitation, The (Zaproszenie) (1986)",Drama & Romance,12,51.45,1.0,False,3,1.0313799002758577,9,0
+i1584,"Symphonie pastorale, La (1946)",Drama & Romance,9,28.29,1.0,False,5,0.8153757226833276,3,6
+i1585,American Dream (1990),Documentary,15,24.69,2.5,False,2,1.149669483932628,5,2
+i1586,Lashou shentan (1992),Action & Adventure,7,35.35,1.0,False,3,1.6881870843185565,5,4
+i1587,Terror in a Texas Town (1958),Action & Adventure,19,40.23,1.0,True,1,1.4320660505474652,2,3
+i1588,Salut cousin! (1996),Comedy & Musical,1,31.95,1.0,False,3,0.8863399255498563,0,3
+i1589,Schizopolis (1996),Comedy & Musical,20,59.18,3.0,False,1,0.7486672435487999,3,4
+i1590,"To Have, or Not (1995)",Drama & Romance,0,35.28,1.0,False,3,1.5752972944346821,1,3
+i1591,Duoluo tianshi (1995),Drama & Romance,17,71.98,2.33,False,4,0.4536787384398907,7,0
+i1592,"Magic Hour, The (1998)",Drama & Romance,8,50.75,3.0,False,2,1.5243778854464527,0,4
+i1593,Death in Brunswick (1991),Comedy & Musical,9,31.11,4.0,False,2,0.6326151420134986,3,0
+i1594,Everest (1998),Documentary,0,28.6,3.52,True,1,1.3234438536638766,9,3
+i1595,Shopping (1994),Horror & Thriller,16,19.35,2.0,False,4,1.459330871162245,6,2
+i1596,Nemesis 2: Nebula (1995),Sci-Fi & Fantasy,3,50.99,2.0,False,3,0.9654947758952088,7,3
+i1597,Romper Stomper (1992),Action & Adventure,15,36.93,3.0,False,3,0.5384259642134115,7,0
+i1598,City of Industry (1997),Horror & Thriller,17,13.47,3.0,True,0,1.5171516151935631,3,4
+i1599,Someone Else's America (1995),Drama & Romance,20,33.73,5.0,False,0,0.8012625175799721,6,2
+i1600,Guantanamera (1994),Comedy & Musical,16,28.1,4.0,False,0,0.7310203907237789,2,0
+i1601,Office Killer (1997),Horror & Thriller,7,96.94,3.52,False,5,1.0150242735301593,6,0
+i1602,"Price Above Rubies, A (1998)",Drama & Romance,17,18.82,3.52,True,5,0.9026293616558765,7,3
+i1603,Angela (1995),Drama & Romance,19,21.45,3.0,False,0,1.2745783255580863,9,4
+i1604,He Walked by Night (1948),Horror & Thriller,7,76.81,4.0,False,0,0.45579671255899806,10,3
+i1605,Love Serenade (1996),Comedy & Musical,2,86.89,3.33,False,4,0.9035344810718094,0,5
+i1606,Deceiver (1997),Drama & Romance,21,30.38,3.52,False,3,1.587552716837806,3,5
+i1607,Hurricane Streets (1998),Drama & Romance,3,32.14,3.0,True,1,0.3040940641595882,6,6
+i1608,Buddy (1997),Children & Animation,14,60.0,2.0,False,3,0.9360074997299896,3,6
+i1609,B*A*P*S (1997),Comedy & Musical,5,13.77,2.0,True,1,1.2407979495778152,6,6
+i1610,"Truth or Consequences, N.M. (1997)",Action & Adventure,3,17.39,2.5,False,1,1.5815666305629779,9,5
+i1611,Intimate Relations (1996),Comedy & Musical,18,38.32,3.0,True,2,1.1406793403997635,2,3
+i1612,"Leading Man, The (1996)",Drama & Romance,3,95.7,3.33,False,5,1.4867264068589927,9,3
+i1613,Tokyo Fist (1995),Action & Adventure,16,35.46,3.52,False,4,0.5840365284389297,9,4
+i1614,"Reluctant Debutante, The (1958)",Comedy & Musical,16,46.38,3.0,False,1,0.7792141543417893,10,1
+i1615,Warriors of Virtue (1997),Children & Animation,1,77.73,3.17,False,3,1.6631984108920639,0,4
+i1616,Desert Winds (1995),Drama & Romance,4,126.44,4.0,False,5,1.5789626696390293,3,4
+i1617,Hugo Pool (1997),Drama & Romance,19,33.04,3.0,True,5,1.0869294740330568,1,3
+i1618,King of New York (1990),Action & Adventure,12,43.72,1.0,True,4,0.9632325066922678,1,5
+i1619,All Things Fair (1996),Drama & Romance,2,109.65,3.0,False,0,0.9266010871816878,0,4
+i1620,"Sixth Man, The (1997)",Comedy & Musical,23,20.6,3.25,False,1,0.33818449235052406,4,6
+i1621,Butterfly Kiss (1995),Horror & Thriller,6,73.71,3.52,False,1,1.5885656559348504,0,6
+i1622,"Paris, France (1993)",Comedy & Musical,0,26.5,2.0,False,0,1.4772242626230032,3,5
+i1623,"Cérémonie, La (1995)",Drama & Romance,22,46.41,4.0,False,1,0.9343767170918007,10,2
+i1624,Hush (1998),Horror & Thriller,0,39.06,3.52,False,1,0.6691599590792101,9,1
+i1625,Nightwatch (1997),Horror & Thriller,13,27.31,3.52,False,3,0.7643809096397958,10,2
+i1626,Nobody Loves Me (Keiner liebt mich) (1994),Comedy & Musical,23,26.97,1.0,False,2,0.4347408788093342,0,4
+i1627,"Wife, The (1995)",Comedy & Musical,13,50.63,3.52,False,2,1.3326846119585838,7,6
+i1628,Lamerica (1994),Drama & Romance,14,72.53,3.33,False,1,1.0850047848322866,6,6
+i1629,Nico Icon (1995),Documentary,9,41.32,4.0,False,0,0.6011551342373425,1,4
+i1630,"Silence of the Palace, The (Saimt el Qusur) (1994)",Drama & Romance,3,45.67,3.0,False,5,1.1845083581165345,9,4
+i1631,"Slingshot, The (1993)",Comedy & Musical,13,58.67,3.5,False,3,1.718845321382462,4,6
+i1632,Land and Freedom (Tierra y libertad) (1995),Action & Adventure,21,27.13,3.0,False,1,0.4335927032142688,10,4
+i1633,Á köldum klaka (Cold Fever) (1994),Comedy & Musical,2,63.82,3.52,True,4,0.9377275159379916,1,0
+i1634,Etz Hadomim Tafus (Under the Domin Tree) (1994),Drama & Romance,21,66.42,2.0,False,4,0.99123823138319,7,3
+i1635,Two Friends (1986) ,Drama & Romance,9,162.08,3.0,False,5,0.5001958207357036,1,2
+i1636,Brothers in Trouble (1995),Drama & Romance,12,36.53,4.0,False,0,1.0473703164959722,10,4
+i1637,Girls Town (1996),Drama & Romance,3,35.07,3.0,False,3,1.1589658878221352,6,4
+i1638,Normal Life (1996),Drama & Romance,14,64.77,3.0,True,5,0.48601680822774296,0,2
+i1639,Bitter Sugar (Azucar Amargo) (1996),Drama & Romance,4,66.41,4.0,True,4,0.4820858485133146,2,2
+i1640,"Eighth Day, The (1996)",Drama & Romance,6,33.74,3.0,True,1,1.534523073450634,3,0
+i1641,Dadetown (1995),Documentary,17,36.04,3.0,False,5,0.7170811550050673,0,2
+i1642,Some Mother's Son (1996),Drama & Romance,1,57.79,4.5,True,2,1.1955000806179465,0,5
+i1643,Angel Baby (1995),Drama & Romance,10,29.15,4.33,False,2,1.1901596135128212,10,4
+i1644,Sudden Manhattan (1996),Comedy & Musical,14,35.91,1.0,False,3,1.5087563133739526,10,6
+i1645,"Butcher Boy, The (1998)",Drama & Romance,3,46.11,3.52,False,4,1.359841946847285,5,6
+i1646,Men With Guns (1997),Action & Adventure,7,72.55,3.52,False,0,1.5108646501574168,9,5
+i1647,Hana-bi (1997),Comedy & Musical,8,32.59,3.52,False,3,1.1878221844759986,7,1
+i1648,"Niagara, Niagara (1997)",Drama & Romance,15,17.55,3.52,True,4,0.924185740770991,0,2
+i1649,"Big One, The (1997)",Documentary,23,16.91,3.52,False,3,0.840349781969612,7,0
+i1650,"Butcher Boy, The (1998)",Drama & Romance,20,23.49,3.52,True,1,0.8185446499921538,0,0
+i1651,"Spanish Prisoner, The (1997)",Horror & Thriller,4,22.87,3.52,True,0,0.8775896468637367,8,1
+i1652,Temptress Moon (Feng Yue) (1996),Drama & Romance,0,40.81,2.0,True,3,0.4439638782306555,4,1
+i1653,Entertaining Angels: The Dorothy Day Story (1996),Drama & Romance,1,24.33,3.52,False,4,0.8859375565047505,1,0
+i1654,Chairman of the Board (1998),Comedy & Musical,14,31.03,3.52,True,3,0.8341673608039317,2,5
+i1655,"Favor, The (1994)",Comedy & Musical,3,29.94,2.0,False,5,0.3018574949773472,7,3
+i1656,Little City (1998),Comedy & Musical,5,35.38,2.0,False,3,0.66269613298951,9,4
+i1657,Target (1995),Action & Adventure,20,85.42,3.0,False,3,1.3778604621103252,6,4
+i1658,"Substance of Fire, The (1996)",Drama & Romance,20,61.39,3.5,True,0,1.116918357114438,1,6
+i1659,Getting Away With Murder (1996),Comedy & Musical,20,44.45,1.0,True,3,1.4592512451340451,9,1
+i1660,Small Faces (1995),Drama & Romance,6,35.02,2.0,False,1,1.0640320665711474,8,2
+i1661,"New Age, The (1994)",Drama & Romance,14,35.51,3.52,True,4,1.5311256482129012,4,2
+i1662,Rough Magic (1995),Drama & Romance,14,51.94,1.0,False,0,1.444100649402575,6,3
+i1663,Nothing Personal (1995),Action & Adventure,4,59.05,3.52,False,5,0.3974268552133707,10,3
+i1664,8 Heads in a Duffel Bag (1997),Comedy & Musical,13,28.01,1.0,False,1,1.7155095520239887,4,5
+i1665,"Brother's Kiss, A (1997)",Drama & Romance,12,44.9,3.52,True,2,0.2721211703519932,0,3
+i1666,Ripe (1996),Drama & Romance,9,15.97,3.52,False,0,1.1452570568944278,1,1
+i1667,"Next Step, The (1995)",Drama & Romance,18,49.02,3.52,True,1,1.4387672639751434,6,3
+i1668,Wedding Bell Blues (1996),Comedy & Musical,16,64.55,3.52,False,5,0.7478412097763552,10,6
+i1669,MURDER and murder (1996),Drama & Romance,12,38.33,3.52,True,1,1.1478546884457368,8,4
+i1670,Tainted (1998),Horror & Thriller,17,109.35,3.52,False,3,0.7931837962711724,6,4
+i1671,"Further Gesture, A (1996)",Drama & Romance,18,28.38,1.0,False,5,0.34092246251125286,3,1
+i1672,Kika (1993),Drama & Romance,13,49.16,2.0,True,3,0.26269227863399636,4,0
+i1673,Mirage (1995),Horror & Thriller,6,43.31,3.52,True,0,0.3922930451667825,0,1
+i1674,Mamma Roma (1962),Drama & Romance,18,41.94,3.52,False,2,0.3976143911800702,4,0
+i1675,"Sunchaser, The (1996)",Drama & Romance,17,41.64,3.0,True,2,1.1663346660906249,6,3
+i1676,"War at Home, The (1996)",Drama & Romance,23,46.52,2.0,True,1,1.03879784644377,9,6
+i1677,Sweet Nothing (1995),Drama & Romance,3,67.37,3.0,False,1,0.9331949502597131,10,3
+i1678,Mat' i syn (1997),Drama & Romance,10,87.81,3.52,False,3,1.2878822134036263,9,4
+i1679,B. Monkey (1998),Horror & Thriller,22,44.04,3.52,True,2,0.2752392055186726,0,5
+i1680,Sliding Doors (1998),Drama & Romance,12,66.28,3.52,False,1,0.6564752221235963,8,5
+i1681,You So Crazy (1994),Comedy & Musical,22,31.04,3.0,False,2,1.416089096931442,2,4
+i1682,Scream of Stone (Schrei aus Stein) (1991),Drama & Romance,0,64.67,3.0,False,2,1.6149656597756779,6,5
