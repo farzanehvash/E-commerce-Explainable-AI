@@ -1,0 +1,7 @@
+﻿item_no,construct,item_text,scale
+1,comprehensibility,The reason shown with this recommendation is easy to understand.,1-7 Likert
+2,comprehensibility,I can tell which of my past behaviours led to this suggestion.,1-7 Likert
+3,trust,I trust this recommendation more because of the explanation.,1-7 Likert
+4,trust,The system's suggestion seems justified to me.,1-7 Likert
+5,satisfaction,Overall I am satisfied with this recommendation experience.,1-7 Likert
+6,satisfaction,I would prefer a shop that shows such reasons over one that does not.,1-7 Likert

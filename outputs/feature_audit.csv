@@ -1,0 +1,13 @@
+feature,kind,mean_abs_attribution_train,utility_val_delta_auc,verdict
+cat_affinity,informative,0.37809101667639977,-0.0005307539682538979,prune (spurious: only helped inside the training window)
+is_top_cat,informative,0.06765997818483836,-0.0010627480158730274,prune (spurious: only helped inside the training window)
+recency_cat_match,informative,0.03699711793731294,-0.0004972718253967908,prune (spurious: only helped inside the training window)
+price_fit,informative,0.03788170429038253,1.4467592593196226e-06,prune (spurious: only helped inside the training window)
+brand_affinity,informative,0.619520459978078,0.009569485780423345,keep
+item_rating,informative,0.06574928854815937,0.012064938822751392,keep
+item_popularity,informative,1.7976588500860484,0.20404575892857146,keep
+promo_flag,distractor,0.031870258703720816,-0.00047681051587296813,prune (spurious: only helped inside the training window)
+warehouse_code,distractor,0.04939490709586997,-0.0020798197751322745,prune (spurious: only helped inside the training window)
+shipping_weight,distractor,0.039486864140458565,-0.0018431712962962605,prune (spurious: only helped inside the training window)
+color_code,distractor,0.04559027248698942,-0.0065265376984127155,prune (spurious: only helped inside the training window)
+listing_dow,distractor,0.04031288768444726,-0.0026302083333333095,prune (spurious: only helped inside the training window)

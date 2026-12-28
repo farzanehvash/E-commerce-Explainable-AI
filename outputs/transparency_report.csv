@@ -1,0 +1,31 @@
+﻿user_id,rank,item_id,item_title,score,shap_brand_affinity,shap_item_rating,shap_item_popularity,reasons_en
+u00fac8720f,1,i50,Star Wars (1977),0.0932,0.0,0.001,0.4073,it is trending among shoppers this week | customers rate it 4.4 out of 5
+u00fac8720f,2,i181,Return of the Jedi (1983),0.0736,0.0,-0.0001,0.0675,it is trending among shoppers this week
+u00fac8720f,3,i100,Fargo (1996),0.0734,0.0,0.0003,0.0158,it is trending among shoppers this week | customers rate it 4.2 out of 5
+u00fac8720f,4,i258,Contact (1997),0.0617,0.0,-0.0007,-0.1684,it matches your recent shopping interests
+u00fac8720f,5,i1,Toy Story (1995),0.0576,0.0,-0.0005,-0.3223,it matches your recent shopping interests
+u025f06d1f1,1,i1,Toy Story (1995),0.8559,-0.6031,-0.0006,0.8897,it is trending among shoppers this week
+u025f06d1f1,2,i98,"Silence of the Lambs, The (1991)",0.8183,-5.1261,0.0008,0.3467,it is trending among shoppers this week | customers rate it 4.3 out of 5
+u025f06d1f1,3,i176,Aliens (1986),0.7788,5.0957,-0.0273,-0.5573,it is from a brand you buy often
+u025f06d1f1,4,i183,Alien (1979),0.7747,5.0957,-0.0019,-0.5701,it is from a brand you buy often
+u025f06d1f1,5,i79,"Fugitive, The (1993)",0.7713,-5.1261,0.0,-0.0649,it matches your recent shopping interests
+u03bde1f476,1,i100,Fargo (1996),0.8674,-3.6134,0.0,1.4399,it is trending among shoppers this week
+u03bde1f476,2,i64,"Shawshank Redemption, The (1994)",0.7451,1.948,0.0309,-0.2726,it is from a brand you buy often | customers rate it 4.5 out of 5
+u03bde1f476,3,i275,Sense and Sensibility (1995),0.7314,1.9457,-0.0004,-0.5449,it is from a brand you buy often
+u03bde1f476,4,i276,Leaving Las Vegas (1995),0.7291,-2.2236,-0.0013,-0.1859,it matches your recent shopping interests
+u03bde1f476,5,i12,"Usual Suspects, The (1995)",0.7279,1.9457,0.0007,-0.4341,it is from a brand you buy often | customers rate it 4.4 out of 5
+u041db251cb,1,i288,Scream (1996),0.8804,5.1301,-0.1549,0.181,it is from a brand you buy often | it is trending among shoppers this week
+u041db251cb,2,i1,Toy Story (1995),0.8445,1.1504,-0.0001,0.1061,it is from a brand you buy often | it is trending among shoppers this week
+u041db251cb,3,i98,"Silence of the Lambs, The (1991)",0.8147,-1.7276,0.0375,-0.433,customers rate it 4.3 out of 5
+u041db251cb,4,i7,Twelve Monkeys (1995),0.8127,1.1504,-0.0004,-0.3015,it is from a brand you buy often
+u041db251cb,5,i100,Fargo (1996),0.8101,-6.0394,0.0007,0.4442,it is trending among shoppers this week | customers rate it 4.2 out of 5
+u057628008d,1,i100,Fargo (1996),0.8612,-1.7598,0.0007,0.5855,it is trending among shoppers this week | customers rate it 4.2 out of 5
+u057628008d,2,i7,Twelve Monkeys (1995),0.8271,3.6047,-0.0387,-0.1541,it is from a brand you buy often
+u057628008d,3,i98,"Silence of the Lambs, The (1991)",0.8055,-2.5627,0.0371,-0.2929,customers rate it 4.3 out of 5
+u057628008d,4,i286,"English Patient, The (1996)",0.8025,-1.7598,-0.0007,0.2056,it is trending among shoppers this week
+u057628008d,5,i222,Star Trek: First Contact (1996),0.7954,2.1027,-0.0895,-0.3228,it is from a brand you buy often
+u05e0e80b01,1,i100,Fargo (1996),0.0734,0.0,0.001,0.4236,it is trending among shoppers this week | customers rate it 4.2 out of 5
+u05e0e80b01,2,i286,"English Patient, The (1996)",0.0524,0.0,-0.0004,0.0437,it is trending among shoppers this week
+u05e0e80b01,3,i288,Scream (1996),0.0486,0.0,-0.0012,0.1675,it is trending among shoppers this week
+u05e0e80b01,4,i56,Pulp Fiction (1994),0.0469,0.0,0.0008,-0.3126,customers rate it 4.1 out of 5
+u05e0e80b01,5,i7,Twelve Monkeys (1995),0.0461,0.0,-0.0001,-0.3221,it matches your recent shopping interests
